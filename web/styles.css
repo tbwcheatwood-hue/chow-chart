@@ -93,6 +93,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   padding: 1.5rem 0 0.75rem;
 }
 .brand-line { margin: 0; font-family: "Fraunces", Georgia, serif; font-size: 1.35rem; }
+.sync-status {
+  margin: 0.2rem 0 0;
+  font-family: "Source Sans 3", "Source Sans Pro", "Liberation Sans", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
 .kicker {
   margin: 0 0 0.25rem;
   font-size: 0.75rem;

@@ -1,5 +1,6 @@
 /* C.H.O.W. Chart UI. Shortages, leftovers, and the list come from the server. */
 
+import { startOffline } from "./offline.js";
 import { $, $$, api, esc } from "./api.js";
 import { cookLines, openRecipe, renderCook, renderRecipes } from "./recipes.js";
 import { ctx, render, setView, showError, takeState } from "./store.js";
@@ -361,6 +362,17 @@ $("#restore").addEventListener("change", async (event) => {
 });
 
 window.addEventListener("resize", drawLinks);
+
+try {
+  startOffline();
+} catch (error) {
+  /* The chart still reads the kitchen if the outbox cannot start. */
+}
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js").catch(() => {
+    /* The chart still works when the worker cannot register. */
+  });
+}
 
 api("/api/state").then((data) => {
   ctx.state = data;
