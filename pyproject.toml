@@ -26,6 +26,7 @@ chow_chart = ["data/*.json"]
 "share/chow-chart/web" = [
     "web/index.html",
     "web/styles.css",
+    "web/print.css",
     "web/favicon.svg",
     "web/manifest.json",
     "web/sw.js",
@@ -34,5 +35,6 @@ chow_chart = ["data/*.json"]
     "web/icons/*",
     "web/photos/*",
 ]
+"share/chow-chart/data" = ["data/ingredient_ref.json"]
 "share/chow-chart/data/recipes" = ["data/recipes/*.json"]
 "share/chow-chart/packaging" = ["packaging/*"]

@@ -9,6 +9,9 @@ const DB_VERSION = 2;
 const originalFetch = window.fetch.bind(window);
 let replaying = false;
 let started = false;
+let authPaused = false;
+let authMessage = "";
+let changedDuringReplay = false;
 
 function jsonResponse(payload) {
   return new Response(JSON.stringify(payload), {
@@ -225,7 +228,8 @@ async function refreshIndicator() {
     return;
   }
   const held = items.filter((item) => item.held).length;
-  if (held) node.textContent = `${held} need a look`;
+  if (authPaused) node.textContent = "Pair again";
+  else if (held) node.textContent = `${held} need a look`;
   else if (replaying) node.textContent = "Sending";
   else if (items.length) node.textContent = `${items.length} saved, not sent`;
   else node.textContent = "On this device";
@@ -244,9 +248,26 @@ async function renderPanel() {
     return;
   }
   if (note) {
-    note.textContent = items.length
-      ? "These actions were saved on this device. Retry a stuck item or delete it."
-      : "Nothing is waiting to be sent.";
+    if (authPaused) {
+      note.textContent = `This browser needs to pair again before saved actions can sync. Pair this browser, then press Resume sync.${authMessage ? ` (${authMessage})` : ""}`;
+    } else {
+      note.textContent = items.length
+        ? "These actions were saved on this device. Retry a stuck item or delete it."
+        : "Nothing is waiting to be sent.";
+    }
+  }
+  let resume = panel.querySelector("[data-sync-resume]");
+  if (authPaused) {
+    if (!resume) {
+      resume = document.createElement("button");
+      resume.type = "button";
+      resume.dataset.syncResume = "";
+      resume.textContent = "Resume sync";
+      if (note && note.parentNode === panel) note.insertAdjacentElement("afterend", resume);
+      else panel.prepend(resume);
+    }
+  } else if (resume) {
+    resume.remove();
   }
   const rows = items.map((item) => {
     const row = document.createElement("li");
@@ -303,6 +324,11 @@ async function errorMessage(response) {
 
 async function replay() {
   if (replaying) return;
+  if (authPaused) {
+    await refreshIndicator();
+    await renderPanel();
+    return;
+  }
   let items = [];
   try {
     items = await listItems();
@@ -315,7 +341,7 @@ async function replay() {
     return;
   }
   replaying = true;
-  let heldAny = false;
+  changedDuringReplay = false;
   try {
     await refreshIndicator();
     for (const item of items) {
@@ -330,14 +356,25 @@ async function replay() {
       } catch (error) {
         break;
       }
-      if (response.status === 409 || (response.status >= 400 && response.status < 500 && response.status !== 401)) {
-        // A conflict or bad request stays for a person to look at, but later
-        // independent queued items still get their chance to sync.
+      if (response.status === 401) {
+        // The LAN pairing cookie expired. Keep every queued action intact and
+        // pause replay until the browser pairs again.
+        authPaused = true;
+        authMessage = await errorMessage(response);
+        const pairPanel = document.getElementById("lan-pair-panel");
+        if (pairPanel) pairPanel.hidden = false;
+        break;
+      }
+      if (response.status >= 400 && response.status < 500) {
+        // A conflict, missing row, or bad request stays for a person to look at,
+        // but later independent queued items still get their chance to sync.
         await updateItem(item.id, { held: true, error: await errorMessage(response) });
-        heldAny = true;
+        changedDuringReplay = true;
         continue;
       }
       if (!response.ok) break;
+      authPaused = false;
+      authMessage = "";
       let data = null;
       try {
         data = await response.json();
@@ -345,14 +382,23 @@ async function replay() {
         data = null;
       }
       await removeItem(item.id);
+      changedDuringReplay = true;
       if (data && (data.state || data.today_view || data.version)) takeState(data);
     }
   } finally {
     replaying = false;
-    if (heldAny) await refreshState();
+    if (changedDuringReplay && !authPaused) await refreshState();
     await refreshIndicator();
     await renderPanel();
   }
+}
+
+async function resumeSync() {
+  authPaused = false;
+  authMessage = "";
+  await refreshIndicator();
+  await renderPanel();
+  await replay();
 }
 
 async function retryOne(id) {
@@ -395,6 +441,8 @@ function installPanel() {
     }
     const remove = event.target.closest("[data-sync-delete]");
     if (remove) deleteOne(Number(remove.dataset.syncDelete)).catch(() => refreshIndicator());
+    const resume = event.target.closest("[data-sync-resume]");
+    if (resume) resumeSync().catch(() => refreshIndicator());
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !panel.hidden) {
@@ -430,7 +478,7 @@ export function startOffline() {
   window.fetch = patchedFetch;
   installPanel();
   window.addEventListener("online", () => {
-    replay();
+    if (!authPaused) replay();
   });
   window.addEventListener("offline", () => {
     refreshIndicator();

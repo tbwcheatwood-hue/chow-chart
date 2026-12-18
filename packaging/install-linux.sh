@@ -20,9 +20,17 @@ DESKTOP="${HOME}/Desktop"
 mkdir -p "$BIN" "$APPS" "$ICONS"
 cp "$ROOT/web/favicon.svg" "$ICONS/chow-chart.svg"
 if [ "$PIP_MODE" -eq 1 ]; then
-  if [ ! -x "$BIN/chow-chart" ] && ! command -v chow-chart >/dev/null 2>&1; then
-    echo "No pip-installed chow-chart command was found. Run: python3 -m pip install --user ." >&2
-    exit 1
+  if [ ! -x "$BIN/chow-chart" ]; then
+    PIP_CMD="$(command -v chow-chart 2>/dev/null || true)"
+    if [ -z "$PIP_CMD" ]; then
+      echo "No pip-installed chow-chart command was found. Run: python3 -m pip install --user ." >&2
+      exit 1
+    fi
+    cat > "$BIN/chow-chart" << EOF
+#!/bin/sh
+exec "$PIP_CMD" "\$@"
+EOF
+    chmod 755 "$BIN/chow-chart"
   fi
 else
   chmod 755 "$ROOT/Launch-CHOW-Chart.sh"
