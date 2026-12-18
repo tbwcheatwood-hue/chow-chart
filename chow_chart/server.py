@@ -2,18 +2,22 @@
 
 from __future__ import annotations
 
+import email
 import json
 import mimetypes
 import re
+from email import policy
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from .photos import MAX_PHOTO_BYTES, safe_name, upload_file
 from .service import Hearth, HearthError
 
 WEB = Path(__file__).resolve().parents[1] / "web"
 MAX_JSON = 2_000_000
 MAX_BACKUP = 40_000_000
+MAX_PHOTO = MAX_PHOTO_BYTES
 _TOKEN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$")
 _ASSET_SUFFIXES = {
     ".css",
@@ -163,11 +167,38 @@ class HearthHandler(BaseHTTPRequestHandler):
         if status != 304:
             self.wfile.write(data)
 
+    def _image_bytes(self) -> bytes:
+        ctype = self.headers.get("Content-Type") or ""
+        if ctype.lower().startswith("multipart/"):
+            raw = self._body(MAX_PHOTO + 65_536)
+            return _multipart_image(raw, ctype)
+        return self._body(MAX_PHOTO)
+
+    def _serve_upload(self, name: str) -> None:
+        if not safe_name(name):
+            raise HearthError("bad_path", "That action does not exist.")
+        path = upload_file(self.hearth.home, name)
+        if not path.is_file():
+            raise HearthError("missing", "That file is not in this kitchen.")
+        suffix = path.suffix.lower()
+        if suffix in {".jpg", ".jpeg"}:
+            mime = "image/jpeg"
+        elif suffix == ".webp":
+            mime = "image/webp"
+        elif suffix == ".png":
+            mime = "image/png"
+        else:
+            mime = "application/octet-stream"
+        self._send(200, path.read_bytes(), mime)
+
     def _api(self, path: str) -> None:
         hearth = self.hearth
         parts = [part for part in path.split("/") if part]
         # ["api", ...]
         tail = parts[1:]
+        if self.command == "GET" and len(tail) == 2 and tail[0] == "uploads":
+            self._serve_upload(tail[1])
+            return
         for part in tail:
             self._require_token(part)
         if self.command == "GET" and tail == ["state"]:
@@ -209,6 +240,9 @@ class HearthHandler(BaseHTTPRequestHandler):
             if self.headers.get("X-CHOW-Restore") != "replace":
                 raise HearthError("confirm", "Restoring replaces this profile. Send the confirm header from the restore button.")
             self._send(200, hearth.restore_bytes(self._body(MAX_BACKUP)))
+            return
+        if len(tail) == 3 and tail[0] == "recipes" and tail[2] == "photo":
+            self._send(200, hearth.set_recipe_photo(tail[1], self._image_bytes()))
             return
         data = self._json()
         if tail == ["pantry", "quick"]:
@@ -263,8 +297,23 @@ class HearthHandler(BaseHTTPRequestHandler):
                 shop_item_id=data.get("shop_item_id"),
                 location=data.get("location", "fridge"),
             ))
+        elif tail == ["import"]:
+            self._send(200, hearth.import_document(data))
+        elif tail == ["recipes", "import"]:
+            self._send(200, hearth.preview_import(str(data.get("source") or ""), str(data.get("body") or ""), data.get("url") if isinstance(data.get("url"), str) else None))
         elif tail == ["recipes"]:
-            self._send(200, hearth.add_recipe(data["title"], int(data.get("servings") or 1), int(data.get("minutes") or 20), data.get("lines") or [], data.get("steps")))
+            minutes = data.get("minutes")
+            servings = data.get("servings")
+            self._send(200, hearth.add_recipe(
+                data["title"],
+                int(servings) if servings not in (None, "") else 1,
+                int(minutes) if minutes not in (None, "") else 20,
+                data.get("lines") or [],
+                data.get("steps"),
+                source_name=data.get("source_name") if isinstance(data.get("source_name"), str) else None,
+                source_note=data.get("source_note") if isinstance(data.get("source_note"), str) else None,
+                summary=data.get("summary") if isinstance(data.get("summary"), str) else None,
+            ))
         elif tail == ["week"]:
             self._send(200, hearth.set_week(data["start"]))
         elif tail == ["exclusions"]:
@@ -300,6 +349,27 @@ class HearthHandler(BaseHTTPRequestHandler):
             self._send(200, data, mime, cache_control=cache, etag=etag)
             return
         self._send(200, data, mime)
+
+
+def _multipart_image(body: bytes, content_type: str) -> bytes:
+    header = f"Content-Type: {content_type}\r\nMIME-Version: 1.0\r\n\r\n".encode("utf-8", errors="replace")
+    message = email.message_from_bytes(header + body, policy=policy.default)
+    fallback = None
+    for part in message.walk():
+        if part.get_content_maintype() == "multipart":
+            continue
+        payload = part.get_payload(decode=True)
+        if not payload:
+            continue
+        disposition = part.get_content_disposition()
+        filename = part.get_filename()
+        if filename or (part.get_content_type() or "").startswith("image/") or disposition == "attachment":
+            return payload
+        if fallback is None and disposition == "form-data":
+            fallback = payload
+    if fallback:
+        return fallback
+    raise HearthError("bad_photo", "Choose a JPEG, PNG, or WebP image.")
 
 
 def make_server(home: Path, host: str = "127.0.0.1", port: int = 8766) -> ThreadingHTTPServer:

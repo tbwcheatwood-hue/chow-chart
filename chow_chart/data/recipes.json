@@ -1,0 +1,767 @@
+{
+  "note": "Photographs are other dishes, credited in place, and are not pictures of these recipes. Recipe wording is written for C.H.O.W. Chart.",
+  "source_name": "C.H.O.W. Chart kitchen",
+  "source_note": "Written for C.H.O.W. Chart. Original wording, not a copied cookbook entry.",
+  "recipes": [
+    {
+      "id": "recipe-skillet",
+      "title": "Lemon chickpea skillet",
+      "spoken": "The skillet",
+      "summary": "A single pan of chickpeas, greens, and feta, brightened with lemon.",
+      "minutes": 25,
+      "servings": 2,
+      "photo": "photos/chana.jpg",
+      "photo_alt": "Chana masala in a dark pan, photographed from above.",
+      "photo_credit": "Simon Law, CC BY-SA 2.0, via Wikimedia Commons. The photograph shows chana masala, not this recipe.",
+      "tags": "dinner,pan",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a wide pan over medium heat.",
+          "seconds": 60
+        },
+        {
+          "text": "Cook the garlic for about a minute, until it smells sweet rather than sharp.",
+          "seconds": 60
+        },
+        {
+          "text": "Add the chickpeas and spinach with a pinch of salt. Stir until the leaves collapse.",
+          "seconds": 180
+        },
+        {
+          "text": "Break the feta over the top, squeeze the lemon, and eat from the pan or a warm plate.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "150 g spinach",
+          "ingredient_id": "spinach",
+          "quantity": 150,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "240 g chickpeas",
+          "ingredient_id": "chickpeas",
+          "quantity": 240,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 lemon",
+          "ingredient_id": "lemon",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "80 g feta",
+          "ingredient_id": "feta",
+          "quantity": 80,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 cloves garlic",
+          "ingredient_id": "garlic",
+          "quantity": 2,
+          "unit": "clove",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 tbsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 15,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-pasta",
+      "title": "Spinach pasta",
+      "spoken": "Pasta",
+      "summary": "Pasta tossed with a pan of spinach, garlic, and a little lemon.",
+      "minutes": 20,
+      "servings": 2,
+      "photo": "photos/aglio.jpg",
+      "photo_alt": "Spaghetti with garlic and oil in a white bowl.",
+      "photo_credit": "matsuyuki, CC BY-SA 2.0, via Wikimedia Commons. The photograph shows aglio e olio, not this recipe.",
+      "tags": "dinner,pasta",
+      "steps": [
+        {
+          "text": "Boil the pasta in well-salted water until just tender.",
+          "seconds": 480
+        },
+        {
+          "text": "Meanwhile wilt the spinach with the garlic and olive oil.",
+          "seconds": 180
+        },
+        {
+          "text": "Toss the drained pasta with the greens and a squeeze of lemon.",
+          "seconds": null
+        },
+        {
+          "text": "Taste for salt. Serve at once; the greens dull if they wait.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "200 g spinach",
+          "ingredient_id": "spinach",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "200 g pasta",
+          "ingredient_id": "pasta",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 clove garlic",
+          "ingredient_id": "garlic",
+          "quantity": 1,
+          "unit": "clove",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 tbsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 15,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1/2 lemon",
+          "ingredient_id": "lemon",
+          "quantity": 0.5,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-lentils",
+      "title": "Lemony lentil soup",
+      "spoken": "The lentil soup",
+      "summary": "A quiet pot of lentils, onion, and lemon. Cumin is optional and unmeasured here.",
+      "minutes": 40,
+      "servings": 4,
+      "photo": "photos/lentils.jpg",
+      "photo_alt": "A bowl of lentil soup with a spoon.",
+      "photo_credit": "Roland Unger, CC BY-SA 3.0, via Wikimedia Commons.",
+      "tags": "dinner,soup",
+      "steps": [
+        {
+          "text": "Soften the onion and garlic in the oil.",
+          "seconds": 300
+        },
+        {
+          "text": "Add the lentils and enough water to cover them by a few centimetres. Simmer until the lentils are soft.",
+          "seconds": 1500
+        },
+        {
+          "text": "Stir in the lemon. Add a pinch of cumin only if you want it.",
+          "seconds": null
+        },
+        {
+          "text": "Salt at the end. The soup thickens as it stands.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "200 g lentils",
+          "ingredient_id": "lentils",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 onion",
+          "ingredient_id": "onion",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 cloves garlic",
+          "ingredient_id": "garlic",
+          "quantity": 2,
+          "unit": "clove",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 tbsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 15,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 lemon",
+          "ingredient_id": "lemon",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "a pinch of cumin, if you like",
+          "ingredient_id": "cumin",
+          "quantity": null,
+          "unit": null,
+          "match": "confirmed",
+          "optional": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe-rice",
+      "title": "Herbed rice and eggs",
+      "spoken": "The rice and eggs",
+      "summary": "Rice cooked plainly, with eggs fried in the same kitchen minute.",
+      "minutes": 30,
+      "servings": 2,
+      "photo": "photos/rice.jpg",
+      "photo_alt": "A bowl of plain steamed rice.",
+      "photo_credit": "Ocdp, CC0, via Wikimedia Commons. The photograph shows steamed rice.",
+      "tags": "dinner",
+      "steps": [
+        {
+          "text": "Rinse the rice, then simmer it in twice its volume of water until the surface looks dry.",
+          "seconds": 900
+        },
+        {
+          "text": "Rest it off the heat, covered.",
+          "seconds": 300
+        },
+        {
+          "text": "Fry the eggs in a little oil.",
+          "seconds": 180
+        },
+        {
+          "text": "Salt both. Eat the eggs on the rice.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "160 g rice",
+          "ingredient_id": "rice",
+          "quantity": 160,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 eggs",
+          "ingredient_id": "egg",
+          "quantity": 2,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-salad",
+      "title": "Warm chickpea salad",
+      "spoken": "The chickpea salad",
+      "summary": "Chickpeas warmed through, then dressed with lemon, oil, and feta.",
+      "minutes": 15,
+      "servings": 2,
+      "photo": "photos/salad.jpg",
+      "photo_alt": "A Greek salad with tomato, cucumber, and feta.",
+      "photo_credit": "Jpatokal, CC BY-SA 4.0, via Wikimedia Commons. The photograph shows a Greek salad, not this recipe.",
+      "tags": "lunch,dinner",
+      "steps": [
+        {
+          "text": "Warm the chickpeas in a pan with the oil, just until they steam.",
+          "seconds": 180
+        },
+        {
+          "text": "Take them off the heat. Add lemon and salt.",
+          "seconds": null
+        },
+        {
+          "text": "Crumble the feta on top.",
+          "seconds": null
+        },
+        {
+          "text": "Eat warm or at room temperature the same day.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "200 g chickpeas",
+          "ingredient_id": "chickpeas",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 lemon",
+          "ingredient_id": "lemon",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "40 g feta",
+          "ingredient_id": "feta",
+          "quantity": 40,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-beans",
+      "title": "Tomato braised chickpeas",
+      "spoken": "The braise",
+      "summary": "Chickpeas simmered with tinned tomatoes and onion until the sauce is thick.",
+      "minutes": 35,
+      "servings": 3,
+      "photo": "photos/braise.jpg",
+      "photo_alt": "A dish of home-cooked ratatouille in a small pan.",
+      "photo_credit": "Jack145945, CC0, via Wikimedia Commons. The photograph shows ratatouille, not this recipe.",
+      "tags": "dinner",
+      "steps": [
+        {
+          "text": "Cook the onion in the oil until soft.",
+          "seconds": 300
+        },
+        {
+          "text": "Add the tomatoes and chickpeas. Simmer until the sauce sits up.",
+          "seconds": 1200
+        },
+        {
+          "text": "Salt, and stop while it still looks glossy.",
+          "seconds": null
+        },
+        {
+          "text": "Rest five minutes before serving.",
+          "seconds": 300
+        }
+      ],
+      "lines": [
+        {
+          "raw": "240 g chickpeas",
+          "ingredient_id": "chickpeas",
+          "quantity": 240,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "200 g tomatoes",
+          "ingredient_id": "tomatoes",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 onion",
+          "ingredient_id": "onion",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-oats",
+      "title": "Oat bowl",
+      "spoken": "The oat bowl",
+      "summary": "Oats stirred with yogurt. No sugar is required for the plan to count it.",
+      "minutes": 10,
+      "servings": 1,
+      "photo": "photos/yogurt.jpg",
+      "photo_alt": "White yogurt in a glass bowl.",
+      "photo_credit": "Rainer Zenz, CC BY-SA 3.0, via Wikimedia Commons. The photograph shows yogurt.",
+      "tags": "breakfast",
+      "steps": [
+        {
+          "text": "Stir the oats into the yogurt.",
+          "seconds": null
+        },
+        {
+          "text": "Let them sit while you set the table.",
+          "seconds": 180
+        },
+        {
+          "text": "Salt a pinch, or leave it plain.",
+          "seconds": null
+        },
+        {
+          "text": "Eat cold.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "80 g oats",
+          "ingredient_id": "oats",
+          "quantity": 80,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "150 g yogurt",
+          "ingredient_id": "yogurt",
+          "quantity": 150,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-yogurt",
+      "title": "Garlic yogurt plate",
+      "spoken": "The yogurt plate",
+      "summary": "Yogurt beaten with a little garlic and oil, for bread or vegetables you already have.",
+      "minutes": 10,
+      "servings": 2,
+      "photo": "photos/yogurt.jpg",
+      "photo_alt": "White yogurt in a glass bowl.",
+      "photo_credit": "Rainer Zenz, CC BY-SA 3.0, via Wikimedia Commons. The photograph shows yogurt.",
+      "tags": "lunch",
+      "steps": [
+        {
+          "text": "Stir the garlic into the yogurt with a pinch of salt.",
+          "seconds": null
+        },
+        {
+          "text": "Spoon the oil on top.",
+          "seconds": null
+        },
+        {
+          "text": "Taste. Raw garlic gets stronger as it sits.",
+          "seconds": null
+        },
+        {
+          "text": "Serve the same day.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "200 g yogurt",
+          "ingredient_id": "yogurt",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 clove garlic",
+          "ingredient_id": "garlic",
+          "quantity": 1,
+          "unit": "clove",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-peas",
+      "title": "Pea and egg skillet",
+      "spoken": "The pea skillet",
+      "summary": "Frozen peas warmed in oil, with eggs set on top.",
+      "minutes": 20,
+      "servings": 2,
+      "photo": "photos/egg.jpg",
+      "photo_alt": "A fried egg in a pan.",
+      "photo_credit": "Matthew Murdoch, CC BY 2.0, via Wikimedia Commons. The photograph shows a fried egg.",
+      "tags": "dinner",
+      "steps": [
+        {
+          "text": "Warm the peas in the oil until they are hot through.",
+          "seconds": 240
+        },
+        {
+          "text": "Make two spaces and crack in the eggs.",
+          "seconds": null
+        },
+        {
+          "text": "Cover until the whites set.",
+          "seconds": 180
+        },
+        {
+          "text": "Salt, and eat from the pan.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "200 g peas",
+          "ingredient_id": "peas",
+          "quantity": 200,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 eggs",
+          "ingredient_id": "egg",
+          "quantity": 2,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-garlic-rice",
+      "title": "Garlic butter rice",
+      "spoken": "The garlic rice",
+      "summary": "Rice finished with butter and garlic. Nothing else is required.",
+      "minutes": 25,
+      "servings": 3,
+      "photo": "photos/rice.jpg",
+      "photo_alt": "A bowl of plain steamed rice.",
+      "photo_credit": "Ocdp, CC0, via Wikimedia Commons. The photograph shows steamed rice.",
+      "tags": "dinner,side",
+      "steps": [
+        {
+          "text": "Simmer the rice until just tender.",
+          "seconds": 800
+        },
+        {
+          "text": "Melt the butter with the garlic in a small pan.",
+          "seconds": 60
+        },
+        {
+          "text": "Fold the garlic butter through the rice.",
+          "seconds": null
+        },
+        {
+          "text": "Salt and serve.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "180 g rice",
+          "ingredient_id": "rice",
+          "quantity": 180,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "20 g butter",
+          "ingredient_id": "butter",
+          "quantity": 20,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 cloves garlic",
+          "ingredient_id": "garlic",
+          "quantity": 2,
+          "unit": "clove",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    },
+    {
+      "id": "recipe-eggs",
+      "title": "Cupboard tomato eggs",
+      "spoken": "The tomato eggs",
+      "summary": "Eggs poached in tomatoes. Herbs stay in the recipe's own words until you match them.",
+      "minutes": 15,
+      "servings": 2,
+      "photo": "photos/shakshuka.jpg",
+      "photo_alt": "Eggs cooked in a pepper and tomato sauce.",
+      "photo_credit": "Calliopejen1, CC BY-SA 3.0, via Wikimedia Commons. The photograph shows shakshuka, not this recipe.",
+      "tags": "dinner,breakfast",
+      "steps": [
+        {
+          "text": "Simmer the tomatoes with the oil and a pinch of salt until slightly thick.",
+          "seconds": 300
+        },
+        {
+          "text": "Make two wells and add the eggs.",
+          "seconds": null
+        },
+        {
+          "text": "Cover until the whites set and the yolks are still soft.",
+          "seconds": 180
+        },
+        {
+          "text": "Add herbs only if you have them. The line is not matched for you.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "2 eggs",
+          "ingredient_id": "egg",
+          "quantity": 2,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "150 g tomatoes",
+          "ingredient_id": "tomatoes",
+          "quantity": 150,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "2 tsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 10,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "a handful of soft herbs",
+          "ingredient_id": null,
+          "quantity": null,
+          "unit": null,
+          "match": "unmatched",
+          "optional": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe-soup",
+      "title": "Freezer greens soup",
+      "spoken": "The greens soup",
+      "summary": "Spinach and peas simmered with onion. A blender is optional, not assumed.",
+      "minutes": 30,
+      "servings": 3,
+      "photo": "photos/soup.jpg",
+      "photo_alt": "A bowl of minestrone with visible vegetables.",
+      "photo_credit": "Daniel Ziegener, CC BY-SA 2.0, via Wikimedia Commons. The photograph shows minestrone, not this recipe.",
+      "tags": "dinner,soup",
+      "steps": [
+        {
+          "text": "Soften the onion in the oil.",
+          "seconds": 300
+        },
+        {
+          "text": "Add the peas, spinach, and water to barely cover. Simmer.",
+          "seconds": 600
+        },
+        {
+          "text": "Salt. Mash a few peas against the pot if you want it thicker.",
+          "seconds": null
+        },
+        {
+          "text": "Eat the day you cook it, or chill a portion and call that the leftover yourself.",
+          "seconds": null
+        }
+      ],
+      "lines": [
+        {
+          "raw": "150 g spinach",
+          "ingredient_id": "spinach",
+          "quantity": 150,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "150 g peas",
+          "ingredient_id": "peas",
+          "quantity": 150,
+          "unit": "g",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 onion",
+          "ingredient_id": "onion",
+          "quantity": 1,
+          "unit": "each",
+          "match": "confirmed",
+          "optional": 0
+        },
+        {
+          "raw": "1 tbsp olive oil",
+          "ingredient_id": "olive-oil",
+          "quantity": 15,
+          "unit": "ml",
+          "match": "confirmed",
+          "optional": 0
+        }
+      ]
+    }
+  ]
+}

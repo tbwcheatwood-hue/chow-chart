@@ -18,6 +18,7 @@
       <button type="button" id="print-week">Print week</button>
       <button type="button" id="print-shop">Print list</button>
       <a class="button" href="/api/export" download="chow-chart-export.json">Export</a>
+      <label class="button file-button">Import<input id="import-kitchen" type="file" accept="application/json,.json"></label>
       <a class="button" href="/api/backup">Backup</a>
       <label class="button file-button">Restore<input id="restore" type="file" accept=".sqlite,.db,application/octet-stream"></label>
     </div>
@@ -80,6 +81,22 @@
         <p class="kicker">The library</p>
         <h1>Recipes with a source</h1>
       </header>
+      <form id="recipe-import" class="quick no-print">
+        <label for="import-body">Paste a recipe
+          <textarea id="import-body" name="body" rows="5" placeholder="200 g spinach&#10;1 lemon&#10;&#10;Wilt the spinach."></textarea>
+        </label>
+        <div class="mast-actions">
+          <label>Kind
+            <select id="import-source" name="source">
+              <option value="text">Ingredient list</option>
+              <option value="jsonld">JSON-LD or page HTML</option>
+            </select>
+          </label>
+          <button type="submit">Preview import</button>
+        </div>
+        <p id="import-note" class="note" role="status"></p>
+      </form>
+      <article id="import-preview" hidden></article>
       <label class="search">Search recipes
         <input id="recipe-search" type="search" placeholder="chickpea, soup, egg">
       </label>
