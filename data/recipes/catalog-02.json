@@ -1,0 +1,4860 @@
+{
+ "recipes": [
+  {
+   "slug": "dijon-carrot-omelette",
+   "title": "Dijon Carrot Omelette",
+   "description": "Dijon egg with carrot and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the butter in a nonstick skillet over medium heat and cook the fresh thyme, garlic and butter and carrot until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the honey.",
+    "Slide onto plates and serve with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-mushroom-fritters",
+   "title": "Caramelized Onion Mushroom Fritters",
+   "description": "Caramelized Onion green lentil with mushroom and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "green lentil",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the mushroom and squeeze out any excess moisture.",
+    "Mix the mushroom with the green lentils, garlic, and yellow onion, fresh thyme, butter and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the butter in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "green lentils",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "plain yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mustard-grilled-salmon",
+   "title": "Mustard Grilled Salmon",
+   "description": "Mustard salmon with carrot and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic and olive oil with the butter and garlic to make a marinade, then coat the salmon.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the salmon until well marked and cooked through, turning once.",
+    "Toss the carrot with a little more oil and grill until tender.",
+    "Rest the salmon briefly, finish with the honey and lemon, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "dijon-egg-and-mushroom-cottage-pie",
+   "title": "Dijon Egg and Mushroom Cottage Pie",
+   "description": "Dijon egg with mushroom and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the fried eggs with the fresh thyme, garlic and butter and garlic in a wide pan until browned.",
+    "Add the mushroom and vegetable stock and simmer until thick and saucy.",
+    "Meanwhile boil and mash the potatoes with a little of the butter.",
+    "Spoon the filling into a baking dish and spread the mash over the top, roughing it with a fork.",
+    "Bake at 200°C (400°F) for 20 minutes until golden, then finish with the honey and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sunday-herb-roast-green-lentil-with-cabbage",
+   "title": "Sunday Herb Roast Green Lentil with Cabbage",
+   "description": "Sunday Herb green lentil with cabbage and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "green lentil",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the green lentils with the butter, fresh rosemary, fresh thyme, garlic and olive oil, and garlic.",
+    "Arrange the cabbage around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the short pasta and the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "green lentils",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-green-lentil-and-mushroom-salad",
+   "title": "Minted Green Lentil and Mushroom Salad",
+   "description": "Minted green lentil with mushroom and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "green lentil",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the green lentils if needed, then set aside to cool slightly.",
+    "Whisk the fresh mint and lemon with the butter and a pinch of salt to make the dressing.",
+    "Chop or tear the mushroom and place it in a large bowl with the short pasta.",
+    "Add the green lentils and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "green lentils",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-beef-and-carrot-sandwich",
+   "title": "Minted Beef and Carrot Sandwich",
+   "description": "Minted beef with carrot and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the beef in the butter with the garlic until golden and cooked through.",
+    "Warm or toast the sourdough bread and spread with the fresh mint and lemon.",
+    "Layer the beef with the carrot and green peas and olive oil.",
+    "Close the sandwich, press lightly, and cut in half.",
+    "Serve right away, with any extra sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "plain yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sunday-herb-salmon-and-mushroom-sheet-pan",
+   "title": "Sunday Herb Salmon and Mushroom Sheet Pan",
+   "description": "Sunday Herb salmon with mushroom and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the salmon and mushroom with the butter, garlic, and fresh rosemary, fresh thyme, garlic and olive oil.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the a pinch of salt and pepper and serve hot with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-roasted-cabbage",
+   "title": "Minted Roasted Cabbage",
+   "description": "Minted egg with cabbage and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the cabbage with the butter, garlic, and green peas and olive oil.",
+    "Roast or pan-sear the cabbage until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the fresh mint and lemon and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-egg-and-carrot-skillet",
+   "title": "Caramelized Onion Egg and Carrot Skillet",
+   "description": "Caramelized Onion egg with carrot and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the butter in a wide skillet over medium-high heat and season the fried eggs with the garlic.",
+    "Sear the fried eggs until golden and cooked through, then transfer to a plate.",
+    "Add the yellow onion, fresh thyme, butter and garlic and carrot to the same pan and cook until tender and lightly browned.",
+    "Return the fried eggs to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the potatoes or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-slow-cooker-salmon-and-cabbage",
+   "title": "Caramelized Onion Slow-Cooker Salmon and Cabbage",
+   "description": "Caramelized Onion salmon with cabbage and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the salmon, cabbage, yellow onion, fresh thyme, butter and garlic, and garlic into the slow cooker.",
+    "Pour in the vegetable stock and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the salmon with two forks and season the sauce.",
+    "Finish with the a pinch of salt and pepper and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sunday-herb-beef-and-carrot-soup",
+   "title": "Sunday Herb Beef and Carrot Soup",
+   "description": "Sunday Herb beef with carrot and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the butter in a large pot over medium heat and cook the fresh rosemary, fresh thyme, garlic and olive oil until soft and fragrant.",
+    "Add the beef and carrot and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the carrot is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "dijon-salmon-and-cabbage-stew",
+   "title": "Dijon Salmon and Cabbage Stew",
+   "description": "Dijon salmon with cabbage and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the butter in a heavy pot over medium-high heat and brown the salmon in batches.",
+    "Lower the heat, add the fresh thyme, garlic and butter and garlic, and cook until the spices smell toasted.",
+    "Add the cabbage and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the salmon and cabbage are tender.",
+    "Season to taste, scatter over the honey, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mustard-white-fish-and-broccoli-bake",
+   "title": "Mustard White Fish and Broccoli Bake",
+   "description": "Mustard white fish with broccoli and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the white fish in the butter with the garlic until lightly browned.",
+    "Combine the white fish with the broccoli and garlic and olive oil in the dish and pour over the vegetable stock.",
+    "Scatter over the honey and lemon and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "dijon-pea-omelette",
+   "title": "Dijon Pea Omelette",
+   "description": "Dijon egg with pea and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the butter in a nonstick skillet over medium heat and cook the fresh thyme, garlic and butter and pea until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the honey.",
+    "Slide onto plates and serve with the potatoes."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-spinach-fritters",
+   "title": "Caramelized Onion Spinach Fritters",
+   "description": "Caramelized Onion green lentil with spinach and long-grain rice, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "green lentil",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the spinach and squeeze out any excess moisture.",
+    "Mix the spinach with the green lentils, garlic, and yellow onion, fresh thyme, butter and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the butter in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "green lentils",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "plain yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mustard-grilled-turkey",
+   "title": "Mustard Grilled Turkey",
+   "description": "Mustard turkey with pea and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic and olive oil with the butter and garlic to make a marinade, then coat the turkey.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the turkey until well marked and cooked through, turning once.",
+    "Toss the pea with a little more oil and grill until tender.",
+    "Rest the turkey briefly, finish with the honey and lemon, and serve with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "dijon-chicken-and-spinach-cottage-pie",
+   "title": "Dijon Chicken and Spinach Cottage Pie",
+   "description": "Dijon chicken with spinach and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken with the fresh thyme, garlic and butter and garlic in a wide pan until browned.",
+    "Add the spinach and vegetable stock and simmer until thick and saucy.",
+    "Meanwhile boil and mash the potatoes with a little of the butter.",
+    "Spoon the filling into a baking dish and spread the mash over the top, roughing it with a fork.",
+    "Bake at 200°C (400°F) for 20 minutes until golden, then finish with the honey and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sunday-herb-roast-white-bean-with-broccoli",
+   "title": "Sunday Herb Roast White Bean with Broccoli",
+   "description": "Sunday Herb white bean with broccoli and potatoes, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "white bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the white beans with the butter, fresh rosemary, fresh thyme, garlic and olive oil, and garlic.",
+    "Arrange the broccoli around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the potatoes and the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-white-bean-and-spinach-salad",
+   "title": "Minted White Bean and Spinach Salad",
+   "description": "Minted white bean with spinach and quinoa, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "white bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the white beans if needed, then set aside to cool slightly.",
+    "Whisk the fresh mint and lemon with the butter and a pinch of salt to make the dressing.",
+    "Chop or tear the spinach and place it in a large bowl with the quinoa.",
+    "Add the white beans and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-white-fish-and-pea-sandwich",
+   "title": "Minted White Fish and Pea Sandwich",
+   "description": "Minted white fish with pea and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the white fish in the butter with the garlic until golden and cooked through.",
+    "Warm or toast the sourdough bread and spread with the fresh mint and lemon.",
+    "Layer the white fish with the pea and olive oil.",
+    "Close the sandwich, press lightly, and cut in half.",
+    "Serve right away, with any extra sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "plain yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sunday-herb-turkey-and-spinach-sheet-pan",
+   "title": "Sunday Herb Turkey and Spinach Sheet Pan",
+   "description": "Sunday Herb turkey with spinach and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the turkey and spinach with the butter, garlic, and fresh rosemary, fresh thyme, garlic and olive oil.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the a pinch of salt and pepper and serve hot with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "minted-roasted-broccoli",
+   "title": "Minted Roasted Broccoli",
+   "description": "Minted green lentil with broccoli and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "winter",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the broccoli with the butter, garlic, and green peas and olive oil.",
+    "Roast or pan-sear the broccoli until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the fresh mint and lemon and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-chicken-and-pea-skillet",
+   "title": "Caramelized Onion Chicken and Pea Skillet",
+   "description": "Caramelized Onion chicken with pea and sourdough bread, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the butter in a wide skillet over medium-high heat and season the chicken with the garlic.",
+    "Sear the chicken until golden and cooked through, then transfer to a plate.",
+    "Add the yellow onion, fresh thyme, butter and garlic and pea to the same pan and cook until tender and lightly browned.",
+    "Return the chicken to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the sourdough bread or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "caramelized-onion-slow-cooker-turkey-and-broccoli",
+   "title": "Caramelized Onion Slow-Cooker Turkey and Broccoli",
+   "description": "Caramelized Onion turkey with broccoli and short pasta, cooked the British way.",
+   "cuisine": "British",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "winter",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the turkey, broccoli, yellow onion, fresh thyme, butter and garlic, and garlic into the slow cooker.",
+    "Pour in the vegetable stock and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the turkey with two forks and season the sauce.",
+    "Finish with the a pinch of salt and pepper and serve with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-black-bean-and-green-bean-bake",
+   "title": "Curry Black Bean and Green Bean Bake",
+   "description": "Curry black bean with green bean and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the black beans in the olive oil with the curry powder and ground turmeric until lightly browned.",
+    "Combine the black beans with the green bean and garlic and fresh ginger in the dish and pour over the vegetable stock.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-black-bean-and-sweet-potato-bowl",
+   "title": "Garlic-Pepper Black Bean and Sweet Potato Bowl",
+   "description": "Garlic-Pepper black bean with sweet potato and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "black bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the black beans with the red pepper flakes until golden and done.",
+    "Add the sweet potato to the pan and cook until crisp-tender.",
+    "Whisk the lime with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the black beans and sweet potato, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-chicken-and-plantain-curry",
+   "title": "Jerk Chicken and Plantain Curry",
+   "description": "Jerk chicken with plantain and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a deep pan over medium heat and cook the fresh thyme and fresh ginger until fragrant.",
+    "Add the chicken and cook until lightly browned, stirring often.",
+    "Stir in the red pepper flakes and smoked paprika and plantain so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the plantain is tender and the sauce has thickened.",
+    "Finish with the a pinch of salt and pepper and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "plantain",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-okra-fritters",
+   "title": "Garlic-Pepper Okra Fritters",
+   "description": "Garlic-Pepper tofu with okra and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the okra and squeeze out any excess moisture.",
+    "Mix the okra with the tofu, red pepper flakes, and garlic and fresh thyme in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the olive oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-chickpea",
+   "title": "Tamarind Grilled Chickpea",
+   "description": "Tamarind chickpea with cabbage and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the brown sugar, garlic and fresh ginger with the olive oil and garlic to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the lime, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-one-pot-salmon-and-cabbage-rice",
+   "title": "Tamarind One-Pot Salmon and Cabbage Rice",
+   "description": "Tamarind salmon with cabbage and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the brown sugar, garlic and fresh ginger until soft.",
+    "Add the salmon and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and cabbage.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-roast-black-bean-with-green-bean",
+   "title": "Jerk Roast Black Bean with Green Bean",
+   "description": "Jerk black bean with green bean and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the black beans with the olive oil, fresh thyme and fresh ginger, and red pepper flakes and smoked paprika.",
+    "Arrange the green bean around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the long-grain rice and the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-chicken-and-corn-salad",
+   "title": "Tamarind Chicken and Corn Salad",
+   "description": "Tamarind chicken with corn and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken if needed, then set aside to cool slightly.",
+    "Whisk the lime with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the corn and place it in a large bowl with the quinoa.",
+    "Add the chicken and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-corn-sauce",
+   "title": "Curry Corn Sauce",
+   "description": "Curry tofu with corn and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the curry powder and ground turmeric and corn and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-chicken-and-plantain-sheet-pan",
+   "title": "Garlic-Pepper Chicken and Plantain Sheet Pan",
+   "description": "Garlic-Pepper chicken with plantain and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the chicken and plantain with the olive oil, red pepper flakes, and garlic and fresh thyme.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the lime and serve hot with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "plantain",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-roasted-sweet-potato",
+   "title": "Coconut-Lime Roasted Sweet Potato",
+   "description": "Coconut-Lime black bean with sweet potato and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the sweet potato with the olive oil, garlic, and garlic and fresh ginger.",
+    "Roast or pan-sear the sweet potato until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the lime and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-tofu-and-spinach-skewers",
+   "title": "Jerk Tofu and Spinach Skewers",
+   "description": "Jerk tofu with spinach and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh thyme and fresh ginger with the olive oil and red pepper flakes and smoked paprika to make a marinade, then coat the tofu.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the tofu until well marked and cooked through, turning once.",
+    "Toss the spinach with a little more oil and grill until tender.",
+    "Rest the tofu briefly, finish with the a pinch of salt and pepper, and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-tofu-and-bell-pepper-skillet",
+   "title": "Coconut-Lime Tofu and Bell Pepper Skillet",
+   "description": "Coconut-Lime tofu with bell pepper and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the tofu with the garlic.",
+    "Sear the tofu until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and fresh ginger and bell pepper to the same pan and cook until tender and lightly browned.",
+    "Return the tofu to the pan with the lime and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-slow-cooker-chicken-and-plantain",
+   "title": "Coconut-Lime Slow-Cooker Chicken and Plantain",
+   "description": "Coconut-Lime chicken with plantain and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the chicken, plantain, garlic and fresh ginger, and garlic into the slow cooker.",
+    "Pour in the coconut milk and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the chicken with two forks and season the sauce.",
+    "Finish with the lime and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "plantain",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-salmon-and-cabbage-soup",
+   "title": "Coconut-Lime Salmon and Cabbage Soup",
+   "description": "Coconut-Lime salmon with cabbage and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "salmon",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic and fresh ginger until soft and fragrant.",
+    "Add the salmon and cabbage and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the cabbage is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-tofu-and-spinach-stew",
+   "title": "Curry Tofu and Spinach Stew",
+   "description": "Curry tofu with spinach and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the tofu in batches.",
+    "Lower the heat, add the garlic and fresh ginger and curry powder and ground turmeric, and cook until the spices smell toasted.",
+    "Add the spinach and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the tofu and spinach are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-salmon-and-okra-tacos",
+   "title": "Jerk Salmon and Okra Tacos",
+   "description": "Jerk salmon with okra and corn tortillas, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry skillet until soft and pliable; wrap in a clean towel.",
+    "Cook the salmon in the olive oil with the red pepper flakes and smoked paprika until browned and cooked through.",
+    "Add the okra and the fresh thyme and fresh ginger and cook until just tender.",
+    "Taste the filling, season well, and finish with the a pinch of salt and pepper.",
+    "Pile the filling into the warm corn tortillas and serve with extra lime or sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-kidney-bean-and-spinach-bake",
+   "title": "Curry Kidney Bean and Spinach Bake",
+   "description": "Curry kidney bean with spinach and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "kidney bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the kidney beans in the olive oil with the curry powder and ground turmeric until lightly browned.",
+    "Combine the kidney beans with the spinach and garlic and fresh ginger in the dish and pour over the vegetable stock.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "kidney beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-kidney-bean-and-bell-pepper-bowl",
+   "title": "Garlic-Pepper Kidney Bean and Bell Pepper Bowl",
+   "description": "Garlic-Pepper kidney bean with bell pepper and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "kidney bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the quinoa according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the kidney beans with the red pepper flakes until golden and done.",
+    "Add the bell pepper to the pan and cook until crisp-tender.",
+    "Whisk the lime with a splash of water to make a drizzle.",
+    "Divide the quinoa between bowls, top with the kidney beans and bell pepper, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "kidney beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-shrimp-and-sweet-potato-curry",
+   "title": "Jerk Shrimp and Sweet Potato Curry",
+   "description": "Jerk shrimp with sweet potato and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a deep pan over medium heat and cook the fresh thyme and fresh ginger until fragrant.",
+    "Add the shrimp and cook until lightly browned, stirring often.",
+    "Stir in the red pepper flakes and smoked paprika and sweet potato so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the sweet potato is tender and the sauce has thickened.",
+    "Finish with the a pinch of salt and pepper and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-plantain-fritters",
+   "title": "Garlic-Pepper Plantain Fritters",
+   "description": "Garlic-Pepper tofu with plantain and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the plantain and squeeze out any excess moisture.",
+    "Mix the plantain with the tofu, red pepper flakes, and garlic and fresh thyme in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the olive oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "plantain",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-black-bean",
+   "title": "Tamarind Grilled Black Bean",
+   "description": "Tamarind black bean with corn and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the brown sugar, garlic and fresh ginger with the olive oil and garlic to make a marinade, then coat the black beans.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the black beans until well marked and cooked through, turning once.",
+    "Toss the corn with a little more oil and grill until tender.",
+    "Rest the black beans briefly, finish with the lime, and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-one-pot-white-fish-and-corn-rice",
+   "title": "Tamarind One-Pot White Fish and Corn Rice",
+   "description": "Tamarind white fish with corn and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the brown sugar, garlic and fresh ginger until soft.",
+    "Add the white fish and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and corn.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-roast-kidney-bean-with-spinach",
+   "title": "Jerk Roast Kidney Bean with Spinach",
+   "description": "Jerk kidney bean with spinach and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "kidney bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the kidney beans with the olive oil, fresh thyme and fresh ginger, and red pepper flakes and smoked paprika.",
+    "Arrange the spinach around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the quinoa and the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "kidney beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-shrimp-and-green-bean-salad",
+   "title": "Tamarind Shrimp and Green Bean Salad",
+   "description": "Tamarind shrimp with green bean and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the shrimp if needed, then set aside to cool slightly.",
+    "Whisk the lime with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the green bean and place it in a large bowl with the quinoa.",
+    "Add the shrimp and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-green-bean-sauce",
+   "title": "Curry Green Bean Sauce",
+   "description": "Curry tofu with green bean and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the curry powder and ground turmeric and green bean and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-shrimp-and-sweet-potato-sheet-pan",
+   "title": "Garlic-Pepper Shrimp and Sweet Potato Sheet Pan",
+   "description": "Garlic-Pepper shrimp with sweet potato and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the shrimp and sweet potato with the olive oil, red pepper flakes, and garlic and fresh thyme.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the lime and serve hot with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-roasted-bell-pepper",
+   "title": "Coconut-Lime Roasted Bell Pepper",
+   "description": "Coconut-Lime kidney bean with bell pepper and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the bell pepper with the olive oil, garlic, and garlic and fresh ginger.",
+    "Roast or pan-sear the bell pepper until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the lime and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-chickpea-and-okra-skewers",
+   "title": "Jerk Chickpea and Okra Skewers",
+   "description": "Jerk chickpea with okra and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh thyme and fresh ginger with the olive oil and red pepper flakes and smoked paprika to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the okra with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-chickpea-and-cabbage-skillet",
+   "title": "Coconut-Lime Chickpea and Cabbage Skillet",
+   "description": "Coconut-Lime chickpea with cabbage and quinoa, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the chickpeas with the garlic.",
+    "Sear the chickpeas until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and fresh ginger and cabbage to the same pan and cook until tender and lightly browned.",
+    "Return the chickpeas to the pan with the lime and toss for a minute.",
+    "Serve straight from the skillet with the quinoa or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

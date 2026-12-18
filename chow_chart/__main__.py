@@ -8,7 +8,7 @@ import webbrowser
 from pathlib import Path
 
 from .db import rollback_database
-from .lan import http_url, is_loopback, print_qr
+from .lan import advertised_host, http_url, is_loopback, lan_url, print_qr
 from .server import make_server
 
 
@@ -76,10 +76,12 @@ def main(argv: list[str] | None = None) -> None:
             server.hearth.close()
             raise SystemExit(2) from exc
     bound = server.server_address[1]
-    url = http_url(args.host, bound)
+    url = http_url("127.0.0.1", bound) if is_loopback(args.host) or args.host.strip("[]") in {"0.0.0.0", "::", ""} else http_url(args.host, bound)
     print(f"C.H.O.W. Chart is at {url}")
-    if not is_loopback(args.host):
-        print_qr(url)
+    if not is_loopback(args.host) or args.pin:
+        phone_host = advertised_host(args.host, pin_required=bool(args.pin))
+        if not is_loopback(phone_host):
+            print_qr(lan_url(args.host, bound, pin_required=bool(args.pin)))
     if bound != args.port:
         print(f"Port {args.port} was busy. Using {bound}.")
     print(f"Profile: {home}")

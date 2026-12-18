@@ -67,11 +67,11 @@ Opens http://127.0.0.1:8766, or the next free port. Useful flags:
 
 `CHOW_HOME` and `CHOW_PORT` override the profile directory and the starting port. The same flags work with the installed `chow-chart` command.
 
-The first empty profile is a **sample pantry** and twelve original recipes, labeled as a sample. Clear it from the banner when you want an empty kitchen. That sample is not your groceries.
+The first empty profile is a **sample pantry** and twelve original recipes, labeled as a sample. Clear it from the banner when you want an empty kitchen. That sample is not your groceries. The app also ships a searchable catalog of 716 recipes in `data/recipes/`; they are added to every profile on launch and updated by slug without touching recipes you wrote or edited.
 
 ```bash
 python3 -m unittest discover -s tests -v
-python3 -m chow_chart.validate_catalog   # sample recipes, units, duplicates, and photos
+python3 -m chow_chart.validate_catalog data/recipes --sample   # catalog and sample recipes, units, duplicates, and photos
 ```
 
 Import many recipes from JSON, JSONL, JSON-LD, or CSV. Chunks commit every 200 records, and `--progress` prints each committed count:
@@ -142,6 +142,7 @@ The server still binds to 127.0.0.1 unless you pass `--host`. With `--host 0.0.0
 chow_chart/            server, units, planner engine, importer, photo files, LAN PIN
 chow_chart/services/   pantry, planner, recipes, search, shopping
 chow_chart/data/       the sample kitchen, as JSON
+data/recipes/           the shipped recipe catalog, in validated JSON shards
 web/                   the page, ES modules, service worker, manifest, pictures
 packaging/             Linux launcher install and the optional user service
 tests/                 unittest modules

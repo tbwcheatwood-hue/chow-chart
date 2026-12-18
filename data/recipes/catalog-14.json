@@ -1,0 +1,73 @@
+{
+ "recipes": [
+  {
+   "slug": "peanut-cocoa-dates-energy-bites",
+   "title": "Peanut-Cocoa Dates Energy Bites",
+   "description": "Quick no-bake energy bites with peanut butter, cocoa powder, rolled oats.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the peanut-cocoa ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 import { $, esc, photoPicture } from "./api.js";
 import { ctx } from "./store.js";
+import { recipeArt } from "./recipe_art.js";
 
 function statusLabel(code, meal) {
   const map = {
@@ -32,9 +33,13 @@ function mealCard(meal) {
   const befores = ctx.state.week.days.flatMap((day) => day.meals.map((other) => ({ ...other, dayLabel: day.short })))
     .filter((other) => other.id !== meal.id)
     .map((other) => `<option value="${esc(other.id)}">${esc(other.dayLabel)} · ${esc(other.title)}</option>`);
+  const recipe = (ctx.state.recipes || []).find((item) => item.id === meal.recipe_id);
+  const art = meal.photo
+    ? photoPicture(meal.photo, meal.photo_alt || meal.title, "thumb")
+    : recipeArt({ title: meal.title, meal_type: meal.slot, cuisine: recipe && recipe.cuisine });
   return `
     <article class="meal" draggable="true" data-meal="${esc(meal.id)}" data-day="${esc(meal.day)}" data-slot="${esc(meal.slot)}" data-drag="meal:${esc(meal.id)}">
-      ${meal.photo ? photoPicture(meal.photo, meal.photo_alt || meal.title, "thumb") : ""}
+      ${art}
       ${meal.from_label ? `<p class="arrow-note">← ${esc(meal.from_label)}</p>` : ""}
       ${meal.produces_label ? `<p class="arrow-note">→ ${esc(meal.produces_label)}</p>` : ""}
       <header>
@@ -90,8 +95,41 @@ export function renderWeek() {
       <h2>${esc(day.short)}</h2>
       ${day.meals.map(mealCard).join("") || `<p class="empty">Nothing planned. Use Move to… on a recipe, or add tonight’s suggestion from Today.</p>`}
     </article>` : "";
+  renderWeekRail();
   renderDrawer();
   requestAnimationFrame(drawLinks);
+}
+
+function renderWeekRail() {
+  const rail = $("#week-rail");
+  if (!rail) return;
+  const meals = ctx.state.week.days.flatMap((day) => day.meals);
+  const prep = meals.filter((meal) => meal.slot === "prep" || meal.leftover_servings || meal.produces_label || meal.from_label);
+  const prepList = prep.length
+    ? prep.map((meal) => {
+        const detail = meal.produces_label || meal.from_label || (meal.leftover_servings ? `Set aside ${meal.leftover_servings} portion${meal.leftover_servings === 1 ? "" : "s"}` : "Prep ahead");
+        return `<li>${esc(meal.title)} <span class="note">(${esc(detail)})</span></li>`;
+      }).join("")
+    : `<li>Plan a meal with <strong>Save one portion</strong> to build your prep list.</li>`;
+  const shop = ctx.state.shop || {};
+  const aisles = shop.aisles || [];
+  const total = aisles.reduce((sum, aisle) => sum + aisle.items.length, 0);
+  const shopHtml = total
+    ? aisles.map((aisle, index) => {
+        const items = aisle.items.slice(0, index === 0 ? 6 : 4);
+        const more = aisle.items.length - items.length;
+        return `<div class="rail-aisle"><h3>${esc(aisle.name)}</h3><ul>${items.map((item) => `<li class="rail-item ${item.checked ? "done" : ""}"><label><input type="checkbox" data-check-item="${esc(item.id)}" ${item.checked ? "checked" : ""}> <span>${esc(item.label)}</span></label></li>`).join("")}${more > 0 ? `<li class="rail-more">+ ${more} more</li>` : ""}</ul></div>`;
+      }).join("")
+    : `<p class="note">${esc(shop.empty ? "No gaps in this week's plan." : "Nothing on the grocery list yet.")}</p>`;
+  rail.innerHTML = `
+    <section class="week-rail-card prep">
+      <h2>Sunday Batch-Prep Plan</h2>
+      <ul>${prepList}</ul>
+    </section>
+    <section class="week-rail-card grocery">
+      <h2>Grocery List <span class="rail-count">${esc(total)} item${total === 1 ? "" : "s"}</span></h2>
+      ${shopHtml}
+    </section>`;
 }
 
 export function renderDrawer() {

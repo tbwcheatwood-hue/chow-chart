@@ -300,8 +300,28 @@ class SearchContractTests(unittest.TestCase):
                 "UPDATE recipes SET meal_type='dinner', dietary_tags='[\"vegetarian\"]' WHERE id='recipe-pasta'"
             )
             home.conn.commit()
-            diet = home.search_recipes(diet=["vegetarian", "gluten-free"])
-            self.assertEqual([item["id"] for item in diet["items"]], ["recipe-skillet"])
+            expected_ids = {
+                row[0]
+                for row in home.conn.execute(
+                    "SELECT id FROM recipes WHERE LOWER(dietary_tags) LIKE '%vegetarian%' "
+                    "AND LOWER(dietary_tags) LIKE '%gluten-free%' "
+                    "AND (is_archived IS NULL OR is_archived = 0)"
+                )
+            }
+            diet_ids: list[str] = []
+            diet_total = None
+            page = 1
+            while True:
+                diet = home.search_recipes(diet=["vegetarian", "gluten-free"], limit=100, page=page)
+                diet_total = diet["total"]
+                diet_ids.extend(item["id"] for item in diet["items"])
+                if page >= diet["pages"]:
+                    break
+                page += 1
+            self.assertIn("recipe-skillet", diet_ids)
+            self.assertNotIn("recipe-pasta", diet_ids)
+            self.assertEqual(set(diet_ids), expected_ids)
+            self.assertEqual(diet_total, len(expected_ids))
             pantry = home.search_recipes(pantry_match="1", limit=100)
             titles = [item["title"] for item in pantry["items"]]
             self.assertNotIn("Unicorn stew", titles)
@@ -311,6 +331,20 @@ class SearchContractTests(unittest.TestCase):
             detail = home.recipe_view("recipe-skillet")
             self.assertIn("dietary_tags", detail)
             self.assertEqual(detail["cuisine"], None)
+            home.close()
+
+    def test_default_library_order_is_mixed_and_paginates_stably(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = kitchen(Path(tmp))
+            first = home.search_recipes(limit=40)
+            again = home.search_recipes(limit=40)
+            self.assertEqual([item["id"] for item in first["items"]], [item["id"] for item in again["items"]])
+            cuisines = {item["cuisine"] for item in first["items"] if item["cuisine"]}
+            meals = {item["meal_type"] for item in first["items"] if item["meal_type"]}
+            self.assertGreaterEqual(len(cuisines), 8)
+            self.assertGreaterEqual(len(meals), 4)
+            second = home.search_recipes(limit=40, page=2)
+            self.assertTrue(set(item["id"] for item in first["items"]).isdisjoint(item["id"] for item in second["items"]))
             home.close()
 
 
@@ -400,6 +434,38 @@ class CatalogAndBulkTests(unittest.TestCase):
                 home.conn.commit()
                 after = home.conn.execute("SELECT title FROM recipes WHERE id = ?", (row["id"],)).fetchone()
                 self.assertEqual(after["title"], "My edited toast")
+                home.close()
+            finally:
+                seed_module.catalog_directory = original
+
+    def test_catalog_sync_prunes_removed_catalog_rows_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            catalog = root / "catalog"
+            catalog.mkdir()
+            keep = self._catalog_recipe("catalog-keep")
+            gone = self._catalog_recipe("catalog-gone")
+            gone["title"] = "Catalog gone"
+            path = catalog / "shard.json"
+            path.write_text(json.dumps([keep, gone]), encoding="utf-8")
+            original = seed_module.catalog_directory
+            seed_module.catalog_directory = lambda: catalog
+            try:
+                home = kitchen(root)
+                self.assertEqual(
+                    home.conn.execute("SELECT COUNT(*) FROM recipes WHERE source_type = 'catalog'").fetchone()[0],
+                    2,
+                )
+                path.write_text(json.dumps([keep]), encoding="utf-8")
+                seed_module.sync_catalog(home.conn)
+                home.conn.commit()
+                remaining = {
+                    row[0] for row in home.conn.execute("SELECT slug FROM recipes WHERE source_type = 'catalog'")
+                }
+                self.assertEqual(remaining, {"catalog-keep"})
+                self.assertIsNotNone(
+                    home.conn.execute("SELECT 1 FROM recipes WHERE id = 'recipe-skillet'").fetchone()
+                )
                 home.close()
             finally:
                 seed_module.catalog_directory = original

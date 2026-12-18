@@ -1,0 +1,4716 @@
+{
+ "recipes": [
+  {
+   "slug": "rogan-salmon-and-spinach-stew",
+   "title": "Rogan Salmon and Spinach Stew",
+   "description": "Rogan salmon with spinach and long-grain rice, cooked the Indian way.",
+   "cuisine": "Indian",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the ghee in a heavy pot over medium-high heat and brown the salmon in batches.",
+    "Lower the heat, add the fresh ginger and garam masala and ground cumin, and cook until the spices smell toasted.",
+    "Add the spinach and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the salmon and spinach are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garam masala",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ghee",
+     "quantity": 25,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-turkey-and-eggplant-bake",
+   "title": "Coconut Turkey and Eggplant Bake",
+   "description": "Coconut turkey with eggplant and long-grain rice, cooked the Indian way.",
+   "cuisine": "Indian",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the turkey in the ghee with the ground turmeric, ground cumin and ground coriander until lightly browned.",
+    "Combine the turkey with the eggplant and garlic in the dish and pour over the coconut milk.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ghee",
+     "quantity": 25,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "palak-chickpea-and-green-bean-bowl",
+   "title": "Palak Chickpea and Green Bean Bowl",
+   "description": "Palak chickpea with green bean and quinoa, cooked the Indian way.",
+   "cuisine": "Indian",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the quinoa according to the package directions and keep warm.",
+    "Warm the ghee in a skillet and cook the chickpeas with the garam masala and ground cumin until golden and done.",
+    "Add the green bean to the pan and cook until crisp-tender.",
+    "Whisk the a pinch of salt and pepper with a splash of water to make a drizzle.",
+    "Divide the quinoa between bowls, top with the chickpeas and green bean, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garam masala",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ghee",
+     "quantity": 25,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-paneer-and-sweet-potato-curry",
+   "title": "Coconut Paneer and Sweet Potato Curry",
+   "description": "Coconut paneer with sweet potato and flatbread, cooked the Indian way.",
+   "cuisine": "Indian",
+   "main_protein": "paneer",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the ghee in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the paneer and cook until lightly browned, stirring often.",
+    "Stir in the ground turmeric, ground cumin and ground coriander and sweet potato so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the sweet potato is tender and the sauce has thickened.",
+    "Finish with the a pinch of salt and pepper and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "paneer",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ghee",
+     "quantity": 25,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "rogan-spinach-omelette",
+   "title": "Rogan Spinach Omelette",
+   "description": "Rogan egg with spinach and quinoa, cooked the Indian way.",
+   "cuisine": "Indian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the ghee in a nonstick skillet over medium heat and cook the fresh ginger and spinach until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "garam masala",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ghee",
+     "quantity": 25,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-white-fish-and-butternut-squash-bake",
+   "title": "Tuscan White Fish and Butternut Squash Bake",
+   "description": "Tuscan white fish with butternut squash and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the white fish in the olive oil with the garlic until lightly browned.",
+    "Combine the white fish with the butternut squash and sun-dried tomatoes, baby spinach and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the parmesan and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the spaghetti."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "butternut squash",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh mozzarella",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "spaghetti",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-broccoli-omelette",
+   "title": "Arrabbiata Broccoli Omelette",
+   "description": "Arrabbiata egg with broccoli and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and olive oil and broccoli until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the polenta."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-chicken-and-spinach-pasta",
+   "title": "Tuscan Chicken and Spinach Pasta",
+   "description": "Tuscan chicken with spinach and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Bring a large pot of salted water to a boil and cook the short pasta until just tender; reserve a cup of pasta water.",
+    "Warm the olive oil in a wide pan over medium-high heat, then cook the chicken until browned and cooked through.",
+    "Add the sun-dried tomatoes and garlic and spinach and cook until the vegetables are just tender.",
+    "Toss in the short pasta, a splash of pasta water, and the parmesan until glossy.",
+    "Taste, adjust the seasoning, and serve hot with a little extra grated cheese or herbs if you have them."
+   ],
+   "ingredients": [
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-roast-chickpea-with-kale",
+   "title": "Tuscan Roast Chickpea with Kale",
+   "description": "Tuscan chickpea with kale and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the chickpeas with the olive oil, sun-dried tomatoes, baby spinach and garlic, and garlic.",
+    "Arrange the kale around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the farro and the parmesan."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "kale",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-turkey-and-cherry-tomato-salad",
+   "title": "Lemon-Herb Turkey and Cherry Tomato Salad",
+   "description": "Lemon-Herb turkey with cherry tomato and quinoa, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the turkey if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the cherry tomato and place it in a large bowl with the quinoa.",
+    "Add the turkey and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-mushroom-sauce",
+   "title": "Balsamic Mushroom Sauce",
+   "description": "Balsamic tofu with mushroom and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the olive oil, fresh rosemary and garlic gently until fragrant.",
+    "Add the garlic and mushroom and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the balsamic vinegar and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-chickpea-and-zucchini-sheet-pan",
+   "title": "Pesto Chickpea and Zucchini Sheet Pan",
+   "description": "Pesto chickpea with zucchini and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the chickpeas and zucchini with the olive oil, garlic, and garlic.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the fresh basil, parmesan and almonds and serve hot with the farro."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-roasted-spinach",
+   "title": "Lemon-Herb Roasted Spinach",
+   "description": "Lemon-Herb tofu with spinach and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the spinach with the olive oil, garlic, and garlic and olive oil.",
+    "Roast or pan-sear the spinach until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the lemon and fresh parsley and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-chicken-and-eggplant-skillet",
+   "title": "Balsamic Chicken and Eggplant Skillet",
+   "description": "Balsamic chicken with eggplant and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the chicken with the garlic.",
+    "Sear the chicken until golden and cooked through, then transfer to a plate.",
+    "Add the olive oil, fresh rosemary and garlic and eggplant to the same pan and cook until tender and lightly browned.",
+    "Return the chicken to the pan with the balsamic vinegar and toss for a minute.",
+    "Serve straight from the skillet with the short pasta or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-white-fish-and-mushroom-soup",
+   "title": "Pesto White Fish and Mushroom Soup",
+   "description": "Pesto white fish with mushroom and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the white fish and mushroom and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the mushroom is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the fresh basil, parmesan and almonds before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spaghetti",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-chickpea-and-kale-stew",
+   "title": "Arrabbiata Chickpea and Kale Stew",
+   "description": "Arrabbiata chickpea with kale and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the chickpeas in batches.",
+    "Lower the heat, add the garlic and olive oil and red pepper flakes, and cook until the spices smell toasted.",
+    "Add the kale and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the chickpeas and kale are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the farro."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "kale",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "farro",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-tofu-and-spinach-bake",
+   "title": "Tuscan Tofu and Spinach Bake",
+   "description": "Tuscan tofu with spinach and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the tofu in the olive oil with the garlic until lightly browned.",
+    "Combine the tofu with the spinach and sun-dried tomatoes and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the parmesan and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the farro."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh mozzarella",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "farro",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-kale-omelette",
+   "title": "Arrabbiata Kale Omelette",
+   "description": "Arrabbiata egg with kale and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and olive oil and kale until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "kale",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-shrimp-and-cherry-tomato-pasta",
+   "title": "Tuscan Shrimp and Cherry Tomato Pasta",
+   "description": "Tuscan shrimp with cherry tomato and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Bring a large pot of salted water to a boil and cook the spaghetti until just tender; reserve a cup of pasta water.",
+    "Warm the olive oil in a wide pan over medium-high heat, then cook the shrimp until browned and cooked through.",
+    "Add the sun-dried tomatoes, baby spinach and garlic and cherry tomato and cook until the vegetables are just tender.",
+    "Toss in the spaghetti, a splash of pasta water, and the parmesan until glossy.",
+    "Taste, adjust the seasoning, and serve hot with a little extra grated cheese or herbs if you have them."
+   ],
+   "ingredients": [
+    {
+     "name": "spaghetti",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-roast-white-bean-with-butternut-squash",
+   "title": "Tuscan Roast White Bean with Butternut Squash",
+   "description": "Tuscan white bean with butternut squash and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the white beans with the olive oil, sun-dried tomatoes, baby spinach and garlic, and garlic.",
+    "Arrange the butternut squash around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the polenta and the parmesan."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butternut squash",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-pork-and-zucchini-salad",
+   "title": "Lemon-Herb Pork and Zucchini Salad",
+   "description": "Lemon-Herb pork with zucchini and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "pork",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the pork if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the zucchini and place it in a large bowl with the short pasta.",
+    "Add the pork and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-eggplant-sauce",
+   "title": "Balsamic Eggplant Sauce",
+   "description": "Balsamic tofu with eggplant and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the olive oil, fresh rosemary and garlic gently until fragrant.",
+    "Add the garlic and eggplant and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the balsamic vinegar and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-white-bean-and-mushroom-sheet-pan",
+   "title": "Pesto White Bean and Mushroom Sheet Pan",
+   "description": "Pesto white bean with mushroom and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white bean",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the white beans and mushroom with the olive oil, garlic, and garlic.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the fresh basil, parmesan and almonds and serve hot with the polenta."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-roasted-cherry-tomato",
+   "title": "Lemon-Herb Roasted Cherry Tomato",
+   "description": "Lemon-Herb tofu with cherry tomato and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the cherry tomato with the olive oil, garlic, and garlic and olive oil.",
+    "Roast or pan-sear the cherry tomato until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the lemon and fresh parsley and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-shrimp-and-broccoli-skillet",
+   "title": "Balsamic Shrimp and Broccoli Skillet",
+   "description": "Balsamic shrimp with broccoli and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the shrimp with the garlic.",
+    "Sear the shrimp until golden and cooked through, then transfer to a plate.",
+    "Add the olive oil, fresh rosemary and garlic and broccoli to the same pan and cook until tender and lightly browned.",
+    "Return the shrimp to the pan with the balsamic vinegar and toss for a minute.",
+    "Serve straight from the skillet with the spaghetti or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "spaghetti",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-tofu-and-eggplant-soup",
+   "title": "Pesto Tofu and Eggplant Soup",
+   "description": "Pesto tofu with eggplant and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the tofu and eggplant and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the eggplant is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the fresh basil, parmesan and almonds before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-white-bean-and-butternut-squash-stew",
+   "title": "Arrabbiata White Bean and Butternut Squash Stew",
+   "description": "Arrabbiata white bean with butternut squash and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the white beans in batches.",
+    "Lower the heat, add the garlic and olive oil and red pepper flakes, and cook until the spices smell toasted.",
+    "Add the butternut squash and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the white beans and butternut squash are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the polenta."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "butternut squash",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "polenta",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-chickpea-and-cherry-tomato-bake",
+   "title": "Tuscan Chickpea and Cherry Tomato Bake",
+   "description": "Tuscan chickpea with cherry tomato and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the chickpeas in the olive oil with the garlic until lightly browned.",
+    "Combine the chickpeas with the cherry tomato and sun-dried tomatoes, baby spinach and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the parmesan and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the polenta."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh mozzarella",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "polenta",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-butternut-squash-omelette",
+   "title": "Arrabbiata Butternut Squash Omelette",
+   "description": "Arrabbiata egg with butternut squash and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and olive oil and butternut squash until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the spaghetti."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "butternut squash",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-white-fish-and-zucchini-pasta",
+   "title": "Tuscan White Fish and Zucchini Pasta",
+   "description": "Tuscan white fish with zucchini and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Bring a large pot of salted water to a boil and cook the short pasta until just tender; reserve a cup of pasta water.",
+    "Warm the olive oil in a wide pan over medium-high heat, then cook the white fish until browned and cooked through.",
+    "Add the sun-dried tomatoes, baby spinach and garlic and zucchini and cook until the vegetables are just tender.",
+    "Toss in the short pasta, a splash of pasta water, and the parmesan until glossy.",
+    "Taste, adjust the seasoning, and serve hot with a little extra grated cheese or herbs if you have them."
+   ],
+   "ingredients": [
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-roast-turkey-with-spinach",
+   "title": "Tuscan Roast Turkey with Spinach",
+   "description": "Tuscan turkey with spinach and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the turkey with the olive oil, sun-dried tomatoes and garlic, and garlic.",
+    "Arrange the spinach around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the short pasta and the parmesan."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-chicken-and-mushroom-salad",
+   "title": "Lemon-Herb Chicken and Mushroom Salad",
+   "description": "Lemon-Herb chicken with mushroom and quinoa, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the mushroom and place it in a large bowl with the quinoa.",
+    "Add the chicken and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-broccoli-sauce",
+   "title": "Balsamic Broccoli Sauce",
+   "description": "Balsamic chickpea with broccoli and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the olive oil, fresh rosemary and garlic gently until fragrant.",
+    "Add the garlic and broccoli and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the balsamic vinegar and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-turkey-and-eggplant-sheet-pan",
+   "title": "Pesto Turkey and Eggplant Sheet Pan",
+   "description": "Pesto turkey with eggplant and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the turkey and eggplant with the olive oil, garlic, and garlic.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the fresh basil, parmesan and almonds and serve hot with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-roasted-zucchini",
+   "title": "Lemon-Herb Roasted Zucchini",
+   "description": "Lemon-Herb tofu with zucchini and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the zucchini with the olive oil, garlic, and garlic and olive oil.",
+    "Roast or pan-sear the zucchini until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the lemon and fresh parsley and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-white-fish-and-kale-skillet",
+   "title": "Balsamic White Fish and Kale Skillet",
+   "description": "Balsamic white fish with kale and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the white fish with the garlic.",
+    "Sear the white fish until golden and cooked through, then transfer to a plate.",
+    "Add the olive oil, fresh rosemary and garlic and kale to the same pan and cook until tender and lightly browned.",
+    "Return the white fish to the pan with the balsamic vinegar and toss for a minute.",
+    "Serve straight from the skillet with the farro or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "kale",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "farro",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-chickpea-and-broccoli-soup",
+   "title": "Pesto Chickpea and Broccoli Soup",
+   "description": "Pesto chickpea with broccoli and polenta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the chickpeas and broccoli and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the broccoli is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the fresh basil, parmesan and almonds before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-turkey-and-spinach-stew",
+   "title": "Arrabbiata Turkey and Spinach Stew",
+   "description": "Arrabbiata turkey with spinach and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the turkey in batches.",
+    "Lower the heat, add the garlic and olive oil and red pepper flakes, and cook until the spices smell toasted.",
+    "Add the spinach and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the turkey and spinach are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-white-bean-and-zucchini-bake",
+   "title": "Tuscan White Bean and Zucchini Bake",
+   "description": "Tuscan white bean with zucchini and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "white bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the white beans in the olive oil with the garlic until lightly browned.",
+    "Combine the white beans with the zucchini and sun-dried tomatoes, baby spinach and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the parmesan and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the short pasta."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh mozzarella",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "arrabbiata-spinach-omelette",
+   "title": "Arrabbiata Spinach Omelette",
+   "description": "Arrabbiata egg with spinach and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and olive oil and spinach until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the farro."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-tofu-and-mushroom-pasta",
+   "title": "Tuscan Tofu and Mushroom Pasta",
+   "description": "Tuscan tofu with mushroom and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Bring a large pot of salted water to a boil and cook the short pasta until just tender; reserve a cup of pasta water.",
+    "Warm the olive oil in a wide pan over medium-high heat, then cook the tofu until browned and cooked through.",
+    "Add the sun-dried tomatoes, baby spinach and garlic and mushroom and cook until the vegetables are just tender.",
+    "Toss in the short pasta, a splash of pasta water, and the parmesan until glossy.",
+    "Taste, adjust the seasoning, and serve hot with a little extra grated cheese or herbs if you have them."
+   ],
+   "ingredients": [
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tuscan-roast-pork-with-cherry-tomato",
+   "title": "Tuscan Roast Pork with Cherry Tomato",
+   "description": "Tuscan pork with cherry tomato and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the pork with the olive oil, sun-dried tomatoes, baby spinach and garlic, and garlic.",
+    "Arrange the cherry tomato around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the spaghetti and the parmesan."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sun-dried tomatoes",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-shrimp-and-eggplant-salad",
+   "title": "Lemon-Herb Shrimp and Eggplant Salad",
+   "description": "Lemon-Herb shrimp with eggplant and farro, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the shrimp if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the eggplant and place it in a large bowl with the farro.",
+    "Add the shrimp and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "farro",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "balsamic-kale-sauce",
+   "title": "Balsamic Kale Sauce",
+   "description": "Balsamic white bean with kale and short pasta, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the olive oil, fresh rosemary and garlic gently until fragrant.",
+    "Add the garlic and kale and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the balsamic vinegar and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "kale",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fresh rosemary",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "balsamic vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "pesto-pork-and-broccoli-sheet-pan",
+   "title": "Pesto Pork and Broccoli Sheet Pan",
+   "description": "Pesto pork with broccoli and spaghetti, cooked the Italian way.",
+   "cuisine": "Italian",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the pork and broccoli with the olive oil, garlic, and garlic.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the fresh basil, parmesan and almonds and serve hot with the spaghetti."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "parmesan",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-tofu-and-cabbage-bowl",
+   "title": "Teriyaki Tofu and Cabbage Bowl",
+   "description": "Teriyaki tofu with cabbage and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the soba noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the tofu with the garlic until golden and done.",
+    "Add the cabbage to the pan and cook until crisp-tender.",
+    "Whisk the honey and sesame seeds with a splash of water to make a drizzle.",
+    "Divide the soba noodles between bowls, top with the tofu and cabbage, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-eggplant-omelette",
+   "title": "Miso Eggplant Omelette",
+   "description": "Miso egg with eggplant and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and eggplant until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the spring onions and sesame seeds.",
+    "Slide onto plates and serve with the soba noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-cabbage-fritters",
+   "title": "Mirin-Glazed Cabbage Fritters",
+   "description": "Mirin-Glazed tofu with cabbage and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the cabbage and squeeze out any excess moisture.",
+    "Mix the cabbage with the tofu, garlic, and sugar and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the spring onions."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-chicken-and-snap-pea-noodles",
+   "title": "Mirin-Glazed Chicken and Snap Pea Noodles",
+   "description": "Mirin-Glazed chicken with snap pea and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the chicken in the vegetable oil until cooked, then add the sugar and fresh ginger and snap pea.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-one-pot-egg-and-mushroom-rice",
+   "title": "Citrus-Soy One-Pot Egg and Mushroom Rice",
+   "description": "Citrus-Soy egg with mushroom and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the orange, fresh ginger and toasted sesame oil until soft.",
+    "Add the fried eggs and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and mushroom.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-white-fish-and-sweet-potato-salad",
+   "title": "Sesame-Ginger White Fish and Sweet Potato Salad",
+   "description": "Sesame-Ginger white fish with sweet potato and quinoa, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the white fish if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the sweet potato and place it in a large bowl with the quinoa.",
+    "Add the white fish and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-bok-choy-sauce",
+   "title": "Citrus-Soy Bok Choy Sauce",
+   "description": "Citrus-Soy tofu with bok choy and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the orange, fresh ginger and toasted sesame oil gently until fragrant.",
+    "Add the garlic and bok choy and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-roasted-cucumber",
+   "title": "Sesame-Ginger Roasted Cucumber",
+   "description": "Sesame-Ginger tofu with cucumber and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the cucumber with the vegetable oil, garlic, and toasted sesame oil and fresh ginger.",
+    "Roast or pan-sear the cucumber until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the sesame seeds and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-tempeh-and-broccoli-skewers",
+   "title": "Teriyaki Tempeh and Broccoli Skewers",
+   "description": "Teriyaki tempeh with broccoli and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tempeh",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and garlic to make a marinade, then coat the tempeh.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the tempeh until well marked and cooked through, turning once.",
+    "Toss the broccoli with a little more oil and grill until tender.",
+    "Rest the tempeh briefly, finish with the honey and sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "tempeh",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-salmon-and-bok-choy-stir-fry",
+   "title": "Miso Salmon and Bok Choy Stir-Fry",
+   "description": "Miso salmon with bok choy and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the white miso and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the salmon until almost cooked.",
+    "Add the garlic and bok choy and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the salmon and bok choy and thickens slightly.",
+    "Serve over the hot long-grain rice with the spring onions and sesame seeds scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

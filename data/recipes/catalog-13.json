@@ -1,0 +1,3920 @@
+{
+ "recipes": [
+  {
+   "slug": "apple-cinnamon-strawberry-overnight-oats",
+   "title": "Apple-Cinnamon Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "apple-cinnamon-mango-overnight-oats",
+   "title": "Apple-Cinnamon Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "apple-cinnamon-overnight-oats",
+   "title": "Apple-Cinnamon Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "apple-cinnamon-peach-overnight-oats",
+   "title": "Apple-Cinnamon Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-banana-overnight-oats",
+   "title": "Coconut-Mango Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-blueberry-overnight-oats",
+   "title": "Coconut-Mango Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-strawberry-overnight-oats",
+   "title": "Coconut-Mango Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-overnight-oats",
+   "title": "Coconut-Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-apple-overnight-oats",
+   "title": "Coconut-Mango Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "coconut-mango-peach-overnight-oats",
+   "title": "Coconut-Mango Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a coconut-mango twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the coconut milk, mango, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-banana-overnight-oats",
+   "title": "Cocoa-Almond Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-blueberry-overnight-oats",
+   "title": "Cocoa-Almond Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-strawberry-overnight-oats",
+   "title": "Cocoa-Almond Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-mango-overnight-oats",
+   "title": "Cocoa-Almond Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-apple-overnight-oats",
+   "title": "Cocoa-Almond Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-peach-overnight-oats",
+   "title": "Cocoa-Almond Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a cocoa-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the cocoa powder, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-banana-overnight-oats",
+   "title": "Strawberry-Chia Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-blueberry-overnight-oats",
+   "title": "Strawberry-Chia Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-overnight-oats",
+   "title": "Strawberry-Chia Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-mango-overnight-oats",
+   "title": "Strawberry-Chia Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-apple-overnight-oats",
+   "title": "Strawberry-Chia Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "strawberry-chia-peach-overnight-oats",
+   "title": "Strawberry-Chia Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a strawberry-chia twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the strawberries, chia seeds, honey until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-banana-overnight-oats",
+   "title": "Peach-Almond Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-blueberry-overnight-oats",
+   "title": "Peach-Almond Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-strawberry-overnight-oats",
+   "title": "Peach-Almond Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-mango-overnight-oats",
+   "title": "Peach-Almond Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-apple-overnight-oats",
+   "title": "Peach-Almond Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peach-almond-overnight-oats",
+   "title": "Peach-Almond Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a peach-almond twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the peach, almonds, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "cocoa-almond-dates-energy-bites",
+   "title": "Cocoa-Almond Dates Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, almonds, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "cocoa-almond-oats-energy-bites",
+   "title": "Cocoa-Almond Oats Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, almonds, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "cocoa-almond-almonds-energy-bites",
+   "title": "Cocoa-Almond Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, almonds, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "peanut-butter-banana-dates-energy-bites",
+   "title": "Peanut Butter-Banana Dates Energy Bites",
+   "description": "Quick no-bake energy bites with peanut butter, banana, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the peanut butter-banana ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "peanut-butter-banana-oats-energy-bites",
+   "title": "Peanut Butter-Banana Oats Energy Bites",
+   "description": "Quick no-bake energy bites with peanut butter, banana, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the peanut butter-banana ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "peanut-butter-banana-almonds-energy-bites",
+   "title": "Peanut Butter-Banana Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with peanut butter, banana, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the peanut butter-banana ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "cocoa-oat-dates-energy-bites",
+   "title": "Cocoa-Oat Dates Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, rolled oats, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "cocoa-oat-oats-energy-bites",
+   "title": "Cocoa-Oat Oats Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, rolled oats, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "cocoa-oat-almonds-energy-bites",
+   "title": "Cocoa-Oat Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with cocoa powder, rolled oats, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the cocoa-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cocoa powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "dates-coconut-dates-energy-bites",
+   "title": "Dates-Coconut Dates Energy Bites",
+   "description": "Quick no-bake energy bites with medjool dates, coconut milk, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the dates-coconut ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "dates-coconut-oats-energy-bites",
+   "title": "Dates-Coconut Oats Energy Bites",
+   "description": "Quick no-bake energy bites with medjool dates, coconut milk, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the dates-coconut ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "dates-coconut-almonds-energy-bites",
+   "title": "Dates-Coconut Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with medjool dates, coconut milk, vanilla extract.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the dates-coconut ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "maple-almond-dates-energy-bites",
+   "title": "Maple-Almond Dates Energy Bites",
+   "description": "Quick no-bake energy bites with maple syrup, almonds, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the maple-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "maple-almond-oats-energy-bites",
+   "title": "Maple-Almond Oats Energy Bites",
+   "description": "Quick no-bake energy bites with maple syrup, almonds, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the maple-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "maple-almond-almonds-energy-bites",
+   "title": "Maple-Almond Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with maple syrup, almonds, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the maple-almond ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "pumpkin-spice-dates-energy-bites",
+   "title": "Pumpkin-Spice Dates Energy Bites",
+   "description": "Quick no-bake energy bites with pumpkin seeds, ground cinnamon, maple syrup.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the pumpkin-spice ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "pumpkin-spice-oats-energy-bites",
+   "title": "Pumpkin-Spice Oats Energy Bites",
+   "description": "Quick no-bake energy bites with pumpkin seeds, ground cinnamon, maple syrup.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the pumpkin-spice ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "pumpkin-spice-almonds-energy-bites",
+   "title": "Pumpkin-Spice Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with pumpkin seeds, ground cinnamon, maple syrup.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the pumpkin-spice ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "tahini-date-dates-energy-bites",
+   "title": "Tahini-Date Dates Energy Bites",
+   "description": "Quick no-bake energy bites with tahini, medjool dates, sesame seeds.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the tahini-date ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "tahini-date-oats-energy-bites",
+   "title": "Tahini-Date Oats Energy Bites",
+   "description": "Quick no-bake energy bites with tahini, medjool dates, sesame seeds.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the tahini-date ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "tahini-date-almonds-energy-bites",
+   "title": "Tahini-Date Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with tahini, medjool dates, sesame seeds.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the tahini-date ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "chia-berry-dates-energy-bites",
+   "title": "Chia-Berry Dates Energy Bites",
+   "description": "Quick no-bake energy bites with chia seeds, blueberries, honey.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the chia-berry ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "chia-berry-oats-energy-bites",
+   "title": "Chia-Berry Oats Energy Bites",
+   "description": "Quick no-bake energy bites with chia seeds, blueberries, honey.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the chia-berry ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "chia-berry-almonds-energy-bites",
+   "title": "Chia-Berry Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with chia seeds, blueberries, honey.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the chia-berry ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "apple-oat-dates-energy-bites",
+   "title": "Apple-Oat Dates Energy Bites",
+   "description": "Quick no-bake energy bites with apple, rolled oats, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the apple-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "apple-oat-oats-energy-bites",
+   "title": "Apple-Oat Oats Energy Bites",
+   "description": "Quick no-bake energy bites with apple, rolled oats, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the apple-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  },
+  {
+   "slug": "apple-oat-almonds-energy-bites",
+   "title": "Apple-Oat Almonds Energy Bites",
+   "description": "Quick no-bake energy bites with apple, rolled oats, ground cinnamon.",
+   "cuisine": "American",
+   "main_protein": "plant protein",
+   "meal_type": "snack",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Blend the dates, oats, and nuts or seeds in a food processor until finely chopped.",
+    "Add the apple-oat ingredients and pulse until the mixture holds together when squeezed.",
+    "Roll into small bite-size balls with slightly damp hands.",
+    "Chill for 30 minutes to firm up, then store in a covered container."
+   ],
+   "ingredients": [
+    {
+     "name": "medjool dates",
+     "quantity": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rolled oats",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pumpkin seeds",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep in a covered container in the fridge for up to 1 week."
+  }
+ ]
+}

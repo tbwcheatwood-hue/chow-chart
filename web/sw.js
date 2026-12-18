@@ -1,6 +1,6 @@
 /* Cache the chart shell. The kitchen record stays on GET /api/state. */
 
-const CACHE = "chow-chart-shell-v2";
+const CACHE = "chow-chart-shell-v3";
 const SHELL = [
   "/",
   "/index.html",

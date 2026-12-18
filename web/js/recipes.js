@@ -99,15 +99,15 @@ function card(recipe) {
   const status = availability
     ? `<span class="status ${recipe.availability === "can_cook_now" ? "status-ok" : recipe.availability === "planned" ? "status-plan" : "status-short"}">${esc(availability)}</span>`
     : "";
-  const bits = [recipe.cuisine, recipe.meal_type, recipe.source_name].filter(Boolean);
   const minutes = minutesOf(recipe);
-  if (minutes != null && minutes !== "") bits.push(`${minutes} min`);
+  const meal = labelize(recipe.meal_type || "Recipe");
+  const bits = [recipe.cuisine, recipe.difficulty].filter(Boolean);
   return `
     <button type="button" class="recipe" data-open-recipe="${esc(recipe.id)}">
       ${recipePhoto(recipe, "thumb")}
       <span>
-        ${status}
-        ${badge}
+        <span class="recipe-meal">${esc(meal)}${minutes != null && minutes !== "" ? ` · ${esc(minutes)} min` : ""}</span>
+        ${status || badge ? `<span class="recipe-badges">${status}${badge}</span>` : ""}
         <h3>${esc(recipe.title)}</h3>
         <span class="note">${esc(bits.join(" · "))}</span>
       </span>
@@ -410,7 +410,7 @@ function ingredientEntries(recipe) {
   const missing = new Set((recipe.pantry && recipe.pantry.missing || []).map((name) => String(name).toLowerCase()));
   const source = Array.isArray(recipe.lines) && recipe.lines.length ? recipe.lines : (recipe.ingredients || []);
   return source.map((line) => {
-    const name = line.raw_text || line.name || "";
+    const name = line.name || line.raw_text || "";
     let status = line.status || "";
     if (!status && recipe.pantry) {
       status = missing.has(String(line.name || name).toLowerCase()) ? "missing" : "on_hand";
@@ -533,32 +533,54 @@ function drawDetail(recipe, servings) {
   if (root) root.hidden = false;
   document.body.classList.add("drawer-open");
   detail.dataset.baseServings = String(drawerBaseServings);
+  const pills = [
+    ...[recipe.cuisine, recipe.meal_type ? labelize(recipe.meal_type) : "", Number(recipe.servings) ? `Serves ${recipe.servings}` : ""]
+      .filter(Boolean).map((text) => `<span class="tag-pill soft">${esc(text)}</span>`),
+    ...(Array.isArray(recipe.dietary_tags) ? recipe.dietary_tags : []).slice(0, 4)
+      .map((tag) => `<span class="tag-pill">${esc(labelize(tag))}</span>`),
+    ...(recipe.difficulty ? [`<span class="tag-pill alt">${esc(labelize(recipe.difficulty))}</span>`] : []),
+  ].join("");
+  const metaLine = [metaBits(recipe).join(" · "), equipment, diets].filter(Boolean).join(" · ");
   detail.innerHTML = `
     <div class="recipe-drawer-bar">
-      <button type="button" id="recipe-drawer-close">Close</button>
+      <button type="button" id="recipe-drawer-close">‹ All Recipes</button>
+      <span class="note">${esc(recipe.source_name || "Recipe library")}</span>
     </div>
-    ${recipePhoto(recipe, "detail")}
-    <p class="kicker">${esc(recipe.source_name || recipe.cuisine || "Recipe")}</p>
-    <h2 id="recipe-drawer-title" tabindex="-1">${esc(recipe.title)}</h2>
-    <p>${esc(recipe.description || recipe.summary || "")}</p>
-    <p class="note">${esc(metaBits(recipe).join(" · "))}</p>
-    ${equipment ? `<p class="note">${esc(equipment)}</p>` : ""}
-    ${diets ? `<p class="note">${esc(diets)}</p>` : ""}
-    ${recipe.source_note ? `<p class="note">${esc(recipe.source_note)}</p>` : ""}
-    <label class="scale">Servings
-      <input id="drawer-servings" type="number" min="1" step="1" value="${esc(portion)}">
-    </label>
-    <ul class="recipe-lines">${lines}</ul>
-    ${steps ? `<h3>Steps</h3><ol class="recipe-steps">${steps}</ol>` : ""}
-    ${storageHtml(recipe.storage_notes)}
-    <p class="credit">${esc(recipe.photo_credit || "")}</p>
-    <div class="hero-actions">
-      <label>Day <select id="plan-day">${(ctx.state.week.days || []).map((day) => `<option value="${esc(day.date)}">${esc(day.label)}</option>`).join("")}</select></label>
-      <button type="button" class="primary" data-plan-recipe="${esc(recipe.id)}">Add to week</button>
-      ${missing.length ? `<button type="button" id="add-missing">Add missing to shop</button>` : ""}
-      <label class="button file-button">Photo
-        <input id="recipe-photo" type="file" accept="image/jpeg,image/png,image/webp" data-recipe="${esc(recipe.id)}">
-      </label>
+    <div class="detail-hero">
+      <div class="detail-photo">${recipePhoto(recipe, "detail")}</div>
+      <div class="detail-intro">
+        <p class="kicker">${esc(recipe.cuisine || recipe.meal_type || "Recipe")}</p>
+        <h2 id="recipe-drawer-title" tabindex="-1">${esc(recipe.title)}</h2>
+        <p class="detail-summary">${esc(recipe.description || recipe.summary || "")}</p>
+        <div class="detail-tags">${pills}</div>
+        <p class="note">${esc(metaLine)}</p>
+        <p class="note">${esc(recipe.source_note || "")}</p>
+        <div class="hero-actions">
+          <label>Add to day <select id="plan-day">${(ctx.state.week.days || []).map((day) => `<option value="${esc(day.date)}">${esc(day.label)}</option>`).join("")}</select></label>
+          <button type="button" class="primary" data-plan-recipe="${esc(recipe.id)}">Add to week</button>
+          ${missing.length ? `<button type="button" id="add-missing">Add missing to shop</button>` : ""}
+          <label class="button file-button">Photo
+            <input id="recipe-photo" type="file" accept="image/jpeg,image/png,image/webp" data-recipe="${esc(recipe.id)}">
+          </label>
+        </div>
+      </div>
+    </div>
+    <div class="detail-grid">
+      <section class="detail-card original-card">
+        <span class="card-tab">Original card</span>
+        <p class="original-note">${esc(recipe.summary || recipe.description || recipe.title)}</p>
+        <label class="scale">Servings
+          <input id="drawer-servings" type="number" min="1" step="1" value="${esc(portion)}">
+        </label>
+        ${storageHtml(recipe.storage_notes)}
+        ${recipe.photo_credit ? `<p class="credit">${esc(recipe.photo_credit)}</p>` : ""}
+      </section>
+      <section class="detail-card kitchen-card">
+        <span class="card-tab olive">Kitchen copy</span>
+        <h3>Ingredients</h3>
+        <ul class="recipe-lines">${lines}</ul>
+        ${steps ? `<h3>Directions</h3><ol class="recipe-steps">${steps}</ol>` : ""}
+      </section>
     </div>`;
   const close = $("#recipe-drawer-close");
   if (close) close.focus();

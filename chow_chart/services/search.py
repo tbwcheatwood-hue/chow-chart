@@ -246,7 +246,9 @@ def _order_sql(cols: set[str], sort: str) -> str:
         return "cuisine COLLATE NOCASE, title COLLATE NOCASE, id"
     if kind == "difficulty" and "difficulty" in cols:
         return "difficulty COLLATE NOCASE, title COLLATE NOCASE, id"
-    return "title COLLATE NOCASE, id"
+    if kind == "title" or kind == "name":
+        return "title COLLATE NOCASE, id"
+    return "chow_rank(id), title COLLATE NOCASE, id"
 
 
 def _pantry_sort(pantry_match, sort: str) -> bool:

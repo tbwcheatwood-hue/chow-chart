@@ -7,138 +7,174 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#fbf6ee">
+  <meta name="chow-lan" content="0">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="mast">
+  <header class="mast topbar no-print">
     <div class="brand">
-      <p class="kicker">Cooking Healthy Options Weekly</p>
       <p class="brand-line">C.H.O.W. Chart</p>
-      <button type="button" id="sync-status" class="sync-status no-print" aria-live="polite" aria-controls="sync-panel" aria-expanded="false">On this device</button>
+      <p class="kicker">Cooking Healthy Options Weekly</p>
     </div>
-    <div class="mast-actions no-print">
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" data-view="today" aria-current="page"><span class="tab-icon" aria-hidden="true">▤</span><span>Meal Plan</span></button>
+      <button type="button" data-view="week"><span class="tab-icon" aria-hidden="true">▦</span><span>Week</span></button>
+      <button type="button" data-view="recipes"><span class="tab-icon" aria-hidden="true">◉</span><span>Recipes</span></button>
+      <button type="button" data-view="pantry"><span class="tab-icon" aria-hidden="true">▣</span><span>Pantry</span></button>
+      <button type="button" data-view="shop"><span class="tab-icon" aria-hidden="true">▢</span><span>Grocery List</span></button>
+    </nav>
+    <div class="mast-actions">
       <button type="button" id="print-week">Print week</button>
       <button type="button" id="print-shop">Print list</button>
       <a class="button" href="/api/export" download="chow-chart-export.json">Export</a>
       <label class="button file-button">Import<input id="import-kitchen" type="file" accept="application/json,.json"></label>
       <a class="button" href="/api/backup">Backup</a>
       <label class="button file-button">Restore<input id="restore" type="file" accept=".sqlite,.db,application/octet-stream"></label>
+      <button type="button" id="sync-status" class="sync-status" aria-live="polite" aria-controls="sync-panel" aria-expanded="false">On this device</button>
     </div>
   </header>
+
   <div id="sample-banner" class="sample no-print" hidden></div>
   <p id="app-notice" class="notice no-print" role="alert" hidden></p>
+
   <section id="sync-panel" class="sync-panel no-print" aria-label="Saved on this device" hidden>
     <h2>Saved on this device</h2>
     <p id="sync-panel-note" class="note"></p>
     <ul id="sync-list" class="sync-list"></ul>
     <button type="button" id="sync-close">Close</button>
   </section>
-  <meta name="chow-lan" content="0">
-  <section id="lan-pair-panel" class="sample no-print" hidden>
+
+  <section id="lan-pair-panel" class="lan-card no-print" hidden>
     <form id="lan-pair" class="quick">
       <label for="lan-pin">Pairing PIN</label>
       <input id="lan-pin" name="pin" autocomplete="off" inputmode="numeric">
-      <button type="submit">Pair this browser</button>
+      <button type="submit" class="primary">Pair this browser</button>
       <p id="lan-pair-note" class="note" role="status"></p>
     </form>
   </section>
-  <section id="lan-panel" class="sample no-print" hidden>
-    <h2>Open on a phone on this network</h2>
-    <p id="lan-url"></p>
+
+  <section id="lan-panel" class="lan-card no-print" hidden>
+    <div>
+      <p class="kicker">Cook from your phone</p>
+      <h2>Open on a phone on this network</h2>
+      <p id="lan-url" class="lan-url"></p>
+      <p class="note">Scan the code with your phone camera.</p>
+    </div>
     <img id="lan-qr" alt="QR code for this kitchen on the local network" width="180" height="180" hidden>
   </section>
-  <nav class="tabs no-print" aria-label="Sections">
-    <button type="button" data-view="today" aria-current="page">Today</button>
-    <button type="button" data-view="pantry">Pantry</button>
-    <button type="button" data-view="week">Week</button>
-    <button type="button" data-view="recipes">Recipes</button>
-    <button type="button" data-view="shop">Shop</button>
-  </nav>
+
   <main id="main">
     <section id="view-today" data-screen="today"></section>
+
     <section id="view-pantry" data-screen="pantry" hidden>
       <header class="section-head">
         <p class="kicker">The larder</p>
         <h1>What is actually here</h1>
+        <p class="lede">Keep track of what sits in the fridge, freezer, and cupboard. Nothing is deducted until you cook.</p>
       </header>
-      <figure class="mast-photo" id="pantry-photo"></figure>
-      <form id="quick-add" class="quick no-print">
-        <label for="quick-line">Add one ingredient</label>
-        <input id="quick-line" name="line" autocomplete="off" placeholder="spinach 100 g fridge" required>
-        <button type="submit">Add</button>
-      </form>
-      <p id="quick-note" class="note" role="status"></p>
-      <label class="search">Search the pantry
-        <input id="pantry-search" type="search" placeholder="spinach, freezer, unknown">
-      </label>
-      <div id="pantry-groups"></div>
+      <div class="pantry-layout">
+        <div class="pantry-main">
+          <form id="quick-add" class="quick card no-print">
+            <label for="quick-line">Add one ingredient</label>
+            <div class="inline-row">
+              <input id="quick-line" name="line" autocomplete="off" placeholder="spinach 100 g fridge" required>
+              <button type="submit" class="primary">Add</button>
+            </div>
+          </form>
+          <p id="quick-note" class="note" role="status"></p>
+          <label class="search card search-card">Search the pantry
+            <input id="pantry-search" type="search" placeholder="spinach, freezer, unknown">
+          </label>
+          <div id="pantry-groups"></div>
+        </div>
+        <aside class="pantry-side">
+          <figure class="mast-photo" id="pantry-photo"></figure>
+        </aside>
+      </div>
     </section>
+
     <section id="view-week" data-screen="week" hidden>
       <header class="section-head week-head">
         <div>
-          <p class="kicker">The week</p>
+          <p class="kicker">Sunday Table</p>
           <h1 id="week-title">This week</h1>
+          <p class="lede">Simple, seasonal meals for a calm, delicious week.</p>
         </div>
         <div class="week-nav no-print">
-          <button type="button" id="week-prev">Previous week</button>
-          <button type="button" id="week-next">Next week</button>
+          <button type="button" id="week-prev">← Previous week</button>
+          <button type="button" id="week-next">Next week →</button>
         </div>
       </header>
       <div class="week-layout">
-        <div>
+        <div class="week-main">
           <div id="day-pager" class="day-pager no-print"></div>
           <div id="week-board" class="week-board">
             <div id="days" class="days"></div>
             <svg id="links" aria-hidden="true"></svg>
           </div>
         </div>
-        <aside id="drawer" class="drawer" aria-live="polite">
-          <p class="kicker">What changed?</p>
-          <h2 id="drawer-headline" tabindex="-1">Move a meal to see what it changes.</h2>
-          <div id="drawer-body"></div>
+        <aside class="week-side">
+          <div id="week-rail"></div>
+          <div id="drawer" class="drawer" aria-live="polite">
+            <p class="kicker">What changed?</p>
+            <h2 id="drawer-headline" tabindex="-1">Move a meal to see what it changes.</h2>
+            <div id="drawer-body"></div>
+          </div>
         </aside>
       </div>
     </section>
+
     <section id="view-recipes" data-screen="recipes" hidden>
-      <header class="section-head">
-        <p class="kicker">The library</p>
-        <h1>Recipes with a source</h1>
-      </header>
-      <form id="recipe-import" class="quick no-print">
-        <label for="import-body">Paste a recipe
-          <textarea id="import-body" name="body" rows="5" placeholder="200 g spinach&#10;1 lemon&#10;&#10;Wilt the spinach."></textarea>
-        </label>
-        <div class="mast-actions">
-          <label>Kind
-            <select id="import-source" name="source">
-              <option value="text">Ingredient list</option>
-              <option value="jsonld">JSON-LD or page HTML</option>
-            </select>
-          </label>
-          <button type="submit">Preview import</button>
+      <header class="section-head recipes-head">
+        <div>
+          <p class="kicker">The Heirloom library</p>
+          <h1>Recipes with a source</h1>
+          <p class="lede">Search hundreds of recipes, filter by meal, cuisine, or pantry, and keep your own kitchen copy.</p>
         </div>
-        <p id="import-note" class="note" role="status"></p>
-      </form>
-      <article id="import-preview" hidden></article>
-      <label class="search">Search recipes
-        <input id="recipe-search" type="search" placeholder="chickpea, soup, egg">
+      </header>
+      <label class="search card search-card recipe-search-card">Search recipes
+        <input id="recipe-search" type="search" placeholder="Try chicken, tofu, pasta, curry, soup…">
       </label>
-      <div id="recipe-list"></div>
+      <details class="import-drawer no-print">
+        <summary>Import your own recipe</summary>
+        <form id="recipe-import" class="quick">
+          <label for="import-body">Paste a recipe
+            <textarea id="import-body" name="body" rows="5" placeholder="200 g spinach&#10;1 lemon&#10;&#10;Wilt the spinach."></textarea>
+          </label>
+          <div class="mast-actions">
+            <label>Kind
+              <select id="import-source" name="source">
+                <option value="text">Ingredient list</option>
+                <option value="jsonld">JSON-LD or page HTML</option>
+              </select>
+            </label>
+            <button type="submit" class="primary">Preview import</button>
+          </div>
+          <p id="import-note" class="note" role="status"></p>
+        </form>
+      </details>
+      <article id="import-preview" hidden></article>
+      <div id="recipe-list" class="recipe-grid"></div>
       <article id="recipe-detail" hidden></article>
     </section>
+
     <section id="view-shop" data-screen="shop" hidden>
       <header class="section-head">
         <p class="kicker">The list</p>
         <h1>Only what the week is short</h1>
+        <p class="lede">Groceries appear here when the plan needs more than the pantry has.</p>
       </header>
-      <form id="manual-add" class="quick no-print">
+      <form id="manual-add" class="quick card no-print">
         <label for="manual-label">Add a note of your own</label>
-        <input id="manual-label" name="label" placeholder="oat milk" required>
-        <button type="submit">Add to list</button>
+        <div class="inline-row">
+          <input id="manual-label" name="label" placeholder="oat milk" required>
+          <button type="submit" class="primary">Add to list</button>
+        </div>
       </form>
-      <div id="shop-list"></div>
+      <div id="shop-list" class="shop-list"></div>
     </section>
+
     <section id="view-cook" data-screen="cook" hidden></section>
   </main>
   <script type="module" src="js/main.js"></script>

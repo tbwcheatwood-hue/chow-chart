@@ -305,9 +305,10 @@ class HearthHandler(BaseHTTPRequestHandler):
         if self.command != "POST":
             raise HearthError("bad_method", "That action does not exist.")
         if tail == ["restore"]:
+            raw = self._body(MAX_BACKUP)
             if self.headers.get("X-CHOW-Restore") != "replace":
                 raise HearthError("confirm", "Restoring replaces this profile. Send the confirm header from the restore button.")
-            self._send(200, hearth.restore_bytes(self._body(MAX_BACKUP)))
+            self._send(200, hearth.restore_bytes(raw))
             return
         if len(tail) == 3 and tail[0] == "recipes" and tail[2] == "photo":
             self._send(200, hearth.set_recipe_photo(tail[1], self._image_bytes()))

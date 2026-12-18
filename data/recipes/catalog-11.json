@@ -1,0 +1,5074 @@
+{
+ "recipes": [
+  {
+   "slug": "garlic-parsley-one-pot-egg-and-artichoke-heart-rice",
+   "title": "Garlic-Parsley One-Pot Egg and Artichoke Heart Rice",
+   "description": "Garlic-Parsley egg with artichoke heart and long-grain rice, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the garlic and olive oil until soft.",
+    "Add the fried eggs and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and artichoke heart.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the fresh parsley and lemon."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "artichoke hearts",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "saffron-egg-and-bell-pepper-salad",
+   "title": "Saffron Egg and Bell Pepper Salad",
+   "description": "Saffron egg with bell pepper and long-grain rice, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the fried eggs if needed, then set aside to cool slightly.",
+    "Whisk the a pinch of salt and pepper with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the bell pepper and place it in a large bowl with the long-grain rice.",
+    "Add the fried eggs and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoked-paprika-bell-pepper-sauce",
+   "title": "Smoked Paprika Bell Pepper Sauce",
+   "description": "Smoked Paprika egg with bell pepper and long-grain rice, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic and olive oil gently until fragrant.",
+    "Add the smoked paprika and bell pepper and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoked-paprika-turkey-and-tomato-sheet-pan",
+   "title": "Smoked Paprika Turkey and Tomato Sheet Pan",
+   "description": "Smoked Paprika turkey with tomato and potatoes, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the turkey and tomato with the olive oil, smoked paprika, and garlic and olive oil.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the a pinch of salt and pepper and serve hot with the potatoes."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "picante-roasted-zucchini",
+   "title": "Picante Roasted Zucchini",
+   "description": "Picante chickpea with zucchini and potatoes, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the zucchini with the olive oil, red pepper flakes and smoked paprika, and garlic.",
+    "Roast or pan-sear the zucchini until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the a pinch of salt and pepper and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sherry-tomato-white-fish-and-potato-skewers",
+   "title": "Sherry-Tomato White Fish and Potato Skewers",
+   "description": "Sherry-Tomato white fish with potato and long-grain rice, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic, fresh thyme and olive oil with the olive oil and garlic to make a marinade, then coat the white fish.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the white fish until well marked and cooked through, turning once.",
+    "Toss the potato with a little more oil and grill until tender.",
+    "Rest the white fish briefly, finish with the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sherry-tomato-chicken-and-spinach-skillet",
+   "title": "Sherry-Tomato Chicken and Spinach Skillet",
+   "description": "Sherry-Tomato chicken with spinach and sourdough bread, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the chicken with the garlic.",
+    "Sear the chicken until golden and cooked through, then transfer to a plate.",
+    "Add the garlic, fresh thyme and olive oil and spinach to the same pan and cook until tender and lightly browned.",
+    "Return the chicken to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the sourdough bread or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoked-paprika-white-fish-and-potato-soup",
+   "title": "Smoked Paprika White Fish and Potato Soup",
+   "description": "Smoked Paprika white fish with potato and short pasta, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic and olive oil until soft and fragrant.",
+    "Add the white fish and potato and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the smoked paprika; bring to a boil, then simmer gently.",
+    "Cook until the potato is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "short pasta",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-parsley-turkey-and-zucchini-stew",
+   "title": "Garlic-Parsley Turkey and Zucchini Stew",
+   "description": "Garlic-Parsley turkey with zucchini and potatoes, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the turkey in batches.",
+    "Lower the heat, add the garlic and olive oil and garlic, and cook until the spices smell toasted.",
+    "Add the zucchini and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the turkey and zucchini are tender.",
+    "Season to taste, scatter over the fresh parsley and lemon, and serve with the potatoes."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "picante-pork-and-pea-bake",
+   "title": "Picante Pork and Pea Bake",
+   "description": "Picante pork with pea and potatoes, cooked the Spanish way.",
+   "cuisine": "Spanish",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the pork in the olive oil with the red pepper flakes and smoked paprika until lightly browned.",
+    "Combine the pork with the pea and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the potatoes."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-chicken-and-bell-pepper",
+   "title": "Green Curry Chicken and Bell Pepper",
+   "description": "Green Curry chicken with bell pepper and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the chicken and cook until lightly browned, stirring often.",
+    "Stir in the garlic and bell pepper so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the bell pepper is tender and the sauce has thickened.",
+    "Finish with the lime and fresh basil and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-snap-pea-fritters",
+   "title": "Coconut Snap Pea Fritters",
+   "description": "Coconut tofu with snap pea and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the snap pea and squeeze out any excess moisture.",
+    "Mix the snap pea with the tofu, garlic, and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh cilantro."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-tofu-and-mushroom-noodles",
+   "title": "Peanut Tofu and Mushroom Noodles",
+   "description": "Peanut tofu with mushroom and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the peanut butter and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the tofu in the vegetable oil until cooked, then add the garlic and mushroom.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "basil-chili-chicken-and-eggplant-salad",
+   "title": "Basil-Chili Chicken and Eggplant Salad",
+   "description": "Basil-Chili chicken with eggplant and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken if needed, then set aside to cool slightly.",
+    "Whisk the fresh basil with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the eggplant and place it in a large bowl with the long-grain rice.",
+    "Add the chicken and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-green-bean-sauce",
+   "title": "Red Curry Green Bean Sauce",
+   "description": "Red Curry tofu with green bean and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the bell pepper gently until fragrant.",
+    "Add the garlic and green bean and cook until softened.",
+    "Stir in the coconut milk and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-chickpea-and-bean-sprout-skewers",
+   "title": "Green Curry Chickpea and Bean Sprout Skewers",
+   "description": "Green Curry chickpea with bean sprout and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the bean sprout with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the lime and fresh basil, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-chickpea-and-broccoli-soup",
+   "title": "Coconut Chickpea and Broccoli Soup",
+   "description": "Coconut chickpea with broccoli and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the fresh ginger until soft and fragrant.",
+    "Add the chickpeas and broccoli and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the broccoli is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and fresh cilantro before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-tofu-and-cabbage-stir-fry",
+   "title": "Red Curry Tofu and Cabbage Stir-Fry",
+   "description": "Red Curry tofu with cabbage and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the tofu until almost cooked.",
+    "Add the bell pepper and cabbage and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the tofu and cabbage and thickens slightly.",
+    "Serve over the hot rice noodles with the lime scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-shrimp-and-eggplant",
+   "title": "Green Curry Shrimp and Eggplant",
+   "description": "Green Curry shrimp with eggplant and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the shrimp and cook until lightly browned, stirring often.",
+    "Stir in the garlic and eggplant so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the eggplant is tender and the sauce has thickened.",
+    "Finish with the lime and fresh basil and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-broccoli-fritters",
+   "title": "Coconut Broccoli Fritters",
+   "description": "Coconut tofu with broccoli and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the broccoli and squeeze out any excess moisture.",
+    "Mix the broccoli with the tofu, garlic, and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh cilantro."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-white-fish-and-snap-pea-noodles",
+   "title": "Peanut White Fish and Snap Pea Noodles",
+   "description": "Peanut white fish with snap pea and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the soba noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the peanut butter and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the white fish in the vegetable oil until cooked, then add the garlic and snap pea.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "basil-chili-shrimp-and-green-bean-salad",
+   "title": "Basil-Chili Shrimp and Green Bean Salad",
+   "description": "Basil-Chili shrimp with green bean and quinoa, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the shrimp if needed, then set aside to cool slightly.",
+    "Whisk the fresh basil with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the green bean and place it in a large bowl with the quinoa.",
+    "Add the shrimp and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-mushroom-sauce",
+   "title": "Red Curry Mushroom Sauce",
+   "description": "Red Curry tofu with mushroom and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the bell pepper gently until fragrant.",
+    "Add the garlic and mushroom and cook until softened.",
+    "Stir in the coconut milk and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-turkey-and-bell-pepper-skewers",
+   "title": "Green Curry Turkey and Bell Pepper Skewers",
+   "description": "Green Curry turkey with bell pepper and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the turkey.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the turkey until well marked and cooked through, turning once.",
+    "Toss the bell pepper with a little more oil and grill until tender.",
+    "Rest the turkey briefly, finish with the lime and fresh basil, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-turkey-and-bean-sprout-soup",
+   "title": "Coconut Turkey and Bean Sprout Soup",
+   "description": "Coconut turkey with bean sprout and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the fresh ginger until soft and fragrant.",
+    "Add the turkey and bean sprout and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the bean sprout is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and fresh cilantro before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-white-fish-and-mushroom-stir-fry",
+   "title": "Red Curry White Fish and Mushroom Stir-Fry",
+   "description": "Red Curry white fish with mushroom and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the white fish until almost cooked.",
+    "Add the bell pepper and mushroom and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the white fish and mushroom and thickens slightly.",
+    "Serve over the hot soba noodles with the lime scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-tofu-and-green-bean",
+   "title": "Green Curry Tofu and Green Bean",
+   "description": "Green Curry tofu with green bean and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the tofu and cook until lightly browned, stirring often.",
+    "Stir in the garlic and green bean so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the green bean is tender and the sauce has thickened.",
+    "Finish with the lime and fresh basil and serve with the soba noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-bean-sprout-fritters",
+   "title": "Coconut Bean Sprout Fritters",
+   "description": "Coconut tofu with bean sprout and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the bean sprout and squeeze out any excess moisture.",
+    "Mix the bean sprout with the tofu, garlic, and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh cilantro."
+   ],
+   "ingredients": [
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-chickpea-and-broccoli-noodles",
+   "title": "Peanut Chickpea and Broccoli Noodles",
+   "description": "Peanut chickpea with broccoli and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the peanut butter and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the chickpeas in the vegetable oil until cooked, then add the garlic and broccoli.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "basil-chili-tofu-and-cabbage-salad",
+   "title": "Basil-Chili Tofu and Cabbage Salad",
+   "description": "Basil-Chili tofu with cabbage and quinoa, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the tofu if needed, then set aside to cool slightly.",
+    "Whisk the fresh basil with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the cabbage and place it in a large bowl with the quinoa.",
+    "Add the tofu and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-snap-pea-sauce",
+   "title": "Red Curry Snap Pea Sauce",
+   "description": "Red Curry tofu with snap pea and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the bell pepper gently until fragrant.",
+    "Add the garlic and snap pea and cook until softened.",
+    "Stir in the coconut milk and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-chicken-and-eggplant-skewers",
+   "title": "Green Curry Chicken and Eggplant Skewers",
+   "description": "Green Curry chicken with eggplant and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the chicken.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chicken until well marked and cooked through, turning once.",
+    "Toss the eggplant with a little more oil and grill until tender.",
+    "Rest the chicken briefly, finish with the lime and fresh basil, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-chicken-and-bell-pepper-soup",
+   "title": "Coconut Chicken and Bell Pepper Soup",
+   "description": "Coconut chicken with bell pepper and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the fresh ginger until soft and fragrant.",
+    "Add the chicken and bell pepper and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the bell pepper is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and fresh cilantro before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-chickpea-and-snap-pea-stir-fry",
+   "title": "Red Curry Chickpea and Snap Pea Stir-Fry",
+   "description": "Red Curry chickpea with snap pea and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chickpeas until almost cooked.",
+    "Add the bell pepper and snap pea and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chickpeas and snap pea and thickens slightly.",
+    "Serve over the hot long-grain rice with the lime scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-white-fish-and-cabbage",
+   "title": "Green Curry White Fish and Cabbage",
+   "description": "Green Curry white fish with cabbage and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the white fish and cook until lightly browned, stirring often.",
+    "Stir in the garlic and cabbage so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the cabbage is tender and the sauce has thickened.",
+    "Finish with the lime and fresh basil and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-bell-pepper-fritters",
+   "title": "Coconut Bell Pepper Fritters",
+   "description": "Coconut tofu with bell pepper and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the bell pepper and squeeze out any excess moisture.",
+    "Mix the bell pepper with the tofu, garlic, and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh cilantro."
+   ],
+   "ingredients": [
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-turkey-and-bean-sprout-noodles",
+   "title": "Peanut Turkey and Bean Sprout Noodles",
+   "description": "Peanut turkey with bean sprout and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the peanut butter and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the turkey in the vegetable oil until cooked, then add the garlic and bean sprout.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "basil-chili-white-fish-and-mushroom-salad",
+   "title": "Basil-Chili White Fish and Mushroom Salad",
+   "description": "Basil-Chili white fish with mushroom and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the white fish if needed, then set aside to cool slightly.",
+    "Whisk the fresh basil with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the mushroom and place it in a large bowl with the long-grain rice.",
+    "Add the white fish and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-broccoli-sauce",
+   "title": "Red Curry Broccoli Sauce",
+   "description": "Red Curry chickpea with broccoli and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the bell pepper gently until fragrant.",
+    "Add the garlic and broccoli and cook until softened.",
+    "Stir in the coconut milk and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-shrimp-and-green-bean-skewers",
+   "title": "Green Curry Shrimp and Green Bean Skewers",
+   "description": "Green Curry shrimp with green bean and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the shrimp.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the shrimp until well marked and cooked through, turning once.",
+    "Toss the green bean with a little more oil and grill until tender.",
+    "Rest the shrimp briefly, finish with the lime and fresh basil, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-shrimp-and-eggplant-soup",
+   "title": "Coconut Shrimp and Eggplant Soup",
+   "description": "Coconut shrimp with eggplant and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the fresh ginger until soft and fragrant.",
+    "Add the shrimp and eggplant and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the eggplant is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and fresh cilantro before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-turkey-and-broccoli-stir-fry",
+   "title": "Red Curry Turkey and Broccoli Stir-Fry",
+   "description": "Red Curry turkey with broccoli and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the turkey until almost cooked.",
+    "Add the bell pepper and broccoli and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the turkey and broccoli and thickens slightly.",
+    "Serve over the hot rice noodles with the lime scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-chickpea-and-mushroom",
+   "title": "Green Curry Chickpea and Mushroom",
+   "description": "Green Curry chickpea with mushroom and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a deep pan over medium heat and cook the garlic until fragrant.",
+    "Add the chickpeas and cook until lightly browned, stirring often.",
+    "Stir in the garlic and mushroom so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the mushroom is tender and the sauce has thickened.",
+    "Finish with the lime and fresh basil and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-cabbage-fritters",
+   "title": "Coconut Cabbage Fritters",
+   "description": "Coconut tofu with cabbage and rice noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the cabbage and squeeze out any excess moisture.",
+    "Mix the cabbage with the tofu, garlic, and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh cilantro."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-chicken-and-bell-pepper-noodles",
+   "title": "Peanut Chicken and Bell Pepper Noodles",
+   "description": "Peanut chicken with bell pepper and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the soba noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the peanut butter and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the chicken in the vegetable oil until cooked, then add the garlic and bell pepper.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "basil-chili-chickpea-and-snap-pea-salad",
+   "title": "Basil-Chili Chickpea and Snap Pea Salad",
+   "description": "Basil-Chili chickpea with snap pea and quinoa, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chickpeas if needed, then set aside to cool slightly.",
+    "Whisk the fresh basil with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the snap pea and place it in a large bowl with the quinoa.",
+    "Add the chickpeas and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-bean-sprout-sauce",
+   "title": "Red Curry Bean Sprout Sauce",
+   "description": "Red Curry tofu with bean sprout and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the bell pepper gently until fragrant.",
+    "Add the garlic and bean sprout and cook until softened.",
+    "Stir in the coconut milk and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "green-curry-tofu-and-cabbage-skewers",
+   "title": "Green Curry Tofu and Cabbage Skewers",
+   "description": "Green Curry tofu with cabbage and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the tofu.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the tofu until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the tofu briefly, finish with the lime and fresh basil, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh basil",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-tofu-and-green-bean-soup",
+   "title": "Coconut Tofu and Green Bean Soup",
+   "description": "Coconut tofu with green bean and long-grain rice, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the fresh ginger until soft and fragrant.",
+    "Add the tofu and green bean and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the green bean is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and fresh cilantro before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "red-curry-chicken-and-bean-sprout-stir-fry",
+   "title": "Red Curry Chicken and Bean Sprout Stir-Fry",
+   "description": "Red Curry chicken with bean sprout and soba noodles, cooked the Thai way.",
+   "cuisine": "Thai",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chicken until almost cooked.",
+    "Add the bell pepper and bean sprout and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chicken and bean sprout and thickens slightly.",
+    "Serve over the hot soba noodles with the lime scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-white-fish-and-snap-pea-bowl",
+   "title": "Lime-Herb White Fish and Snap Pea Bowl",
+   "description": "Lime-Herb white fish with snap pea and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the sourdough bread according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the white fish with the garlic until golden and done.",
+    "Add the snap pea to the pan and cook until crisp-tender.",
+    "Whisk the lime, fresh cilantro and fresh mint with a splash of water to make a drizzle.",
+    "Divide the sourdough bread between bowls, top with the white fish and snap pea, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-mushroom-omelette",
+   "title": "Lime-Herb Mushroom Omelette",
+   "description": "Lime-Herb egg with mushroom and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and mushroom until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the lime, fresh cilantro and fresh mint.",
+    "Slide onto plates and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-snap-pea-fritters",
+   "title": "Lemongrass Snap Pea Fritters",
+   "description": "Lemongrass tofu with snap pea and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the snap pea and squeeze out any excess moisture.",
+    "Mix the snap pea with the tofu, garlic, and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh mint."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-white-fish",
+   "title": "Tamarind Grilled White Fish",
+   "description": "Tamarind white fish with bok choy and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the white fish.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the white fish until well marked and cooked through, turning once.",
+    "Toss the bok choy with a little more oil and grill until tender.",
+    "Rest the white fish briefly, finish with the lime and roasted peanuts, and serve with the sourdough bread."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-chicken-and-cabbage-noodles",
+   "title": "Tamarind Chicken and Cabbage Noodles",
+   "description": "Tamarind chicken with cabbage and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the fish sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the chicken in the vegetable oil until cooked, then add the garlic and cabbage.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

@@ -1,0 +1,5064 @@
+{
+ "recipes": [
+  {
+   "slug": "lime-cilantro-black-bean-and-zucchini-bake",
+   "title": "Lime-Cilantro Black Bean and Zucchini Bake",
+   "description": "Lime-Cilantro black bean with zucchini and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the black beans in the olive oil with the ground cumin until lightly browned.",
+    "Combine the black beans with the zucchini and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the lime and fresh cilantro and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-turkey-and-sweet-potato-bowl",
+   "title": "Lime-Cilantro Turkey and Sweet Potato Bowl",
+   "description": "Lime-Cilantro turkey with sweet potato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the turkey with the ground cumin until golden and done.",
+    "Add the sweet potato to the pan and cook until crisp-tender.",
+    "Whisk the lime and fresh cilantro with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the turkey and sweet potato, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-bell-pepper-omelette",
+   "title": "Adobo Bell Pepper Omelette",
+   "description": "Adobo egg with bell pepper and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and bell pepper until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-grilled-black-bean",
+   "title": "Smoky Chipotle Grilled Black Bean",
+   "description": "Smoky Chipotle black bean with tomato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and chili powder, smoked paprika and ground cumin to make a marinade, then coat the black beans.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the black beans until well marked and cooked through, turning once.",
+    "Toss the tomato with a little more oil and grill until tender.",
+    "Rest the black beans briefly, finish with the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-one-pot-tofu-and-cabbage-rice",
+   "title": "Salsa Verde One-Pot Tofu and Cabbage Rice",
+   "description": "Salsa Verde tofu with cabbage and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the tomatillos until soft.",
+    "Add the tofu and cook until browned, then stir in the ground cumin.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and cabbage.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the fresh cilantro and lime."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-black-bean-and-tomato-salad",
+   "title": "Salsa Verde Black Bean and Tomato Salad",
+   "description": "Salsa Verde black bean with tomato and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "black bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the black beans if needed, then set aside to cool slightly.",
+    "Whisk the fresh cilantro and lime with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the tomato and place it in a large bowl with the quinoa.",
+    "Add the black beans and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-sweet-potato-sauce",
+   "title": "Chili-Lime Sweet Potato Sauce",
+   "description": "Chili-Lime black bean with sweet potato and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the chili powder, ground cumin and smoked paprika and sweet potato and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-turkey-and-spinach-skillet",
+   "title": "Smoky Chipotle Turkey and Spinach Skillet",
+   "description": "Smoky Chipotle turkey with spinach and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the turkey with the chili powder, smoked paprika and ground cumin.",
+    "Sear the turkey until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and spinach to the same pan and cook until tender and lightly browned.",
+    "Return the turkey to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the quinoa or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-slow-cooker-tofu-and-corn",
+   "title": "Lime-Cilantro Slow-Cooker Tofu and Corn",
+   "description": "Lime-Cilantro tofu with corn and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the tofu, corn, garlic, and ground cumin into the slow cooker.",
+    "Pour in the vegetable stock and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the tofu with two forks and season the sauce.",
+    "Finish with the lime and fresh cilantro and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-chicken-and-bell-pepper-soup",
+   "title": "Smoky Chipotle Chicken and Bell Pepper Soup",
+   "description": "Smoky Chipotle chicken with bell pepper and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the chicken and bell pepper and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the chili powder, smoked paprika and ground cumin; bring to a boil, then simmer gently.",
+    "Cook until the bell pepper is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-tofu-and-corn-tacos",
+   "title": "Adobo Tofu and Corn Tacos",
+   "description": "Adobo tofu with corn and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry skillet until soft and pliable; wrap in a clean towel.",
+    "Cook the tofu in the olive oil with the smoked paprika and dried oregano until browned and cooked through.",
+    "Add the corn and the garlic and cook until just tender.",
+    "Taste the filling, season well, and finish with the a pinch of salt and pepper.",
+    "Pile the filling into the warm corn tortillas and serve with extra lime or sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-chicken-and-avocado-wraps",
+   "title": "Chili-Lime Chicken and Avocado Wraps",
+   "description": "Chili-Lime chicken with avocado and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry pan or low oven and keep covered.",
+    "Cook the chicken in the olive oil with the chili powder, ground cumin and smoked paprika until done and lightly charred.",
+    "Add the avocado and cook briefly so it stays a little crunchy.",
+    "Whisk the lime into a quick sauce and toss half through the filling.",
+    "Fill the warm corn tortillas, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-chickpea-and-sweet-potato-bake",
+   "title": "Lime-Cilantro Chickpea and Sweet Potato Bake",
+   "description": "Lime-Cilantro chickpea with sweet potato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the chickpeas in the olive oil with the ground cumin until lightly browned.",
+    "Combine the chickpeas with the sweet potato and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the lime and fresh cilantro and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-shrimp-and-avocado-bowl",
+   "title": "Lime-Cilantro Shrimp and Avocado Bowl",
+   "description": "Lime-Cilantro shrimp with avocado and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the quinoa according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the shrimp with the ground cumin until golden and done.",
+    "Add the avocado to the pan and cook until crisp-tender.",
+    "Whisk the lime and fresh cilantro with a splash of water to make a drizzle.",
+    "Divide the quinoa between bowls, top with the shrimp and avocado, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-corn-omelette",
+   "title": "Adobo Corn Omelette",
+   "description": "Adobo egg with corn and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and corn until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-grilled-chickpea",
+   "title": "Smoky Chipotle Grilled Chickpea",
+   "description": "Smoky Chipotle chickpea with spinach and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and chili powder, smoked paprika and ground cumin to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the spinach with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the a pinch of salt and pepper, and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-one-pot-egg-and-tomato-rice",
+   "title": "Salsa Verde One-Pot Egg and Tomato Rice",
+   "description": "Salsa Verde egg with tomato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the tomatillos until soft.",
+    "Add the fried eggs and cook until browned, then stir in the ground cumin.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and tomato.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the fresh cilantro and lime."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-chickpea-and-spinach-salad",
+   "title": "Salsa Verde Chickpea and Spinach Salad",
+   "description": "Salsa Verde chickpea with spinach and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chickpeas if needed, then set aside to cool slightly.",
+    "Whisk the fresh cilantro and lime with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the spinach and place it in a large bowl with the quinoa.",
+    "Add the chickpeas and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-avocado-sauce",
+   "title": "Chili-Lime Avocado Sauce",
+   "description": "Chili-Lime black bean with avocado and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the chili powder, ground cumin and smoked paprika and avocado and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-shrimp-and-bell-pepper-skillet",
+   "title": "Smoky Chipotle Shrimp and Bell Pepper Skillet",
+   "description": "Smoky Chipotle shrimp with bell pepper and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the shrimp with the chili powder, smoked paprika and ground cumin.",
+    "Sear the shrimp until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and bell pepper to the same pan and cook until tender and lightly browned.",
+    "Return the shrimp to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the corn tortillas or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-slow-cooker-egg-and-zucchini",
+   "title": "Lime-Cilantro Slow-Cooker Egg and Zucchini",
+   "description": "Lime-Cilantro egg with zucchini and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the fried eggs, zucchini, garlic, and ground cumin into the slow cooker.",
+    "Pour in the vegetable stock and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the fried eggs with two forks and season the sauce.",
+    "Finish with the lime and fresh cilantro and serve with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-beef-and-corn-soup",
+   "title": "Smoky Chipotle Beef and Corn Soup",
+   "description": "Smoky Chipotle beef with corn and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the beef and corn and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the chili powder, smoked paprika and ground cumin; bring to a boil, then simmer gently.",
+    "Cook until the corn is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "ground beef",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-egg-and-zucchini-tacos",
+   "title": "Adobo Egg and Zucchini Tacos",
+   "description": "Adobo egg with zucchini and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry skillet until soft and pliable; wrap in a clean towel.",
+    "Cook the fried eggs in the olive oil with the smoked paprika and dried oregano until browned and cooked through.",
+    "Add the zucchini and the garlic and cook until just tender.",
+    "Taste the filling, season well, and finish with the a pinch of salt and pepper.",
+    "Pile the filling into the warm corn tortillas and serve with extra lime or sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-beef-and-cabbage-wraps",
+   "title": "Chili-Lime Beef and Cabbage Wraps",
+   "description": "Chili-Lime beef with cabbage and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry pan or low oven and keep covered.",
+    "Cook the beef in the olive oil with the chili powder, ground cumin and smoked paprika until done and lightly charred.",
+    "Add the cabbage and cook briefly so it stays a little crunchy.",
+    "Whisk the lime into a quick sauce and toss half through the filling.",
+    "Fill the warm corn tortillas, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "ground beef",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-tofu-and-avocado-bake",
+   "title": "Lime-Cilantro Tofu and Avocado Bake",
+   "description": "Lime-Cilantro tofu with avocado and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the tofu in the olive oil with the ground cumin until lightly browned.",
+    "Combine the tofu with the avocado and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the lime and fresh cilantro and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-black-bean-and-cabbage-bowl",
+   "title": "Lime-Cilantro Black Bean and Cabbage Bowl",
+   "description": "Lime-Cilantro black bean with cabbage and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "black bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the corn tortillas according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the black beans with the ground cumin until golden and done.",
+    "Add the cabbage to the pan and cook until crisp-tender.",
+    "Whisk the lime and fresh cilantro with a splash of water to make a drizzle.",
+    "Divide the corn tortillas between bowls, top with the black beans and cabbage, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-sweet-potato-omelette",
+   "title": "Adobo Sweet Potato Omelette",
+   "description": "Adobo egg with sweet potato and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and sweet potato until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-grilled-tofu",
+   "title": "Smoky Chipotle Grilled Tofu",
+   "description": "Smoky Chipotle tofu with bell pepper and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and chili powder, smoked paprika and ground cumin to make a marinade, then coat the tofu.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the tofu until well marked and cooked through, turning once.",
+    "Toss the bell pepper with a little more oil and grill until tender.",
+    "Rest the tofu briefly, finish with the a pinch of salt and pepper, and serve with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-one-pot-chicken-and-spinach-rice",
+   "title": "Salsa Verde One-Pot Chicken and Spinach Rice",
+   "description": "Salsa Verde chicken with spinach and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the tomatillos until soft.",
+    "Add the chicken and cook until browned, then stir in the ground cumin.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and spinach.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the fresh cilantro and lime."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "salsa-verde-tofu-and-bell-pepper-salad",
+   "title": "Salsa Verde Tofu and Bell Pepper Salad",
+   "description": "Salsa Verde tofu with bell pepper and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the tofu if needed, then set aside to cool slightly.",
+    "Whisk the fresh cilantro and lime with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the bell pepper and place it in a large bowl with the long-grain rice.",
+    "Add the tofu and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatillos",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-cabbage-sauce",
+   "title": "Chili-Lime Cabbage Sauce",
+   "description": "Chili-Lime black bean with cabbage and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the chili powder, ground cumin and smoked paprika and cabbage and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-black-bean-and-corn-skillet",
+   "title": "Smoky Chipotle Black Bean and Corn Skillet",
+   "description": "Smoky Chipotle black bean with corn and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "black bean",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the black beans with the chili powder, smoked paprika and ground cumin.",
+    "Sear the black beans until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and corn to the same pan and cook until tender and lightly browned.",
+    "Return the black beans to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "black beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-slow-cooker-chicken-and-sweet-potato",
+   "title": "Lime-Cilantro Slow-Cooker Chicken and Sweet Potato",
+   "description": "Lime-Cilantro chicken with sweet potato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the chicken, sweet potato, garlic, and ground cumin into the slow cooker.",
+    "Pour in the vegetable stock and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the chicken with two forks and season the sauce.",
+    "Finish with the lime and fresh cilantro and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-turkey-and-zucchini-soup",
+   "title": "Smoky Chipotle Turkey and Zucchini Soup",
+   "description": "Smoky Chipotle turkey with zucchini and quinoa, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the turkey and zucchini and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the chili powder, smoked paprika and ground cumin; bring to a boil, then simmer gently.",
+    "Cook until the zucchini is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-chicken-and-sweet-potato-tacos",
+   "title": "Adobo Chicken and Sweet Potato Tacos",
+   "description": "Adobo chicken with sweet potato and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry skillet until soft and pliable; wrap in a clean towel.",
+    "Cook the chicken in the olive oil with the smoked paprika and dried oregano until browned and cooked through.",
+    "Add the sweet potato and the garlic and cook until just tender.",
+    "Taste the filling, season well, and finish with the a pinch of salt and pepper.",
+    "Pile the filling into the warm corn tortillas and serve with extra lime or sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "chili-lime-turkey-and-tomato-wraps",
+   "title": "Chili-Lime Turkey and Tomato Wraps",
+   "description": "Chili-Lime turkey with tomato and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry pan or low oven and keep covered.",
+    "Cook the turkey in the olive oil with the chili powder, ground cumin and smoked paprika until done and lightly charred.",
+    "Add the tomato and cook briefly so it stays a little crunchy.",
+    "Whisk the lime into a quick sauce and toss half through the filling.",
+    "Fill the warm corn tortillas, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-egg-and-cabbage-bake",
+   "title": "Lime-Cilantro Egg and Cabbage Bake",
+   "description": "Lime-Cilantro egg with cabbage and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the fried eggs in the olive oil with the ground cumin until lightly browned.",
+    "Combine the fried eggs with the cabbage and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the lime and fresh cilantro and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-cilantro-chickpea-and-tomato-bowl",
+   "title": "Lime-Cilantro Chickpea and Tomato Bowl",
+   "description": "Lime-Cilantro chickpea with tomato and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "chickpea",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the chickpeas with the ground cumin until golden and done.",
+    "Add the tomato to the pan and cook until crisp-tender.",
+    "Whisk the lime and fresh cilantro with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the chickpeas and tomato, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "adobo-avocado-omelette",
+   "title": "Adobo Avocado Omelette",
+   "description": "Adobo egg with avocado and corn tortillas, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and avocado until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the corn tortillas."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "dried oregano",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "smoky-chipotle-grilled-egg",
+   "title": "Smoky Chipotle Grilled Egg",
+   "description": "Smoky Chipotle egg with corn and long-grain rice, cooked the Mexican way.",
+   "cuisine": "Mexican",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and chili powder, smoked paprika and ground cumin to make a marinade, then coat the fried eggs.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the fried eggs until well marked and cooked through, turning once.",
+    "Toss the corn with a little more oil and grill until tender.",
+    "Rest the fried eggs briefly, finish with the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chili powder",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "harissa-white-fish-and-carrot-bake",
+   "title": "Harissa White Fish and Carrot Bake",
+   "description": "Harissa white fish with carrot and couscous, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the white fish in the olive oil with the ground cumin until lightly browned.",
+    "Combine the white fish with the carrot and garlic in the dish and pour over the vegetable stock.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the couscous."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "harissa paste",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "couscous",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "za-atar-white-fish-and-bell-pepper-bowl",
+   "title": "Za'atar White Fish and Bell Pepper Bowl",
+   "description": "Za'atar white fish with bell pepper and quinoa, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the quinoa according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the white fish with the za'atar and sumac until golden and done.",
+    "Add the bell pepper to the pan and cook until crisp-tender.",
+    "Whisk the lemon with a splash of water to make a drizzle.",
+    "Divide the quinoa between bowls, top with the white fish and bell pepper, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "za'atar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sumac",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-tahini-eggplant-omelette",
+   "title": "Lemon-Tahini Eggplant Omelette",
+   "description": "Lemon-Tahini egg with eggplant and quinoa, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and eggplant until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the lemon and fresh parsley.",
+    "Slide onto plates and serve with the quinoa."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "za-atar-spinach-fritters",
+   "title": "Za'atar Spinach Fritters",
+   "description": "Za'atar chickpea with spinach and couscous, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chickpea",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the spinach and squeeze out any excess moisture.",
+    "Mix the spinach with the chickpeas, za'atar and sumac, and olive oil in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the olive oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lemon."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "za'atar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "plain yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sumac",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-tahini-grilled-chickpea",
+   "title": "Lemon-Tahini Grilled Chickpea",
+   "description": "Lemon-Tahini chickpea with cabbage and bulgur wheat, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and garlic to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the lemon and fresh parsley, and serve with the bulgur wheat."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "bulgur wheat",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "baharat-roast-white-fish-with-carrot",
+   "title": "Baharat Roast White Fish with Carrot",
+   "description": "Baharat white fish with carrot and quinoa, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F).",
+    "Rub the white fish with the olive oil, garlic, and ground cumin, smoked paprika, ground cinnamon and ground coriander.",
+    "Arrange the carrot around the protein in a roasting tin and add a splash of the vegetable stock.",
+    "Roast until the protein is cooked through and the vegetables are golden, basting once.",
+    "Rest for 5 minutes, then carve and serve with the quinoa and the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-tahini-egg-and-sweet-potato-salad",
+   "title": "Lemon-Tahini Egg and Sweet Potato Salad",
+   "description": "Lemon-Tahini egg with sweet potato and quinoa, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the fried eggs if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the sweet potato and place it in a large bowl with the quinoa.",
+    "Add the fried eggs and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "tahini",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "harissa-sweet-potato-sauce",
+   "title": "Harissa Sweet Potato Sauce",
+   "description": "Harissa egg with sweet potato and long-grain rice, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the ground cumin and sweet potato and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "harissa paste",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "za-atar-egg-and-zucchini-sheet-pan",
+   "title": "Za'atar Egg and Zucchini Sheet Pan",
+   "description": "Za'atar egg with zucchini and bulgur wheat, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) and line a large sheet pan with parchment.",
+    "Toss the fried eggs and zucchini with the olive oil, za'atar and sumac, and olive oil.",
+    "Spread everything in a single layer on the pan; do not crowd it.",
+    "Roast for 20 to 25 minutes, turning once, until the vegetables are caramelized and the protein is cooked.",
+    "Finish with the lemon and serve hot with the bulgur wheat."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "za'atar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cherry tomatoes",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "bulgur wheat",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sumac",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "moroccan-spice-roasted-bell-pepper",
+   "title": "Moroccan Spice Roasted Bell Pepper",
+   "description": "Moroccan Spice chickpea with bell pepper and pita bread, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the bell pepper with the olive oil, ground cumin, ground cinnamon and smoked paprika, and garlic.",
+    "Roast or pan-sear the bell pepper until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the a pinch of salt and pepper and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "baharat-chickpea-and-tomato-skewers",
+   "title": "Baharat Chickpea and Tomato Skewers",
+   "description": "Baharat chickpea with tomato and long-grain rice, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the olive oil and ground cumin, smoked paprika, ground cinnamon and ground coriander to make a marinade, then coat the chickpeas.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chickpeas until well marked and cooked through, turning once.",
+    "Toss the tomato with a little more oil and grill until tender.",
+    "Rest the chickpeas briefly, finish with the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "moroccan-spice-chickpea-and-cabbage-skillet",
+   "title": "Moroccan Spice Chickpea and Cabbage Skillet",
+   "description": "Moroccan Spice chickpea with cabbage and long-grain rice, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a wide skillet over medium-high heat and season the chickpeas with the ground cumin, ground cinnamon and smoked paprika.",
+    "Sear the chickpeas until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and cabbage to the same pan and cook until tender and lightly browned.",
+    "Return the chickpeas to the pan with the a pinch of salt and pepper and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "moroccan-spice-chicken-and-eggplant-soup",
+   "title": "Moroccan Spice Chicken and Eggplant Soup",
+   "description": "Moroccan Spice chicken with eggplant and couscous, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the chicken and eggplant and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the ground cumin, ground cinnamon and smoked paprika; bring to a boil, then simmer gently.",
+    "Cook until the eggplant is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "harissa-chickpea-and-tomato-stew",
+   "title": "Harissa Chickpea and Tomato Stew",
+   "description": "Harissa chickpea with tomato and bulgur wheat, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the chickpeas in batches.",
+    "Lower the heat, add the garlic and ground cumin, and cook until the spices smell toasted.",
+    "Add the tomato and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the chickpeas and tomato are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the bulgur wheat."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "harissa paste",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "bulgur wheat",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "baharat-chicken-and-spinach-wraps",
+   "title": "Baharat Chicken and Spinach Wraps",
+   "description": "Baharat chicken with spinach and pita bread, cooked the Middle Eastern way.",
+   "cuisine": "Middle Eastern",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the pita bread in a dry pan or low oven and keep covered.",
+    "Cook the chicken in the olive oil with the ground cumin, smoked paprika, ground cinnamon and ground coriander until done and lightly charred.",
+    "Add the spinach and cook briefly so it stays a little crunchy.",
+    "Whisk the a pinch of salt and pepper into a quick sauce and toss half through the filling.",
+    "Fill the warm pita bread, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "pita bread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

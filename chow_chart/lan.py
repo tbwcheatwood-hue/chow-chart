@@ -5,6 +5,7 @@ from __future__ import annotations
 import ipaddress
 import json
 import secrets
+import socket
 import threading
 import time
 from collections import deque
@@ -24,6 +25,46 @@ def is_loopback(host: str) -> bool:
         return ipaddress.ip_address(name).is_loopback
     except ValueError:
         return False
+
+
+def is_wildcard(host: str) -> bool:
+    return host.strip("[]").strip().lower() in {"", "0.0.0.0", "::"}
+
+
+def local_network_ip() -> str | None:
+    """Best-effort LAN address for this computer. No packets are sent."""
+    for target in (("8.8.8.8", 80), ("192.0.2.1", 80)):
+        probe = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            probe.connect(target)
+            address = probe.getsockname()[0]
+        except OSError:
+            continue
+        finally:
+            probe.close()
+        if _usable_lan_ip(address):
+            return address
+    try:
+        rows = socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET)
+    except OSError:
+        rows = []
+    candidates = []
+    for row in rows:
+        address = row[4][0]
+        if _usable_lan_ip(address):
+            candidates.append(address)
+    if not candidates:
+        return None
+    candidates.sort(key=lambda value: (not ipaddress.ip_address(value).is_private, value))
+    return candidates[0]
+
+
+def _usable_lan_ip(address: str) -> bool:
+    try:
+        parsed = ipaddress.ip_address(address)
+    except ValueError:
+        return False
+    return not (parsed.is_loopback or parsed.is_link_local or parsed.is_unspecified or parsed.is_multicast)
 
 
 def http_url(host: str, port: int) -> str:
@@ -53,7 +94,8 @@ def admit(handler) -> bool:
     if path == "/api/lan/qr" and handler.command == "GET":
         if not _allowed(handler, pin):
             return False
-        _send_bytes(handler, 200, qr_svg(http_url(host, port)).encode("utf-8"), "image/svg+xml")
+        url = lan_url(host, port, pin_required=bool(pin))
+        _send_bytes(handler, 200, qr_svg(url).encode("utf-8"), "image/svg+xml")
         return False
     if path == "/api/auth" and handler.command == "POST":
         _post_auth(handler, pin)
@@ -64,9 +106,27 @@ def admit(handler) -> bool:
     return True
 
 
+def advertised_host(host: str, *, pin_required: bool = False) -> str:
+    """Return an address a phone on the same network can reach."""
+    shown = host.strip().strip("[]")
+    if is_wildcard(shown):
+        return local_network_ip() or "127.0.0.1"
+    if is_loopback(shown):
+        if pin_required:
+            return local_network_ip() or shown
+        return shown
+    return shown
+
+
+def lan_url(host: str, port: int, *, pin_required: bool = False) -> str:
+    return http_url(advertised_host(host, pin_required=pin_required), port)
+
+
 def lan_status(host: str, port: int, pin_required: bool) -> dict:
-    enabled = not is_loopback(host)
-    url = http_url(host, port)
+    # A desktop on loopback with --pin still needs the pairing panel to show
+    # a phone URL. Without a PIN, loopback stays quiet.
+    enabled = pin_required or not is_loopback(host)
+    url = lan_url(host, port, pin_required=pin_required) if enabled else http_url(host, port)
     return {"enabled": enabled, "url": url, "pin_required": pin_required, "qr": "/api/lan/qr"}
 
 

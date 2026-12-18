@@ -1,0 +1,5172 @@
+{
+ "recipes": [
+  {
+   "slug": "teriyaki-shrimp-and-snap-pea-bowl",
+   "title": "Teriyaki Shrimp and Snap Pea Bowl",
+   "description": "Teriyaki shrimp with snap pea and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the udon noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the shrimp with the garlic until golden and done.",
+    "Add the snap pea to the pan and cook until crisp-tender.",
+    "Whisk the honey and sesame seeds with a splash of water to make a drizzle.",
+    "Divide the udon noodles between bowls, top with the shrimp and snap pea, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-bok-choy-omelette",
+   "title": "Miso Bok Choy Omelette",
+   "description": "Miso egg with bok choy and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and bok choy until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the spring onions and sesame seeds.",
+    "Slide onto plates and serve with the udon noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-snap-pea-fritters",
+   "title": "Mirin-Glazed Snap Pea Fritters",
+   "description": "Mirin-Glazed tofu with snap pea and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the snap pea and squeeze out any excess moisture.",
+    "Mix the snap pea with the tofu, garlic, and sugar and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the spring onions."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-tofu-and-cucumber-noodles",
+   "title": "Mirin-Glazed Tofu and Cucumber Noodles",
+   "description": "Mirin-Glazed tofu with cucumber and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the soba noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the tofu in the vegetable oil until cooked, then add the sugar and fresh ginger and cucumber.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-one-pot-salmon-and-broccoli-rice",
+   "title": "Citrus-Soy One-Pot Salmon and Broccoli Rice",
+   "description": "Citrus-Soy salmon with broccoli and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the orange, fresh ginger and toasted sesame oil until soft.",
+    "Add the salmon and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and broccoli.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-tempeh-and-eggplant-salad",
+   "title": "Sesame-Ginger Tempeh and Eggplant Salad",
+   "description": "Sesame-Ginger tempeh with eggplant and quinoa, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tempeh",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the tempeh if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the eggplant and place it in a large bowl with the quinoa.",
+    "Add the tempeh and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "tempeh",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-mushroom-sauce",
+   "title": "Citrus-Soy Mushroom Sauce",
+   "description": "Citrus-Soy tofu with mushroom and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the orange, fresh ginger and toasted sesame oil gently until fragrant.",
+    "Add the garlic and mushroom and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-roasted-sweet-potato",
+   "title": "Sesame-Ginger Roasted Sweet Potato",
+   "description": "Sesame-Ginger tofu with sweet potato and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the sweet potato with the vegetable oil, garlic, and toasted sesame oil and fresh ginger.",
+    "Roast or pan-sear the sweet potato until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the sesame seeds and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-egg-and-cabbage-skewers",
+   "title": "Teriyaki Egg and Cabbage Skewers",
+   "description": "Teriyaki egg with cabbage and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and garlic to make a marinade, then coat the fried eggs.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the fried eggs until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the fried eggs briefly, finish with the honey and sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-chicken-and-mushroom-stir-fry",
+   "title": "Miso Chicken and Mushroom Stir-Fry",
+   "description": "Miso chicken with mushroom and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the white miso and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chicken until almost cooked.",
+    "Add the garlic and mushroom and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chicken and mushroom and thickens slightly.",
+    "Serve over the hot soba noodles with the spring onions and sesame seeds scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-white-fish-and-cucumber-bowl",
+   "title": "Teriyaki White Fish and Cucumber Bowl",
+   "description": "Teriyaki white fish with cucumber and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the white fish with the garlic until golden and done.",
+    "Add the cucumber to the pan and cook until crisp-tender.",
+    "Whisk the honey and sesame seeds with a splash of water to make a drizzle.",
+    "Divide the rice noodles between bowls, top with the white fish and cucumber, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-mushroom-omelette",
+   "title": "Miso Mushroom Omelette",
+   "description": "Miso egg with mushroom and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and mushroom until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the spring onions and sesame seeds.",
+    "Slide onto plates and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-sweet-potato-fritters",
+   "title": "Mirin-Glazed Sweet Potato Fritters",
+   "description": "Mirin-Glazed tofu with sweet potato and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the sweet potato and squeeze out any excess moisture.",
+    "Mix the sweet potato with the tofu, garlic, and sugar and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the spring onions."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-shrimp-and-sweet-potato-noodles",
+   "title": "Mirin-Glazed Shrimp and Sweet Potato Noodles",
+   "description": "Mirin-Glazed shrimp with sweet potato and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the udon noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the shrimp in the vegetable oil until cooked, then add the sugar and fresh ginger and sweet potato.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-one-pot-chicken-and-cabbage-rice",
+   "title": "Citrus-Soy One-Pot Chicken and Cabbage Rice",
+   "description": "Citrus-Soy chicken with cabbage and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the orange, fresh ginger and toasted sesame oil until soft.",
+    "Add the chicken and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and cabbage.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-egg-and-bok-choy-salad",
+   "title": "Sesame-Ginger Egg and Bok Choy Salad",
+   "description": "Sesame-Ginger egg with bok choy and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the fried eggs if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the bok choy and place it in a large bowl with the long-grain rice.",
+    "Add the fried eggs and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-broccoli-sauce",
+   "title": "Citrus-Soy Broccoli Sauce",
+   "description": "Citrus-Soy tofu with broccoli and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the orange, fresh ginger and toasted sesame oil gently until fragrant.",
+    "Add the garlic and broccoli and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-roasted-eggplant",
+   "title": "Sesame-Ginger Roasted Eggplant",
+   "description": "Sesame-Ginger tofu with eggplant and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the eggplant with the vegetable oil, garlic, and toasted sesame oil and fresh ginger.",
+    "Roast or pan-sear the eggplant until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the sesame seeds and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-salmon-and-snap-pea-skewers",
+   "title": "Teriyaki Salmon and Snap Pea Skewers",
+   "description": "Teriyaki salmon with snap pea and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and garlic to make a marinade, then coat the salmon.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the salmon until well marked and cooked through, turning once.",
+    "Toss the snap pea with a little more oil and grill until tender.",
+    "Rest the salmon briefly, finish with the honey and sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-tofu-and-broccoli-stir-fry",
+   "title": "Miso Tofu and Broccoli Stir-Fry",
+   "description": "Miso tofu with broccoli and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the white miso and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the tofu until almost cooked.",
+    "Add the garlic and broccoli and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the tofu and broccoli and thickens slightly.",
+    "Serve over the hot udon noodles with the spring onions and sesame seeds scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-tempeh-and-sweet-potato-bowl",
+   "title": "Teriyaki Tempeh and Sweet Potato Bowl",
+   "description": "Teriyaki tempeh with sweet potato and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tempeh",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the tempeh with the garlic until golden and done.",
+    "Add the sweet potato to the pan and cook until crisp-tender.",
+    "Whisk the honey and sesame seeds with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the tempeh and sweet potato, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "tempeh",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-broccoli-omelette",
+   "title": "Miso Broccoli Omelette",
+   "description": "Miso egg with broccoli and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and broccoli until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the spring onions and sesame seeds.",
+    "Slide onto plates and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-eggplant-fritters",
+   "title": "Mirin-Glazed Eggplant Fritters",
+   "description": "Mirin-Glazed tofu with eggplant and soba noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the eggplant and squeeze out any excess moisture.",
+    "Mix the eggplant with the tofu, garlic, and sugar and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the spring onions."
+   ],
+   "ingredients": [
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "mirin-glazed-white-fish-and-eggplant-noodles",
+   "title": "Mirin-Glazed White Fish and Eggplant Noodles",
+   "description": "Mirin-Glazed white fish with eggplant and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the white fish in the vegetable oil until cooked, then add the sugar and fresh ginger and eggplant.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-one-pot-tofu-and-snap-pea-rice",
+   "title": "Citrus-Soy One-Pot Tofu and Snap Pea Rice",
+   "description": "Citrus-Soy tofu with snap pea and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the orange, fresh ginger and toasted sesame oil until soft.",
+    "Add the tofu and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and snap pea.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-salmon-and-mushroom-salad",
+   "title": "Sesame-Ginger Salmon and Mushroom Salad",
+   "description": "Sesame-Ginger salmon with mushroom and quinoa, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "salmon",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the salmon if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the mushroom and place it in a large bowl with the quinoa.",
+    "Add the salmon and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "citrus-soy-cabbage-sauce",
+   "title": "Citrus-Soy Cabbage Sauce",
+   "description": "Citrus-Soy tempeh with cabbage and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the orange, fresh ginger and toasted sesame oil gently until fragrant.",
+    "Add the garlic and cabbage and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the a pinch of salt and pepper and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "orange",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-ginger-roasted-bok-choy",
+   "title": "Sesame-Ginger Roasted Bok Choy",
+   "description": "Sesame-Ginger tofu with bok choy and udon noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "vegetable",
+   "meal_type": "side",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 220°C (425°F) or place a large skillet over medium-high heat.",
+    "Toss the bok choy with the vegetable oil, garlic, and toasted sesame oil and fresh ginger.",
+    "Roast or pan-sear the bok choy until tender and deeply golden at the edges.",
+    "Turn halfway through cooking so the pieces color evenly.",
+    "Finish with the sesame seeds and a pinch of salt, then serve warm."
+   ],
+   "ingredients": [
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "teriyaki-chicken-and-cucumber-skewers",
+   "title": "Teriyaki Chicken and Cucumber Skewers",
+   "description": "Teriyaki chicken with cucumber and long-grain rice, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and garlic to make a marinade, then coat the chicken.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chicken until well marked and cooked through, turning once.",
+    "Toss the cucumber with a little more oil and grill until tender.",
+    "Rest the chicken briefly, finish with the honey and sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "miso-shrimp-and-cabbage-stir-fry",
+   "title": "Miso Shrimp and Cabbage Stir-Fry",
+   "description": "Miso shrimp with cabbage and rice noodles, cooked the Japanese way.",
+   "cuisine": "Japanese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the white miso and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the shrimp until almost cooked.",
+    "Add the garlic and cabbage and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the shrimp and cabbage and thickens slightly.",
+    "Serve over the hot rice noodles with the spring onions and sesame seeds scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "white miso",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-pork-and-spinach-bowl",
+   "title": "Kimchi Pork and Spinach Bowl",
+   "description": "Kimchi pork with spinach and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "pork",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the udon noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the pork with the garlic until golden and done.",
+    "Add the spinach to the pan and cook until crisp-tender.",
+    "Whisk the spring onions with a splash of water to make a drizzle.",
+    "Divide the udon noodles between bowls, top with the pork and spinach, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-cabbage-fritters",
+   "title": "Garlic-Ginger Cabbage Fritters",
+   "description": "Garlic-Ginger tofu with cabbage and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the cabbage and squeeze out any excess moisture.",
+    "Mix the cabbage with the tofu, garlic, and garlic and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "gochujang-pork-and-cucumber-noodles",
+   "title": "Gochujang Pork and Cucumber Noodles",
+   "description": "Gochujang pork with cucumber and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the udon noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the gochujang and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the pork in the vegetable oil until cooked, then add the toasted sesame oil and cucumber.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-spicy-one-pot-beef-and-carrot-rice",
+   "title": "Sweet-Spicy One-Pot Beef and Carrot Rice",
+   "description": "Sweet-Spicy beef with carrot and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the garlic until soft.",
+    "Add the beef and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and carrot.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the honey and sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-chicken-and-bok-choy-salad",
+   "title": "Garlic-Ginger Chicken and Bok Choy Salad",
+   "description": "Garlic-Ginger chicken with bok choy and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the bok choy and place it in a large bowl with the long-grain rice.",
+    "Add the chicken and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-broccoli-sauce",
+   "title": "Kimchi Broccoli Sauce",
+   "description": "Kimchi tofu with broccoli and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the kimchi and toasted sesame oil gently until fragrant.",
+    "Add the garlic and broccoli and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-soy-chicken-and-mushroom-skewers",
+   "title": "Sesame-Soy Chicken and Mushroom Skewers",
+   "description": "Sesame-Soy chicken with mushroom and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the toasted sesame oil and garlic with the vegetable oil and garlic to make a marinade, then coat the chicken.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chicken until well marked and cooked through, turning once.",
+    "Toss the mushroom with a little more oil and grill until tender.",
+    "Rest the chicken briefly, finish with the sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-soy-beef-and-zucchini-stew",
+   "title": "Sesame-Soy Beef and Zucchini Stew",
+   "description": "Sesame-Soy beef with zucchini and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a heavy pot over medium-high heat and brown the beef in batches.",
+    "Lower the heat, add the toasted sesame oil and garlic and garlic, and cook until the spices smell toasted.",
+    "Add the zucchini and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the beef and zucchini are tender.",
+    "Season to taste, scatter over the sesame seeds, and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "gochujang-chicken-and-cabbage-stir-fry",
+   "title": "Gochujang Chicken and Cabbage Stir-Fry",
+   "description": "Gochujang chicken with cabbage and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the gochujang and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chicken until almost cooked.",
+    "Add the toasted sesame oil and cabbage and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chicken and cabbage and thickens slightly.",
+    "Serve over the hot long-grain rice with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-egg-and-cucumber-bowl",
+   "title": "Kimchi Egg and Cucumber Bowl",
+   "description": "Kimchi egg with cucumber and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the fried eggs with the garlic until golden and done.",
+    "Add the cucumber to the pan and cook until crisp-tender.",
+    "Whisk the spring onions with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the fried eggs and cucumber, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-bok-choy-fritters",
+   "title": "Garlic-Ginger Bok Choy Fritters",
+   "description": "Garlic-Ginger tofu with bok choy and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the bok choy and squeeze out any excess moisture.",
+    "Mix the bok choy with the tofu, garlic, and garlic and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "gochujang-egg-and-cabbage-noodles",
+   "title": "Gochujang Egg and Cabbage Noodles",
+   "description": "Gochujang egg with cabbage and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the gochujang and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the fried eggs in the vegetable oil until cooked, then add the toasted sesame oil and cabbage.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-spicy-one-pot-shrimp-and-broccoli-rice",
+   "title": "Sweet-Spicy One-Pot Shrimp and Broccoli Rice",
+   "description": "Sweet-Spicy shrimp with broccoli and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the garlic until soft.",
+    "Add the shrimp and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and broccoli.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the honey and sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-tofu-and-mushroom-salad",
+   "title": "Garlic-Ginger Tofu and Mushroom Salad",
+   "description": "Garlic-Ginger tofu with mushroom and quinoa, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the tofu if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the mushroom and place it in a large bowl with the quinoa.",
+    "Add the tofu and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-spinach-sauce",
+   "title": "Kimchi Spinach Sauce",
+   "description": "Kimchi tofu with spinach and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the kimchi and toasted sesame oil gently until fragrant.",
+    "Add the garlic and spinach and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-soy-tofu-and-zucchini-skewers",
+   "title": "Sesame-Soy Tofu and Zucchini Skewers",
+   "description": "Sesame-Soy tofu with zucchini and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the toasted sesame oil and garlic with the vegetable oil and garlic to make a marinade, then coat the tofu.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the tofu until well marked and cooked through, turning once.",
+    "Toss the zucchini with a little more oil and grill until tender.",
+    "Rest the tofu briefly, finish with the sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-soy-shrimp-and-carrot-stew",
+   "title": "Sesame-Soy Shrimp and Carrot Stew",
+   "description": "Sesame-Soy shrimp with carrot and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a heavy pot over medium-high heat and brown the shrimp in batches.",
+    "Lower the heat, add the toasted sesame oil and garlic and garlic, and cook until the spices smell toasted.",
+    "Add the carrot and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the shrimp and carrot are tender.",
+    "Season to taste, scatter over the sesame seeds, and serve with the udon noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "udon noodles",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "gochujang-tofu-and-bok-choy-stir-fry",
+   "title": "Gochujang Tofu and Bok Choy Stir-Fry",
+   "description": "Gochujang tofu with bok choy and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the gochujang and soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the tofu until almost cooked.",
+    "Add the toasted sesame oil and bok choy and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the tofu and bok choy and thickens slightly.",
+    "Serve over the hot rice noodles with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-chicken-and-cabbage-bowl",
+   "title": "Kimchi Chicken and Cabbage Bowl",
+   "description": "Kimchi chicken with cabbage and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the chicken with the garlic until golden and done.",
+    "Add the cabbage to the pan and cook until crisp-tender.",
+    "Whisk the spring onions with a splash of water to make a drizzle.",
+    "Divide the rice noodles between bowls, top with the chicken and cabbage, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-zucchini-fritters",
+   "title": "Garlic-Ginger Zucchini Fritters",
+   "description": "Garlic-Ginger tofu with zucchini and udon noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the zucchini and squeeze out any excess moisture.",
+    "Mix the zucchini with the tofu, garlic, and garlic and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "gochujang-chicken-and-bok-choy-noodles",
+   "title": "Gochujang Chicken and Bok Choy Noodles",
+   "description": "Gochujang chicken with bok choy and rice noodles, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the gochujang and soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the chicken in the vegetable oil until cooked, then add the toasted sesame oil and bok choy.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-spicy-one-pot-pork-and-spinach-rice",
+   "title": "Sweet-Spicy One-Pot Pork and Spinach Rice",
+   "description": "Sweet-Spicy pork with spinach and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the garlic until soft.",
+    "Add the pork and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and spinach.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the honey and sesame seeds."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-beef-and-zucchini-salad",
+   "title": "Garlic-Ginger Beef and Zucchini Salad",
+   "description": "Garlic-Ginger beef with zucchini and quinoa, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the beef if needed, then set aside to cool slightly.",
+    "Whisk the sesame seeds with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the zucchini and place it in a large bowl with the quinoa.",
+    "Add the beef and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "kimchi-cucumber-sauce",
+   "title": "Kimchi Cucumber Sauce",
+   "description": "Kimchi tofu with cucumber and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the kimchi and toasted sesame oil gently until fragrant.",
+    "Add the garlic and cucumber and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "kimchi",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "gochujang",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sesame-soy-beef-and-carrot-skewers",
+   "title": "Sesame-Soy Beef and Carrot Skewers",
+   "description": "Sesame-Soy beef with carrot and long-grain rice, cooked the Korean way.",
+   "cuisine": "Korean",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the toasted sesame oil and garlic with the vegetable oil and garlic to make a marinade, then coat the beef.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the beef until well marked and cooked through, turning once.",
+    "Toss the carrot with a little more oil and grill until tender.",
+    "Rest the beef briefly, finish with the sesame seeds, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sesame seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

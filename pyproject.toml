@@ -34,4 +34,5 @@ chow_chart = ["data/*.json"]
     "web/icons/*",
     "web/photos/*",
 ]
+"share/chow-chart/data/recipes" = ["data/recipes/*.json"]
 "share/chow-chart/packaging" = ["packaging/*"]

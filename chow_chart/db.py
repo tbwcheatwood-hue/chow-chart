@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 import shutil
 import sqlite3
@@ -227,11 +228,18 @@ def connect(path: Path) -> sqlite3.Connection:
         _backup_before_migration(path)
     conn = sqlite3.connect(path, timeout=15.0, check_same_thread=False)
     conn.row_factory = sqlite3.Row
+    conn.create_function("chow_rank", 1, _catalog_rank, deterministic=True)
     _apply_pragmas(conn)
     _migrate(conn)
     _ensure_indexes(conn)
     _sync_ready_catalog(conn)
     return conn
+
+
+def _catalog_rank(value) -> int:
+    """Stable per-recipe shuffle key so the default library mixes cuisines and meal types."""
+    digest = hashlib.blake2b(str(value).encode("utf-8"), digest_size=4, person=b"chow-mix-v1").digest()
+    return int.from_bytes(digest, "big")
 
 
 def _apply_pragmas(conn: sqlite3.Connection) -> None:

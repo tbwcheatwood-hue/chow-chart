@@ -1,0 +1,4951 @@
+{
+ "recipes": [
+  {
+   "slug": "coconut-lime-slow-cooker-shrimp-and-sweet-potato",
+   "title": "Coconut-Lime Slow-Cooker Shrimp and Sweet Potato",
+   "description": "Coconut-Lime shrimp with sweet potato and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "slow_cooker"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 360,
+   "servings": 4,
+   "steps": [
+    "Put the shrimp, sweet potato, garlic and fresh ginger, and garlic into the slow cooker.",
+    "Pour in the coconut milk and stir to combine.",
+    "Cover and cook on low for 6 to 7 hours, or on high for 3 to 4 hours, until very tender.",
+    "Shred or break up the shrimp with two forks and season the sauce.",
+    "Finish with the lime and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "coconut-lime-white-fish-and-corn-soup",
+   "title": "Coconut-Lime White Fish and Corn Soup",
+   "description": "Coconut-Lime white fish with corn and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a large pot over medium heat and cook the garlic and fresh ginger until soft and fragrant.",
+    "Add the white fish and corn and stir for a couple of minutes.",
+    "Pour in the coconut milk and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the corn is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-chickpea-and-okra-stew",
+   "title": "Curry Chickpea and Okra Stew",
+   "description": "Curry chickpea with okra and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chickpea",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the olive oil in a heavy pot over medium-high heat and brown the chickpeas in batches.",
+    "Lower the heat, add the garlic and fresh ginger and curry powder and ground turmeric, and cook until the spices smell toasted.",
+    "Add the okra and stir to coat, scraping up the browned bits.",
+    "Pour in the vegetable stock, cover partly, and simmer until the chickpeas and okra are tender.",
+    "Season to taste, scatter over the a pinch of salt and pepper, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-white-fish-and-plantain-tacos",
+   "title": "Jerk White Fish and Plantain Tacos",
+   "description": "Jerk white fish with plantain and corn tortillas, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the corn tortillas in a dry skillet until soft and pliable; wrap in a clean towel.",
+    "Cook the white fish in the olive oil with the red pepper flakes and smoked paprika until browned and cooked through.",
+    "Add the plantain and the fresh thyme and fresh ginger and cook until just tender.",
+    "Taste the filling, season well, and finish with the a pinch of salt and pepper.",
+    "Pile the filling into the warm corn tortillas and serve with extra lime or sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "corn tortillas",
+     "quantity": 6,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "plantain",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "curry-chicken-and-okra-bake",
+   "title": "Curry Chicken and Okra Bake",
+   "description": "Curry chicken with okra and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "oven"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the oven to 200°C (400°F) and lightly oil an ovenproof dish.",
+    "Cook the chicken in the olive oil with the curry powder and ground turmeric until lightly browned.",
+    "Combine the chicken with the okra and garlic and fresh ginger in the dish and pour over the vegetable stock.",
+    "Scatter over the a pinch of salt and pepper and bake until bubbling and golden, 25 to 30 minutes.",
+    "Let the bake rest for 5 minutes, then spoon onto plates with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "curry powder",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "crushed tomatoes",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "feta",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground turmeric",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-chicken-and-cabbage-bowl",
+   "title": "Garlic-Pepper Chicken and Cabbage Bowl",
+   "description": "Garlic-Pepper chicken with cabbage and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the flatbread according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the chicken with the red pepper flakes until golden and done.",
+    "Add the cabbage to the pan and cook until crisp-tender.",
+    "Whisk the lime with a splash of water to make a drizzle.",
+    "Divide the flatbread between bowls, top with the chicken and cabbage, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "jerk-salmon-and-bell-pepper-curry",
+   "title": "Jerk Salmon and Bell Pepper Curry",
+   "description": "Jerk salmon with bell pepper and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "salmon",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a deep pan over medium heat and cook the fresh thyme and fresh ginger until fragrant.",
+    "Add the salmon and cook until lightly browned, stirring often.",
+    "Stir in the red pepper flakes and smoked paprika and bell pepper so everything is coated.",
+    "Pour in the coconut milk, bring to a gentle simmer, and cook until the bell pepper is tender and the sauce has thickened.",
+    "Finish with the a pinch of salt and pepper and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "coconut milk",
+     "quantity": 2,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "salmon fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "smoked paprika",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-pepper-sweet-potato-fritters",
+   "title": "Garlic-Pepper Sweet Potato Fritters",
+   "description": "Garlic-Pepper tofu with sweet potato and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the sweet potato and squeeze out any excess moisture.",
+    "Mix the sweet potato with the tofu, red pepper flakes, and garlic and fresh thyme in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the olive oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fresh thyme",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-kidney-bean",
+   "title": "Tamarind Grilled Kidney Bean",
+   "description": "Tamarind kidney bean with green bean and flatbread, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "kidney bean",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the brown sugar, garlic and fresh ginger with the olive oil and garlic to make a marinade, then coat the kidney beans.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the kidney beans until well marked and cooked through, turning once.",
+    "Toss the green bean with a little more oil and grill until tender.",
+    "Rest the kidney beans briefly, finish with the lime, and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "kidney beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "avocado",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "corn kernels",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-one-pot-tofu-and-green-bean-rice",
+   "title": "Tamarind One-Pot Tofu and Green Bean Rice",
+   "description": "Tamarind tofu with green bean and long-grain rice, cooked the Caribbean way.",
+   "cuisine": "Caribbean",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the brown sugar, garlic and fresh ginger until soft.",
+    "Add the tofu and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and green bean.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the lime."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "brown sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-cabbage-fritters",
+   "title": "Sichuan Cabbage Fritters",
+   "description": "Sichuan tofu with cabbage and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the cabbage and squeeze out any excess moisture.",
+    "Mix the cabbage with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-beef-and-green-bean-noodles",
+   "title": "Five-Spice Beef and Green Bean Noodles",
+   "description": "Five-Spice beef with green bean and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the egg noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the beef in the vegetable oil until cooked, then add the fresh ginger and green bean.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-egg-and-broccoli-rice",
+   "title": "Sweet-Sour One-Pot Egg and Broccoli Rice",
+   "description": "Sweet-Sour egg with broccoli and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar, sugar and bell pepper until soft.",
+    "Add the fried eggs and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and broccoli.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-eggplant-sauce",
+   "title": "Garlic-Scallion Eggplant Sauce",
+   "description": "Garlic-Scallion tofu with eggplant and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and eggplant and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-pork-and-snap-pea-skillet",
+   "title": "Ginger-Black Bean Pork and Snap Pea Skillet",
+   "description": "Ginger-Black Bean pork with snap pea and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the pork with the garlic.",
+    "Sear the pork until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and snap pea to the same pan and cook until tender and lightly browned.",
+    "Return the pork to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the rice noodles or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-tofu-and-bell-pepper-soup",
+   "title": "Sichuan Tofu and Bell Pepper Soup",
+   "description": "Sichuan tofu with bell pepper and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the rice vinegar and garlic until soft and fragrant.",
+    "Add the tofu and bell pepper and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the red pepper flakes; bring to a boil, then simmer gently.",
+    "Cook until the bell pepper is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-chicken-and-bok-choy-stir-fry",
+   "title": "Garlic-Scallion Chicken and Bok Choy Stir-Fry",
+   "description": "Garlic-Scallion chicken with bok choy and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chicken until almost cooked.",
+    "Add the garlic and fresh ginger and bok choy and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chicken and bok choy and thickens slightly.",
+    "Serve over the hot long-grain rice with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-green-bean-fritters",
+   "title": "Sichuan Green Bean Fritters",
+   "description": "Sichuan tofu with green bean and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the green bean and squeeze out any excess moisture.",
+    "Mix the green bean with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-tofu-and-mushroom-noodles",
+   "title": "Five-Spice Tofu and Mushroom Noodles",
+   "description": "Five-Spice tofu with mushroom and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the tofu in the vegetable oil until cooked, then add the fresh ginger and mushroom.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-chicken-and-cabbage-rice",
+   "title": "Sweet-Sour One-Pot Chicken and Cabbage Rice",
+   "description": "Sweet-Sour chicken with cabbage and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar, sugar and bell pepper until soft.",
+    "Add the chicken and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and cabbage.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-bok-choy-sauce",
+   "title": "Garlic-Scallion Bok Choy Sauce",
+   "description": "Garlic-Scallion tofu with bok choy and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and bok choy and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-turkey-and-eggplant-skillet",
+   "title": "Ginger-Black Bean Turkey and Eggplant Skillet",
+   "description": "Ginger-Black Bean turkey with eggplant and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the turkey with the garlic.",
+    "Sear the turkey until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and eggplant to the same pan and cook until tender and lightly browned.",
+    "Return the turkey to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-shrimp-and-green-bean-soup",
+   "title": "Sichuan Shrimp and Green Bean Soup",
+   "description": "Sichuan shrimp with green bean and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the rice vinegar and garlic until soft and fragrant.",
+    "Add the shrimp and green bean and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the red pepper flakes; bring to a boil, then simmer gently.",
+    "Cook until the green bean is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-beef-and-broccoli-stir-fry",
+   "title": "Garlic-Scallion Beef and Broccoli Stir-Fry",
+   "description": "Garlic-Scallion beef with broccoli and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the beef until almost cooked.",
+    "Add the garlic and fresh ginger and broccoli and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the beef and broccoli and thickens slightly.",
+    "Serve over the hot egg noodles with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-mushroom-fritters",
+   "title": "Sichuan Mushroom Fritters",
+   "description": "Sichuan tofu with mushroom and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the mushroom and squeeze out any excess moisture.",
+    "Mix the mushroom with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-shrimp-and-snap-pea-noodles",
+   "title": "Five-Spice Shrimp and Snap Pea Noodles",
+   "description": "Five-Spice shrimp with snap pea and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the shrimp in the vegetable oil until cooked, then add the fresh ginger and snap pea.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-beef-and-bell-pepper-rice",
+   "title": "Sweet-Sour One-Pot Beef and Bell Pepper Rice",
+   "description": "Sweet-Sour beef with bell pepper and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar and sugar until soft.",
+    "Add the beef and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and bell pepper.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-broccoli-sauce",
+   "title": "Garlic-Scallion Broccoli Sauce",
+   "description": "Garlic-Scallion tofu with broccoli and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and broccoli and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-egg-and-bok-choy-skillet",
+   "title": "Ginger-Black Bean Egg and Bok Choy Skillet",
+   "description": "Ginger-Black Bean egg with bok choy and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the fried eggs with the garlic.",
+    "Sear the fried eggs until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and bok choy to the same pan and cook until tender and lightly browned.",
+    "Return the fried eggs to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the egg noodles or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-pork-and-mushroom-soup",
+   "title": "Sichuan Pork and Mushroom Soup",
+   "description": "Sichuan pork with mushroom and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "pork",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the rice vinegar and garlic until soft and fragrant.",
+    "Add the pork and mushroom and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the red pepper flakes; bring to a boil, then simmer gently.",
+    "Cook until the mushroom is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-tofu-and-cabbage-stir-fry",
+   "title": "Garlic-Scallion Tofu and Cabbage Stir-Fry",
+   "description": "Garlic-Scallion tofu with cabbage and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the tofu until almost cooked.",
+    "Add the garlic and fresh ginger and cabbage and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the tofu and cabbage and thickens slightly.",
+    "Serve over the hot rice noodles with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-snap-pea-fritters",
+   "title": "Sichuan Snap Pea Fritters",
+   "description": "Sichuan tofu with snap pea and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the snap pea and squeeze out any excess moisture.",
+    "Mix the snap pea with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-pork-and-eggplant-noodles",
+   "title": "Five-Spice Pork and Eggplant Noodles",
+   "description": "Five-Spice pork with eggplant and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the egg noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the pork in the vegetable oil until cooked, then add the fresh ginger and eggplant.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-tofu-and-green-bean-rice",
+   "title": "Sweet-Sour One-Pot Tofu and Green Bean Rice",
+   "description": "Sweet-Sour tofu with green bean and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar, sugar and bell pepper until soft.",
+    "Add the tofu and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and green bean.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-cabbage-sauce",
+   "title": "Garlic-Scallion Cabbage Sauce",
+   "description": "Garlic-Scallion egg with cabbage and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and cabbage and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-chicken-and-broccoli-skillet",
+   "title": "Ginger-Black Bean Chicken and Broccoli Skillet",
+   "description": "Ginger-Black Bean chicken with broccoli and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the chicken with the garlic.",
+    "Sear the chicken until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and broccoli to the same pan and cook until tender and lightly browned.",
+    "Return the chicken to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the rice noodles or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-turkey-and-snap-pea-soup",
+   "title": "Sichuan Turkey and Snap Pea Soup",
+   "description": "Sichuan turkey with snap pea and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the rice vinegar and garlic until soft and fragrant.",
+    "Add the turkey and snap pea and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the red pepper flakes; bring to a boil, then simmer gently.",
+    "Cook until the snap pea is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-shrimp-and-bell-pepper-stir-fry",
+   "title": "Garlic-Scallion Shrimp and Bell Pepper Stir-Fry",
+   "description": "Garlic-Scallion shrimp with bell pepper and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the shrimp until almost cooked.",
+    "Add the garlic and fresh ginger and bell pepper and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the shrimp and bell pepper and thickens slightly.",
+    "Serve over the hot long-grain rice with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-eggplant-fritters",
+   "title": "Sichuan Eggplant Fritters",
+   "description": "Sichuan tofu with eggplant and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the eggplant and squeeze out any excess moisture.",
+    "Mix the eggplant with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-turkey-and-bok-choy-noodles",
+   "title": "Five-Spice Turkey and Bok Choy Noodles",
+   "description": "Five-Spice turkey with bok choy and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "turkey",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the turkey in the vegetable oil until cooked, then add the fresh ginger and bok choy.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-shrimp-and-mushroom-rice",
+   "title": "Sweet-Sour One-Pot Shrimp and Mushroom Rice",
+   "description": "Sweet-Sour shrimp with mushroom and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar, sugar and bell pepper until soft.",
+    "Add the shrimp and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and mushroom.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-bell-pepper-sauce",
+   "title": "Garlic-Scallion Bell Pepper Sauce",
+   "description": "Garlic-Scallion tofu with bell pepper and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and bell pepper and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-beef-and-cabbage-skillet",
+   "title": "Ginger-Black Bean Beef and Cabbage Skillet",
+   "description": "Ginger-Black Bean beef with cabbage and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the beef with the garlic.",
+    "Sear the beef until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and cabbage to the same pan and cook until tender and lightly browned.",
+    "Return the beef to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-egg-and-eggplant-soup",
+   "title": "Sichuan Egg and Eggplant Soup",
+   "description": "Sichuan egg with eggplant and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the rice vinegar and garlic until soft and fragrant.",
+    "Add the fried eggs and eggplant and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the red pepper flakes; bring to a boil, then simmer gently.",
+    "Cook until the eggplant is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the a pinch of salt and pepper before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "eggplant",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-pork-and-green-bean-stir-fry",
+   "title": "Garlic-Scallion Pork and Green Bean Stir-Fry",
+   "description": "Garlic-Scallion pork with green bean and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the soy sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the pork until almost cooked.",
+    "Add the garlic and fresh ginger and green bean and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the pork and green bean and thickens slightly.",
+    "Serve over the hot egg noodles with the spring onions scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sichuan-bok-choy-fritters",
+   "title": "Sichuan Bok Choy Fritters",
+   "description": "Sichuan tofu with bok choy and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the bok choy and squeeze out any excess moisture.",
+    "Mix the bok choy with the tofu, red pepper flakes, and rice vinegar and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "five-spice-egg-and-broccoli-noodles",
+   "title": "Five-Spice Egg and Broccoli Noodles",
+   "description": "Five-Spice egg with broccoli and rice noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the soy sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the fried eggs in the vegetable oil until cooked, then add the fresh ginger and broccoli.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the spring onions and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "broccoli",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "sweet-sour-one-pot-pork-and-snap-pea-rice",
+   "title": "Sweet-Sour One-Pot Pork and Snap Pea Rice",
+   "description": "Sweet-Sour pork with snap pea and long-grain rice, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "pork",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a wide pot and cook the rice vinegar, sugar and bell pepper until soft.",
+    "Add the pork and cook until browned, then stir in the garlic.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and snap pea.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "pork tenderloin",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice vinegar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sugar",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-scallion-green-bean-sauce",
+   "title": "Garlic-Scallion Green Bean Sauce",
+   "description": "Garlic-Scallion tofu with green bean and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic and fresh ginger gently until fragrant.",
+    "Add the garlic and green bean and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the spring onions and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "green beans",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-black-bean-tofu-and-bell-pepper-skillet",
+   "title": "Ginger-Black Bean Tofu and Bell Pepper Skillet",
+   "description": "Ginger-Black Bean tofu with bell pepper and egg noodles, cooked the Chinese way.",
+   "cuisine": "Chinese",
+   "main_protein": "tofu",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the tofu with the garlic.",
+    "Sear the tofu until golden and cooked through, then transfer to a plate.",
+    "Add the fresh ginger and garlic and bell pepper to the same pan and cook until tender and lightly browned.",
+    "Return the tofu to the pan with the spring onions and toss for a minute.",
+    "Serve straight from the skillet with the egg noodles or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bell pepper",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "egg noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "spring onions",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-turkey-and-okra-bowl",
+   "title": "Garlic-Ginger Turkey and Okra Bowl",
+   "description": "Garlic-Ginger turkey with okra and quinoa, cooked the Ethiopian way.",
+   "cuisine": "Ethiopian",
+   "main_protein": "turkey",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the quinoa according to the package directions and keep warm.",
+    "Warm the olive oil in a skillet and cook the turkey with the ground coriander and red pepper flakes until golden and done.",
+    "Add the okra to the pan and cook until crisp-tender.",
+    "Whisk the a pinch of salt and pepper with a splash of water to make a drizzle.",
+    "Divide the quinoa between bowls, top with the turkey and okra, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "ground turkey",
+     "quantity": 450,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "okra",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "garlic-ginger-potato-omelette",
+   "title": "Garlic-Ginger Potato Omelette",
+   "description": "Garlic-Ginger egg with potato and flatbread, cooked the Ethiopian way.",
+   "cuisine": "Ethiopian",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the olive oil in a nonstick skillet over medium heat and cook the garlic and fresh ginger and potato until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the a pinch of salt and pepper.",
+    "Slide onto plates and serve with the flatbread."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "potatoes",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground coriander",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "spiced-butter-spinach-fritters",
+   "title": "Spiced Butter Spinach Fritters",
+   "description": "Spiced Butter red lentil with spinach and flatbread, cooked the Ethiopian way.",
+   "cuisine": "Ethiopian",
+   "main_protein": "red lentil",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the spinach and squeeze out any excess moisture.",
+    "Mix the spinach with the red lentils, ground cumin, and butter, garlic and fresh ginger in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the olive oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "red lentils",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "spiced-butter-one-pot-beef-and-tomato-rice",
+   "title": "Spiced Butter One-Pot Beef and Tomato Rice",
+   "description": "Spiced Butter beef with tomato and long-grain rice, cooked the Ethiopian way.",
+   "cuisine": "Ethiopian",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "high",
+   "season": "all",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the olive oil in a wide pot and cook the butter, garlic and fresh ginger until soft.",
+    "Add the beef and cook until browned, then stir in the ground cumin.",
+    "Stir in the long-grain rice and toast for a minute before adding the vegetable stock and tomato.",
+    "Cover and cook over low heat until the rice is tender and the liquid is absorbed.",
+    "Rest off the heat, fluff with a fork, and finish with the a pinch of salt and pepper."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "butter",
+     "quantity": 30,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cumin",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemon-herb-white-bean-and-carrot-salad",
+   "title": "Lemon-Herb White Bean and Carrot Salad",
+   "description": "Lemon-Herb white bean with carrot and quinoa, cooked the Ethiopian way.",
+   "cuisine": "Ethiopian",
+   "main_protein": "white bean",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the white beans if needed, then set aside to cool slightly.",
+    "Whisk the lemon and fresh parsley with the olive oil and a pinch of salt to make the dressing.",
+    "Chop or tear the carrot and place it in a large bowl with the quinoa.",
+    "Add the white beans and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "white beans",
+     "quantity": 1,
+     "unit": "can",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lemon",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "olive oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh parsley",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  }
+ ]
+}

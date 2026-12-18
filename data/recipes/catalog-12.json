@@ -1,0 +1,4650 @@
+{
+ "recipes": [
+  {
+   "slug": "ginger-chili-chicken-and-bok-choy-salad",
+   "title": "Ginger-Chili Chicken and Bok Choy Salad",
+   "description": "Ginger-Chili chicken with bok choy and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken if needed, then set aside to cool slightly.",
+    "Whisk the lime with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the bok choy and place it in a large bowl with the long-grain rice.",
+    "Add the chicken and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-chicken-and-cucumber-sandwich",
+   "title": "Lime-Herb Chicken and Cucumber Sandwich",
+   "description": "Lime-Herb chicken with cucumber and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the chicken in the vegetable oil with the garlic until golden and cooked through.",
+    "Warm or toast the sourdough bread and spread with the lime, fresh cilantro and fresh mint.",
+    "Layer the chicken with the cucumber and garlic.",
+    "Close the sandwich, press lightly, and cut in half.",
+    "Serve right away, with any extra sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-carrot-sauce",
+   "title": "Peanut Carrot Sauce",
+   "description": "Peanut tofu with carrot and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the garlic and carrot and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and roasted peanuts and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-chili-white-fish-and-bean-sprout-skewers",
+   "title": "Ginger-Chili White Fish and Bean Sprout Skewers",
+   "description": "Ginger-Chili white fish with bean sprout and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and red pepper flakes to make a marinade, then coat the white fish.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the white fish until well marked and cooked through, turning once.",
+    "Toss the bean sprout with a little more oil and grill until tender.",
+    "Rest the white fish briefly, finish with the lime, and serve with the sourdough bread."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-white-fish-and-spinach-skillet",
+   "title": "Lemongrass White Fish and Spinach Skillet",
+   "description": "Lemongrass white fish with spinach and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the white fish with the garlic.",
+    "Sear the white fish until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and spinach to the same pan and cook until tender and lightly browned.",
+    "Return the white fish to the pan with the lime and fresh mint and toss for a minute.",
+    "Serve straight from the skillet with the sourdough bread or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-shrimp-and-carrot-soup",
+   "title": "Tamarind Shrimp and Carrot Soup",
+   "description": "Tamarind shrimp with carrot and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the shrimp and carrot and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the carrot is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and roasted peanuts before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-chicken-and-bean-sprout-stir-fry",
+   "title": "Lemongrass Chicken and Bean Sprout Stir-Fry",
+   "description": "Lemongrass chicken with bean sprout and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the chicken until almost cooked.",
+    "Add the garlic and bean sprout and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the chicken and bean sprout and thickens slightly.",
+    "Serve over the hot long-grain rice with the lime and fresh mint scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-shrimp-and-cucumber-wraps",
+   "title": "Peanut Shrimp and Cucumber Wraps",
+   "description": "Peanut shrimp with cucumber and flatbread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the flatbread in a dry pan or low oven and keep covered.",
+    "Cook the shrimp in the vegetable oil with the garlic until done and lightly charred.",
+    "Add the cucumber and cook briefly so it stays a little crunchy.",
+    "Whisk the lime and roasted peanuts into a quick sauce and toss half through the filling.",
+    "Fill the warm flatbread, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-egg-and-spinach-bowl",
+   "title": "Lime-Herb Egg and Spinach Bowl",
+   "description": "Lime-Herb egg with spinach and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the long-grain rice according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the fried eggs with the garlic until golden and done.",
+    "Add the spinach to the pan and cook until crisp-tender.",
+    "Whisk the lime, fresh cilantro and fresh mint with a splash of water to make a drizzle.",
+    "Divide the long-grain rice between bowls, top with the fried eggs and spinach, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-snap-pea-omelette",
+   "title": "Lime-Herb Snap Pea Omelette",
+   "description": "Lime-Herb egg with snap pea and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and snap pea until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the lime, fresh cilantro and fresh mint.",
+    "Slide onto plates and serve with the sourdough bread."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-spinach-fritters",
+   "title": "Lemongrass Spinach Fritters",
+   "description": "Lemongrass tofu with spinach and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the spinach and squeeze out any excess moisture.",
+    "Mix the spinach with the tofu, garlic, and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh mint."
+   ],
+   "ingredients": [
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-egg",
+   "title": "Tamarind Grilled Egg",
+   "description": "Tamarind egg with cabbage and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the fried eggs.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the fried eggs until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the fried eggs briefly, finish with the lime and roasted peanuts, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-beef-and-carrot-noodles",
+   "title": "Tamarind Beef and Carrot Noodles",
+   "description": "Tamarind beef with carrot and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the fish sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the beef in the vegetable oil until cooked, then add the garlic and carrot.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-chili-beef-and-cabbage-salad",
+   "title": "Ginger-Chili Beef and Cabbage Salad",
+   "description": "Ginger-Chili beef with cabbage and quinoa, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the beef if needed, then set aside to cool slightly.",
+    "Whisk the lime with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the cabbage and place it in a large bowl with the quinoa.",
+    "Add the beef and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-beef-and-mushroom-sandwich",
+   "title": "Lime-Herb Beef and Mushroom Sandwich",
+   "description": "Lime-Herb beef with mushroom and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the beef in the vegetable oil with the garlic until golden and cooked through.",
+    "Warm or toast the sourdough bread and spread with the lime, fresh cilantro and fresh mint.",
+    "Layer the beef with the mushroom and garlic.",
+    "Close the sandwich, press lightly, and cut in half.",
+    "Serve right away, with any extra sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-cucumber-sauce",
+   "title": "Peanut Cucumber Sauce",
+   "description": "Peanut tofu with cucumber and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the garlic and cucumber and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and roasted peanuts and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-chili-egg-and-bok-choy-skewers",
+   "title": "Ginger-Chili Egg and Bok Choy Skewers",
+   "description": "Ginger-Chili egg with bok choy and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and red pepper flakes to make a marinade, then coat the fried eggs.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the fried eggs until well marked and cooked through, turning once.",
+    "Toss the bok choy with a little more oil and grill until tender.",
+    "Rest the fried eggs briefly, finish with the lime, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-egg-and-bean-sprout-skillet",
+   "title": "Lemongrass Egg and Bean Sprout Skillet",
+   "description": "Lemongrass egg with bean sprout and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the fried eggs with the garlic.",
+    "Sear the fried eggs until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and bean sprout to the same pan and cook until tender and lightly browned.",
+    "Return the fried eggs to the pan with the lime and fresh mint and toss for a minute.",
+    "Serve straight from the skillet with the long-grain rice or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-tofu-and-cucumber-soup",
+   "title": "Tamarind Tofu and Cucumber Soup",
+   "description": "Tamarind tofu with cucumber and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the tofu and cucumber and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the cucumber is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and roasted peanuts before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-beef-and-bok-choy-stir-fry",
+   "title": "Lemongrass Beef and Bok Choy Stir-Fry",
+   "description": "Lemongrass beef with bok choy and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "beef",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the beef until almost cooked.",
+    "Add the garlic and bok choy and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the beef and bok choy and thickens slightly.",
+    "Serve over the hot rice noodles with the lime and fresh mint scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-tofu-and-mushroom-wraps",
+   "title": "Peanut Tofu and Mushroom Wraps",
+   "description": "Peanut tofu with mushroom and flatbread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "tofu",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the flatbread in a dry pan or low oven and keep covered.",
+    "Cook the tofu in the vegetable oil with the garlic until done and lightly charred.",
+    "Add the mushroom and cook briefly so it stays a little crunchy.",
+    "Whisk the lime and roasted peanuts into a quick sauce and toss half through the filling.",
+    "Fill the warm flatbread, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-chicken-and-bean-sprout-bowl",
+   "title": "Lime-Herb Chicken and Bean Sprout Bowl",
+   "description": "Lime-Herb chicken with bean sprout and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the chicken with the garlic until golden and done.",
+    "Add the bean sprout to the pan and cook until crisp-tender.",
+    "Whisk the lime, fresh cilantro and fresh mint with a splash of water to make a drizzle.",
+    "Divide the rice noodles between bowls, top with the chicken and bean sprout, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-bean-sprout-omelette",
+   "title": "Lime-Herb Bean Sprout Omelette",
+   "description": "Lime-Herb egg with bean sprout and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "egg",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the eggs with a pinch of salt and pepper in a bowl.",
+    "Warm the vegetable oil in a nonstick skillet over medium heat and cook the garlic and bean sprout until tender.",
+    "Pour in the eggs and let them set around the edges.",
+    "Fold gently with a spatula until just set, then scatter over the lime, fresh cilantro and fresh mint.",
+    "Slide onto plates and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "baby spinach",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-bean-sprout-fritters",
+   "title": "Lemongrass Bean Sprout Fritters",
+   "description": "Lemongrass tofu with bean sprout and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "tofu",
+   "meal_type": "snack",
+   "difficulty": "medium",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Coarsely grate or finely chop the bean sprout and squeeze out any excess moisture.",
+    "Mix the bean sprout with the tofu, garlic, and garlic in a bowl.",
+    "Stir in the flour or binder until the mixture holds together when pressed.",
+    "Warm the vegetable oil in a skillet and fry spoonfuls for 2 to 3 minutes on each side until golden.",
+    "Drain on paper towels, season with salt, and serve with the lime and fresh mint."
+   ],
+   "ingredients": [
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "firm tofu",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "all-purpose flour",
+     "quantity": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "eggs",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-grilled-chicken",
+   "title": "Tamarind Grilled Chicken",
+   "description": "Tamarind chicken with carrot and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the garlic with the vegetable oil and garlic to make a marinade, then coat the chicken.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chicken until well marked and cooked through, turning once.",
+    "Toss the carrot with a little more oil and grill until tender.",
+    "Rest the chicken briefly, finish with the lime and roasted peanuts, and serve with the rice noodles."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "zucchini",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-shrimp-and-cucumber-noodles",
+   "title": "Tamarind Shrimp and Cucumber Noodles",
+   "description": "Tamarind shrimp with cucumber and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the rice noodles according to the package directions, drain, and rinse briefly.",
+    "Mix the fish sauce in a small bowl for the noodle sauce.",
+    "Stir-fry the shrimp in the vegetable oil until cooked, then add the garlic and cucumber.",
+    "Add the drained noodles and sauce and toss over the heat until evenly coated.",
+    "Top with the lime and roasted peanuts and serve while hot."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "bean sprouts",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-chili-shrimp-and-carrot-salad",
+   "title": "Ginger-Chili Shrimp and Carrot Salad",
+   "description": "Ginger-Chili shrimp with carrot and quinoa, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 4,
+   "steps": [
+    "Cook the shrimp if needed, then set aside to cool slightly.",
+    "Whisk the lime with the vegetable oil and a pinch of salt to make the dressing.",
+    "Chop or tear the carrot and place it in a large bowl with the quinoa.",
+    "Add the shrimp and drizzle over the dressing, tossing gently to coat.",
+    "Taste, adjust the seasoning, and serve right away while the vegetables stay crisp."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "carrots",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "quinoa",
+     "quantity": 180,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-shrimp-and-snap-pea-sandwich",
+   "title": "Lime-Herb Shrimp and Snap Pea Sandwich",
+   "description": "Lime-Herb shrimp with snap pea and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the shrimp in the vegetable oil with the garlic until golden and cooked through.",
+    "Warm or toast the sourdough bread and spread with the lime, fresh cilantro and fresh mint.",
+    "Layer the shrimp with the snap pea and garlic.",
+    "Close the sandwich, press lightly, and cut in half.",
+    "Serve right away, with any extra sauce on the side."
+   ],
+   "ingredients": [
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "romaine lettuce",
+     "quantity": 1,
+     "unit": "head",
+     "aisle": "produce"
+    },
+    {
+     "name": "tomatoes",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-snap-pea-sauce",
+   "title": "Peanut Snap Pea Sauce",
+   "description": "Peanut tofu with snap pea and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "vegetable",
+   "meal_type": "sauce",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a small saucepan over low heat and cook the garlic gently until fragrant.",
+    "Add the garlic and snap pea and cook until softened.",
+    "Stir in the vegetable stock and simmer until the sauce thickens slightly.",
+    "Season to taste, then finish with the lime and roasted peanuts and blend if you like it smooth.",
+    "Serve warm or let cool and keep covered in the fridge."
+   ],
+   "ingredients": [
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 1,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "ginger-chili-chicken-and-cabbage-skewers",
+   "title": "Ginger-Chili Chicken and Cabbage Skewers",
+   "description": "Ginger-Chili chicken with cabbage and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "medium",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "grill"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 15,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fresh ginger with the vegetable oil and red pepper flakes to make a marinade, then coat the chicken.",
+    "Rest for 15 minutes while you heat the grill or grill pan.",
+    "Grill the chicken until well marked and cooked through, turning once.",
+    "Toss the cabbage with a little more oil and grill until tender.",
+    "Rest the chicken briefly, finish with the lime, and serve with the long-grain rice."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "red pepper flakes",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-chicken-and-bok-choy-skillet",
+   "title": "Lemongrass Chicken and Bok Choy Skillet",
+   "description": "Lemongrass chicken with bok choy and rice noodles, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "chicken",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Heat the vegetable oil in a wide skillet over medium-high heat and season the chicken with the garlic.",
+    "Sear the chicken until golden and cooked through, then transfer to a plate.",
+    "Add the garlic and bok choy to the same pan and cook until tender and lightly browned.",
+    "Return the chicken to the pan with the lime and fresh mint and toss for a minute.",
+    "Serve straight from the skillet with the rice noodles or a fresh salad."
+   ],
+   "ingredients": [
+    {
+     "name": "chicken thighs",
+     "quantity": 600,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "rice noodles",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "tamarind-white-fish-and-mushroom-soup",
+   "title": "Tamarind White Fish and Mushroom Soup",
+   "description": "Tamarind white fish with mushroom and long-grain rice, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the vegetable oil in a large pot over medium heat and cook the garlic until soft and fragrant.",
+    "Add the white fish and mushroom and stir for a couple of minutes.",
+    "Pour in the vegetable stock and add the garlic; bring to a boil, then simmer gently.",
+    "Cook until the mushroom is tender and the flavors have come together, about 15 to 20 minutes.",
+    "Taste and season, then finish with the lime and roasted peanuts before ladling into bowls."
+   ],
+   "ingredients": [
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "mushrooms",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "yellow onion",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "vegetable stock",
+     "quantity": 2,
+     "unit": "l",
+     "aisle": "canned_jarred"
+    },
+    {
+     "name": "long-grain rice",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lemongrass-shrimp-and-cabbage-stir-fry",
+   "title": "Lemongrass Shrimp and Cabbage Stir-Fry",
+   "description": "Lemongrass shrimp with cabbage and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "shrimp",
+   "meal_type": "dinner",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Whisk the fish sauce with a splash of water to make a quick stir-fry sauce.",
+    "Heat the vegetable oil in a wok or large skillet over high heat and stir-fry the shrimp until almost cooked.",
+    "Add the garlic and cabbage and stir-fry for 2 to 3 minutes, keeping everything moving.",
+    "Pour in the sauce and toss until it coats the shrimp and cabbage and thickens slightly.",
+    "Serve over the hot sourdough bread with the lime and fresh mint scattered on top."
+   ],
+   "ingredients": [
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "large shrimp",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh ginger",
+     "quantity": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "peanut-white-fish-and-snap-pea-wraps",
+   "title": "Peanut White Fish and Snap Pea Wraps",
+   "description": "Peanut white fish with snap pea and flatbread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "white fish",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "medium",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 20,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Warm the flatbread in a dry pan or low oven and keep covered.",
+    "Cook the white fish in the vegetable oil with the garlic until done and lightly charred.",
+    "Add the snap pea and cook briefly so it stays a little crunchy.",
+    "Whisk the lime and roasted peanuts into a quick sauce and toss half through the filling.",
+    "Fill the warm flatbread, drizzle over the remaining sauce, roll up tightly, and serve."
+   ],
+   "ingredients": [
+    {
+     "name": "flatbread",
+     "quantity": 4,
+     "unit": "each",
+     "aisle": "bakery"
+    },
+    {
+     "name": "white fish fillets",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "snap peas",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "green cabbage",
+     "quantity": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "soy sauce",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "roasted peanuts",
+     "quantity": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "lime-herb-beef-and-bok-choy-bowl",
+   "title": "Lime-Herb Beef and Bok Choy Bowl",
+   "description": "Lime-Herb beef with bok choy and sourdough bread, cooked the Vietnamese way.",
+   "cuisine": "Vietnamese",
+   "main_protein": "beef",
+   "meal_type": "lunch",
+   "difficulty": "easy",
+   "cost_tier": "high",
+   "season": "summer",
+   "equipment": [
+    "stovetop"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "high-protein"
+   ],
+   "prep_minutes": 25,
+   "cook_minutes": 20,
+   "servings": 4,
+   "steps": [
+    "Cook the sourdough bread according to the package directions and keep warm.",
+    "Warm the vegetable oil in a skillet and cook the beef with the garlic until golden and done.",
+    "Add the bok choy to the pan and cook until crisp-tender.",
+    "Whisk the lime, fresh cilantro and fresh mint with a splash of water to make a drizzle.",
+    "Divide the sourdough bread between bowls, top with the beef and bok choy, and spoon over the dressing."
+   ],
+   "ingredients": [
+    {
+     "name": "sourdough bread",
+     "quantity": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "beef strips",
+     "quantity": 500,
+     "unit": "g",
+     "aisle": "meat_seafood"
+    },
+    {
+     "name": "bok choy",
+     "quantity": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "lime",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "cucumber",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "garlic",
+     "quantity": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "toasted sesame oil",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "fresh cilantro",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fresh mint",
+     "quantity": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "fish sauce",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vegetable oil",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "storage_notes": "Keep leftovers covered in the fridge for up to 3 days; reheat gently with a splash of water or stock."
+  },
+  {
+   "slug": "maple-cinnamon-banana-overnight-oats",
+   "title": "Maple-Cinnamon Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "maple-cinnamon-blueberry-overnight-oats",
+   "title": "Maple-Cinnamon Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "maple-cinnamon-strawberry-overnight-oats",
+   "title": "Maple-Cinnamon Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "maple-cinnamon-mango-overnight-oats",
+   "title": "Maple-Cinnamon Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "maple-cinnamon-apple-overnight-oats",
+   "title": "Maple-Cinnamon Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "maple-cinnamon-peach-overnight-oats",
+   "title": "Maple-Cinnamon Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a maple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the maple syrup, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "maple syrup",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-banana-overnight-oats",
+   "title": "Vanilla-Berry Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-blueberry-overnight-oats",
+   "title": "Vanilla-Berry Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-strawberry-overnight-oats",
+   "title": "Vanilla-Berry Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-mango-overnight-oats",
+   "title": "Vanilla-Berry Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-apple-overnight-oats",
+   "title": "Vanilla-Berry Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "vanilla-berry-peach-overnight-oats",
+   "title": "Vanilla-Berry Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a vanilla-berry twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the vanilla extract, honey, chia seeds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "honey",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-overnight-oats",
+   "title": "Peanut Butter-Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-blueberry-overnight-oats",
+   "title": "Peanut Butter-Banana Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-strawberry-overnight-oats",
+   "title": "Peanut Butter-Banana Strawberry Overnight Oats",
+   "description": "Creamy make-ahead oats with strawberries and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the strawberries and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of strawberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "strawberries",
+     "quantity": 250,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-mango-overnight-oats",
+   "title": "Peanut Butter-Banana Mango Overnight Oats",
+   "description": "Creamy make-ahead oats with mango and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the mango and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of mango and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "mango",
+     "quantity": 1,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-apple-overnight-oats",
+   "title": "Peanut Butter-Banana Apple Overnight Oats",
+   "description": "Creamy make-ahead oats with apple and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the apple and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of apple and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "peanut-butter-banana-peach-overnight-oats",
+   "title": "Peanut Butter-Banana Peach Overnight Oats",
+   "description": "Creamy make-ahead oats with peach and a peanut butter-banana twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the peach and the peanut butter, ground cinnamon, vanilla extract until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of peach and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "peanut butter",
+     "quantity": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "peach",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "apple-cinnamon-banana-overnight-oats",
+   "title": "Apple-Cinnamon Banana Overnight Oats",
+   "description": "Creamy make-ahead oats with banana and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the banana and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of banana and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "banana",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  },
+  {
+   "slug": "apple-cinnamon-blueberry-overnight-oats",
+   "title": "Apple-Cinnamon Blueberry Overnight Oats",
+   "description": "Creamy make-ahead oats with blueberries and a apple-cinnamon twist.",
+   "cuisine": "American",
+   "main_protein": "greek yogurt",
+   "meal_type": "breakfast",
+   "difficulty": "easy",
+   "cost_tier": "low",
+   "season": "all",
+   "equipment": [
+    "no_cook"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "high-protein"
+   ],
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "servings": 2,
+   "steps": [
+    "Stir together the oats, Greek yogurt, chia seeds, and vanilla in a jar or bowl.",
+    "Fold in the blueberries and the apple, ground cinnamon, almonds until evenly mixed.",
+    "Cover and refrigerate overnight, or for at least 4 hours, until thick and spoonable.",
+    "Top with a few more slices of blueberries and a sprinkle of nuts or seeds before serving."
+   ],
+   "ingredients": [
+    {
+     "name": "rolled oats",
+     "quantity": 100,
+     "unit": "g",
+     "aisle": "grains_pasta"
+    },
+    {
+     "name": "Greek yogurt",
+     "quantity": 200,
+     "unit": "g",
+     "aisle": "dairy_eggs"
+    },
+    {
+     "name": "chia seeds",
+     "quantity": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "vanilla extract",
+     "quantity": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "apple",
+     "quantity": 2,
+     "unit": "each",
+     "aisle": "produce"
+    },
+    {
+     "name": "ground cinnamon",
+     "quantity": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "almonds",
+     "quantity": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "blueberries",
+     "quantity": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "storage_notes": "Keep covered in the fridge for up to 3 days."
+  }
+ ]
+}

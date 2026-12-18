@@ -200,11 +200,21 @@ def sync_catalog(conn, *, rebuild: bool = True) -> None:
     if errors:
         raise ValueError("Catalog recipes failed validation:\n" + "\n".join(errors))
     changed = False
+    kept: set[str] = set()
     now = datetime.now(timezone.utc).isoformat(timespec="microseconds")
     for path in files:
         for recipe in _objects_in(path):
+            kept.add(str(recipe["slug"]).strip())
             if _upsert_catalog(conn, recipe, now):
                 changed = True
+    for row in conn.execute(
+        "SELECT id, slug FROM recipes WHERE source_type = 'catalog'"
+    ).fetchall():
+        if row["slug"] in kept or row["id"] in kept:
+            continue
+        conn.execute("DELETE FROM recipe_ingredients WHERE recipe_id = ?", (row["id"],))
+        conn.execute("DELETE FROM recipes WHERE id = ? AND source_type = 'catalog'", (row["id"],))
+        changed = True
     if changed and rebuild:
         from .db import rebuild_recipe_fts
 
@@ -336,7 +346,7 @@ def _replace_lines(conn, recipe_id: str, ingredients: list[dict]) -> None:
         unit = str(line["unit"]).strip().lower()
         quantity = float(line["quantity"])
         ingredient_id = _ensure_ingredient(conn, name, str(line["aisle"]), "catalog")
-        raw = f"{fmt_qty(quantity)} {unit} {name}".strip()
+        raw = f"{fmt_qty(quantity)} {unit if unit != 'each' else ''} {name}".strip()
         optional = 1 if line.get("optional") in (True, 1) else 0
         conn.execute(
             """INSERT INTO recipe_ingredients (
