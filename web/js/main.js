@@ -2,7 +2,7 @@
 
 import { startOffline } from "./offline.js";
 import { $, $$, api, esc } from "./api.js";
-import { cookLines, openRecipe, renderCook, renderRecipes } from "./recipes.js";
+import { cookLines, ensureLibrary, openRecipe, renderCook } from "./recipes.js";
 import { ctx, render, setView, showError, takeState } from "./store.js";
 import { drawLinks, renderDrawer, renderWeek } from "./week.js";
 import { renderPantry } from "./pantry.js";
@@ -39,6 +39,7 @@ document.addEventListener("click", async (event) => {
   const tab = event.target.closest(".tabs button");
   if (tab) {
     setView(tab.dataset.view);
+    if (tab.dataset.view === "recipes") ensureLibrary();
     return;
   }
   if (event.target.id === "clear-sample") {
@@ -272,7 +273,6 @@ document.addEventListener("change", async (event) => {
 
 document.addEventListener("input", (event) => {
   if (event.target.id === "pantry-search") renderPantry();
-  if (event.target.id === "recipe-search") renderRecipes();
 });
 
 document.addEventListener("dragstart", (event) => {
