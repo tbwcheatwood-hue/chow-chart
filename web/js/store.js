@@ -56,7 +56,6 @@ export function describeError(error) {
   }
   const generic = !raw || raw === "That did not work." || raw === "Request failed." || raw === "The server returned an unexpected response.";
   if (code && FRIENDLY[code] && generic) return FRIENDLY[code];
-  if (code && FRIENDLY[code] && raw === "Failed to fetch") return FRIENDLY[code];
   return raw || (code && FRIENDLY[code]) || "That did not work.";
 }
 

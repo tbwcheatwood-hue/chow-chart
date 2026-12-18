@@ -95,7 +95,8 @@ class WebDriver:
     def set_rect(self, width: int, height: int) -> None:
         self.call("POST", "/window/rect", {"width": width, "height": height, "x": 0, "y": 0})
 
-    def set_viewport(self, width: int, height: int) -> None:
+    def set_viewport(self, width: int, height: int) -> bool:
+        """Set an exact CSS viewport with WebDriver BiDi. Return False when only a window resize is possible."""
         websocket_url = getattr(self, "websocket_url", None)
         node = shutil.which("node")
         if websocket_url and node:
@@ -123,8 +124,9 @@ class WebDriver:
                 capture_output=True,
                 timeout=10,
             )
-        else:
-            self.set_rect(width, height)
+            return True
+        self.set_rect(max(width, 500), height)
+        return False
 
 
 class BrowserTests(unittest.TestCase):
@@ -235,8 +237,12 @@ class BrowserTests(unittest.TestCase):
         self.assertIn("PIN", message[1])
 
         # Layout is free of horizontal overflow on a phone-sized screen.
-        self.driver.set_viewport(360, 800)
-        self.driver.wait("return window.innerWidth === 360")
+        exact = self.driver.set_viewport(360, 800)
+        if exact:
+            self.driver.wait("return window.innerWidth === 360")
+        else:
+            # Firefox cannot shrink a normal window below 500 px without BiDi.
+            self.driver.wait("return window.innerWidth <= 500")
         self.driver.click('[data-view="shop"]')
         self.driver.js(
             """

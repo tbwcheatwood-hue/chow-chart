@@ -263,7 +263,7 @@ def _open_target(target: _FetchTarget):
     return http.client.HTTPConnection(target.address, target.port, timeout=_FETCH_TIMEOUT)
 
 
-def _request_once(target: _FetchTarget) -> tuple[int, object, bytes]:
+def _request_once(target: _FetchTarget):
     host = f"[{target.host}]" if ":" in target.host and not target.host.startswith("[") else target.host
     default_port = 443 if target.scheme == "https" else 80
     host_header = host if target.port == default_port else f"{host}:{target.port}"
@@ -311,12 +311,12 @@ def _fetch(url: str) -> str:
         except (http.client.HTTPException, ssl.SSLError, TimeoutError, ValueError, OSError) as exc:
             raise HearthError("bad_import", "That address could not be read.") from exc
         if status in _REDIRECT_STATUSES:
-            location = headers.get("Location") if hasattr(headers, "get") else None
+            location = headers.get("Location")
             if not location:
                 raise HearthError("bad_import", "That address could not be read.")
             current = urllib.parse.urljoin(current, location)
             continue
-        charset = headers.get_content_charset() or "utf-8" if hasattr(headers, "get_content_charset") else "utf-8"
+        charset = headers.get_content_charset() or "utf-8"
         try:
             return raw.decode(charset, errors="replace")
         except LookupError:

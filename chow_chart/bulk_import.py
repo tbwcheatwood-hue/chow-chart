@@ -169,12 +169,14 @@ def iter_records(path: Path):
             except json.JSONDecodeError:
                 looks_like_line = False
         if looks_like_line:
-            rest = stream.read()
-            if not rest.strip():
-                yield from _from_json_document(parsed_line)
+            # Read only until the next non-blank line. A large JSONL file must
+            # not be read into memory just to see whether line 2 exists.
+            has_more = any(line.strip() for line in stream)
+            if has_more:
+                stream.seek(0)
+                yield from _iter_jsonl(stream)
                 return
-            stream.seek(0)
-            yield from _iter_jsonl(stream)
+            yield from _from_json_document(parsed_line)
             return
         text = prefix + stream.read()
         try:
@@ -293,30 +295,6 @@ def _from_json_document(data) -> list[dict]:
     if isinstance(data, dict):
         return [_coerce(data, "record")]
     return [{"error": "That file did not contain recipes."}]
-
-
-def _from_jsonl(text: str) -> tuple[list[dict], list[str]]:
-    records = []
-    errors = []
-    for number, line in enumerate(text.splitlines(), start=1):
-        if not line.strip():
-            continue
-        try:
-            item = json.loads(line)
-        except json.JSONDecodeError:
-            errors.append(f"line {number}: invalid JSON")
-            continue
-        if isinstance(item, dict) and isinstance(item.get("@graph"), list):
-            found: list[dict] = []
-            _collect_schema(item, found)
-            records.extend(_from_schema(recipe) for recipe in found)
-            continue
-        records.append(_coerce(item, f"line {number}"))
-    return records, errors
-
-
-def _from_csv(text: str) -> list[dict]:
-    return list(_iter_csv(io.StringIO(text)))
 
 
 def _iter_csv(stream):

@@ -390,11 +390,11 @@ function installPanel() {
   document.addEventListener("click", (event) => {
     const retry = event.target.closest("[data-sync-retry]");
     if (retry) {
-      retryOne(Number(retry.dataset.syncRetry));
+      retryOne(Number(retry.dataset.syncRetry)).catch(() => refreshIndicator());
       return;
     }
     const remove = event.target.closest("[data-sync-delete]");
-    if (remove) deleteOne(Number(remove.dataset.syncDelete));
+    if (remove) deleteOne(Number(remove.dataset.syncDelete)).catch(() => refreshIndicator());
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !panel.hidden) {

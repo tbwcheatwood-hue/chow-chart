@@ -289,7 +289,11 @@ def _prune_backups(path: Path, keep: int = BACKUP_KEEP) -> None:
 def rollback_database(path: Path, backup: Path | None = None) -> Path:
     """Put a pre-migration backup back as the live database. Stop the app first."""
     path = Path(path)
-    chosen = Path(backup) if backup is not None else next(iter(pre_migration_backups(path)[-1:]), None)
+    if backup is not None:
+        chosen = Path(backup)
+    else:
+        backups = pre_migration_backups(path)
+        chosen = backups[-1] if backups else None
     if chosen is None:
         raise FileNotFoundError("No automatic pre-migration backup was found.")
     if not chosen.is_file():
@@ -351,7 +355,7 @@ def _peek_user_version(path: Path) -> int | None:
 
 
 def _backup_before_migration(path: Path) -> None:
-    """Copy a kitchen that still predates version 2, using the same backup helper as version 0."""
+    """Copy a kitchen older than the current schema, using the same backup helper as version 0."""
     if _is_legacy_schema(path):
         _backup_database(path, 0)
         return

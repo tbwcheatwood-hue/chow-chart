@@ -293,11 +293,18 @@ def _validate_recipe(path: Path, recipe, index: int, seen_slugs: dict, seen_titl
     return errors
 
 
+def _web_root() -> Path:
+    checkout = Path(__file__).resolve().parents[1] / "web"
+    if (checkout / "index.html").is_file():
+        return checkout
+    return Path(sys.prefix) / "share" / "chow-chart" / "web"
+
+
 def _photo(photo: str, locator: str, errors: list[str]) -> None:
     if photo.startswith(("/", "\\")) or "\\" in photo or ".." in photo.split("/"):
         errors.append(f"{locator}: photo must stay inside the web folder")
         return
-    root = Path(__file__).resolve().parents[1] / "web"
+    root = _web_root()
     target = (root / photo).resolve()
     try:
         target.relative_to(root.resolve())

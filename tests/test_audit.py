@@ -529,12 +529,22 @@ class HttpSecurityTests(unittest.TestCase):
                 status, _headers, body = http_call(port, "/api/cook/preview", {"meal_id": meal_id})
                 self.assertEqual(status, 200)
                 preview = json.loads(body)
-                status, _headers, body = http_call(port, "/api/cook", {"meal_id": meal_id, "lines": preview["lines"]})
+                cook_payload = {"meal_id": meal_id, "lines": preview["lines"], "idempotency_key": "audit-cook-1"}
+                status, _headers, body = http_call(port, "/api/cook", cook_payload)
                 self.assertEqual(status, 200)
                 cooked_state = json.loads(body)["state"]
                 spinach = next(
                     lot
                     for lot in cooked_state["pantry"]["fridge"]
+                    if lot["ingredient_id"] == "spinach"
+                )
+                self.assertEqual(spinach["quantity"], 100)
+                status, _headers, body = http_call(port, "/api/cook", cook_payload)
+                self.assertEqual(status, 200)
+                replayed = json.loads(body)["state"]
+                spinach = next(
+                    lot
+                    for lot in replayed["pantry"]["fridge"]
                     if lot["ingredient_id"] == "spinach"
                 )
                 self.assertEqual(spinach["quantity"], 100)
@@ -770,6 +780,15 @@ class FollowUpBackendTests(unittest.TestCase):
             self.assertGreaterEqual(len(calls), 3)
             self.assertEqual(calls[-1][0], 450)
 
+            # A single-line JSON document is still read as a document, not as one JSONL row.
+            doc = root / "single.json"
+            doc.write_text(
+                json.dumps({"recipes": [{"title": "Single line doc", "ingredients": ["1 onion"], "steps": ["Cook."]}]}),
+                encoding="utf-8",
+            )
+            imported, skipped, errors = import_path(doc, root / "doc-home")
+            self.assertEqual((imported, skipped, errors), (1, 0, []))
+
             array = root / "stream.json"
             array.write_text(
                 "[" + ",".join(
@@ -809,40 +828,7 @@ class FollowUpBackendTests(unittest.TestCase):
             path = root / "chow-chart.db"
             raw = sqlite3.connect(path)
             raw.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
-            raw.execute("INSERT INTO meta (key, value) VALUES ('initialized', 'kept')")
-            raw.commit()
-            raw.close()
-            for _ in range(8):
-                _backup_database(path, 1)
-                time.sleep(0.002)
-            backups = pre_migration_backups(path)
-            self.assertEqual(len(backups), 5)
-            self.assertEqual(backups[-1].name, "chow-chart.db.pre-migrate-1-8")
-
-            # Change the live file, then roll back to the newest automatic copy.
-            live = sqlite3.connect(path)
-            live.execute("UPDATE meta SET value = 'changed' WHERE key = 'initialized'")
-            live.commit()
-            live.close()
-            # Newest backup was taken before the change, so it still has the old value.
-            chosen = rollback_database(path)
-            self.assertEqual(chosen.name, backups[-1].name)
-            restored = sqlite3.connect(path)
-            value = restored.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()[0]
-            restored.close()
-            self.assertEqual(value, "kept")
-            junk = root / "not-a-backup.sqlite"
-            junk.write_bytes(b"not sqlite")
-            with self.assertRaises(ValueError):
-                rollback_database(path, junk)
-
-    def test_migration_backup_retention_keeps_latest_snapshot(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            path = root / "chow-chart.db"
-            raw = sqlite3.connect(path)
-            raw.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
-            raw.execute("INSERT INTO meta (key, value) VALUES ('initialized', 'first')")
+            raw.execute("INSERT INTO meta (key, value) VALUES ('initialized', 'v-1')")
             raw.commit()
             raw.close()
             for number in range(8):
@@ -851,13 +837,25 @@ class FollowUpBackendTests(unittest.TestCase):
                 raw.commit()
                 raw.close()
                 _backup_database(path, 1)
-                time.sleep(0.002)
+            backups = pre_migration_backups(path)
+            self.assertEqual(len(backups), 5)
+            self.assertEqual(backups[-1].name, "chow-chart.db.pre-migrate-1-8")
+
+            # The live file changed after the last backup. Roll back to that snapshot.
+            raw = sqlite3.connect(path)
+            raw.execute("UPDATE meta SET value = 'changed' WHERE key = 'initialized'")
+            raw.commit()
+            raw.close()
             chosen = rollback_database(path)
+            self.assertEqual(chosen.name, backups[-1].name)
             restored = sqlite3.connect(path)
             value = restored.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()[0]
             restored.close()
             self.assertEqual(value, "v7")
-            self.assertEqual(chosen, pre_migration_backups(path)[-1])
+            junk = root / "not-a-backup.sqlite"
+            junk.write_bytes(b"not sqlite")
+            with self.assertRaises(ValueError):
+                rollback_database(path, junk)
 
     def test_install_pip_mode_keeps_console_script_and_adds_menu_entry(self):
         with tempfile.TemporaryDirectory() as tmp:
