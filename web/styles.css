@@ -1021,6 +1021,8 @@ details.causes summary { cursor: pointer; color: var(--olive-deep); font-weight:
 .ai-ratio { color: var(--muted); }
 .shortcut-hint { font-weight: 400; font-size: 0.75rem; }
 .sync-live { color: var(--olive); font-weight: 600; }
+.meal-plan-toolbar { display: flex; justify-content: flex-end; align-items: center; margin: 0 0 0.5rem; }
+.meal-plan-qr { display: flex; justify-content: flex-end; }
 @media print {
   .no-print, .tabs, .move, .drawer, .quick, .search, .recipe-filters, .recipe-drawer-root, .week-side { display: none !important; }
   body { background: white; }

@@ -11,6 +11,7 @@ import { initCookMode } from "./cook_mode.js";
 import { initSync } from "./sync.js";
 import { renderPriceOverrides, renderWeekNutritionBar } from "./nutrition_ui.js";
 import { initAiSouschef, renderCleanupButton, renderRemixTrigger } from "./ai_souschef.js";
+import { getInitialViewFromUrl, initPhoneQr, mountMealPlanQr } from "./phone_qr.js";
 
 function isoShift(iso, days) {
   const [year, month, day] = iso.split("-").map(Number);
@@ -531,7 +532,13 @@ async function refreshExtras() {
   }
 }
 
+function ensurePhoneQr() {
+  const host = $("#meal-plan-qr");
+  if (host && !host.querySelector(".phone-qr-trigger")) mountMealPlanQr(host);
+}
+
 document.addEventListener("chow:rendered", () => {
+  ensurePhoneQr();
   window.clearTimeout(extrasTimer);
   extrasTimer = window.setTimeout(refreshExtras, 120);
 });
@@ -551,6 +558,7 @@ document.addEventListener("keydown", (event) => {
 initCookMode();
 initMediaUi();
 initAiSouschef();
+initPhoneQr();
 initSync({
   handlers: {
     shopping_updated: scheduleStateRefresh,
@@ -603,7 +611,13 @@ api("/api/state").then((data) => {
   ctx.state = data;
   const today = ctx.state.week.days.findIndex((day) => day.is_today);
   ctx.dayIndex = today >= 0 ? today : 0;
+  const initialView = getInitialViewFromUrl();
+  if (initialView) {
+    ctx.view = initialView;
+    if (initialView === "recipes") ensureLibrary();
+  }
   render();
+  ensurePhoneQr();
   refreshLan();
 }).catch((error) => {
   $("#view-today").innerHTML = `<p class="empty">${esc(error.message || "C.H.O.W. Chart could not read the kitchen.")}</p>`;

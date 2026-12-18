@@ -1,6 +1,6 @@
 /* Cache the chart shell. The kitchen record stays on GET /api/state. */
 
-const CACHE = "chow-chart-shell-v4";
+const CACHE = "chow-chart-shell-v5";
 const SHELL = [
   "/",
   "/index.html",
@@ -23,6 +23,7 @@ const SHELL = [
   "/js/sync.js",
   "/js/nutrition_ui.js",
   "/js/ai_souschef.js",
+  "/js/phone_qr.js",
   "/fonts/fraunces-500.woff2",
   "/fonts/fraunces-600.woff2",
   "/fonts/source-sans-3-400.woff2",
@@ -89,8 +90,10 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirst(request));
     return;
   }
-  // SSE streams, mutation endpoints, and media backfill never go through the cache.
-  if (url.pathname === "/api/events" || url.pathname.startsWith("/api/media/")) return;
+  // Pairing exchanges always go straight to the server; the token is never cached.
+  if (url.searchParams.has("pair")) return;
+  // SSE streams, phone QR payloads, mutation endpoints, and media backfill never go through the cache.
+  if (url.pathname === "/api/events" || url.pathname === "/api/phone-qr" || url.pathname.startsWith("/api/media/")) return;
   if (url.pathname.startsWith("/api/")) return;
   if (request.mode === "navigate") {
     event.respondWith(networkFirst(request));

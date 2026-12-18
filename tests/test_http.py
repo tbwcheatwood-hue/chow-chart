@@ -357,6 +357,142 @@ class HttpTests(unittest.TestCase):
             finally:
                 server.shutdown()
                 server.server_close()
+    def test_phone_qr_endpoint_views_and_validation(self):
+        import urllib.parse
+
+        with tempfile.TemporaryDirectory() as tmp:
+            server = make_server(Path(tmp), "127.0.0.1", 0)
+            port = server.server_address[1]
+            thread = threading.Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+            try:
+                status, _headers, raw = call(port, "/api/phone-qr")
+                self.assertEqual(status, 200)
+                payload = json.loads(raw)
+                for key in ("urls", "selected_url", "svg", "lan_reachable", "warning", "auth_enabled", "expires_in"):
+                    self.assertIn(key, payload)
+                self.assertEqual(payload["view"], "meal-plan")
+                self.assertFalse(payload["auth_enabled"])
+                self.assertIsNone(payload["expires_in"])
+                # Loopback-only bind is not phone reachable and warns with the host flag.
+                self.assertFalse(payload["lan_reachable"])
+                self.assertIn("--host 0.0.0.0", payload["warning"] or "")
+                if payload["urls"]:
+                    self.assertIn("view=meal-plan", payload["selected_url"])
+                    self.assertTrue(payload["selected_url"].startswith("http://"))
+                    self.assertNotIn("127.0.0.1", payload["selected_url"])
+                    self.assertNotIn("localhost", payload["selected_url"])
+                    self.assertTrue(payload["svg"].startswith("<svg"))
+                    self.assertIn("#FFFFFF", payload["svg"])
+                    self.assertIn("#000000", payload["svg"])
+
+                status, _headers, raw = call(port, "/api/phone-qr?view=shop")
+                self.assertEqual(status, 200)
+                shop = json.loads(raw)
+                self.assertEqual(shop["view"], "shop")
+                if shop["urls"]:
+                    self.assertIn("view=shop", shop["selected_url"])
+                    host = shop["urls"][0]["host"]
+                    status, _headers, raw = call(
+                        port,
+                        "/api/phone-qr?view=week&host=" + urllib.parse.quote(host),
+                    )
+                    self.assertEqual(status, 200)
+                    picked = json.loads(raw)
+                    self.assertEqual(picked["view"], "week")
+                    self.assertIn("view=week", picked["selected_url"])
+                    self.assertIn(host, picked["selected_url"])
+
+                for bad in (
+                    "/api/phone-qr?view=bogus",
+                    "/api/phone-qr?host=evil.example",
+                    "/api/phone-qr?host=127.0.0.1",
+                    "/api/phone-qr?host=http%3A%2F%2Fevil.example",
+                    "/api/phone-qr?host=example.com%0d%0aX-Test%3A1",
+                ):
+                    status, _headers, raw = call(port, bad)
+                    self.assertEqual(status, 400, bad)
+                    self.assertIn("error", json.loads(raw), bad)
+            finally:
+                server.shutdown()
+                server.server_close()
+
+    def test_phone_pair_exchange_sets_cookie_and_rejects_reuse(self):
+        import http.client
+        import time
+
+        from chow_chart.qr_code import mint_pair_token, reset_pair_tokens
+
+        reset_pair_tokens()
+        with tempfile.TemporaryDirectory() as tmp:
+            server = make_server(Path(tmp), "127.0.0.1", 0)
+            server.RequestHandlerClass.pin = "2468"
+            port = server.server_address[1]
+            thread = threading.Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+
+            def raw_get(path):
+                conn = http.client.HTTPConnection("127.0.0.1", port, timeout=5)
+                try:
+                    conn.request("GET", path)
+                    response = conn.getresponse()
+                    return response.status, dict(response.getheaders()), response.read()
+                finally:
+                    conn.close()
+
+            try:
+                # Desktop session must be authenticated before minting a QR.
+                status, _headers, raw = call(port, "/api/phone-qr")
+                self.assertEqual(status, 401)
+                status, headers, _raw = call(port, "/api/auth", {"pin": "2468"})
+                self.assertEqual(status, 200)
+                cookie = headers["Set-Cookie"].split(";", 1)[0]
+
+                status, _headers, raw = call(port, "/api/phone-qr?pair=1", headers={"Cookie": cookie})
+                self.assertEqual(status, 200)
+                payload = json.loads(raw)
+                self.assertTrue(payload["auth_enabled"])
+                self.assertEqual(payload["expires_in"], 300)
+                if payload["urls"]:
+                    self.assertIn("pair=", payload["pair_url"] or "")
+                    self.assertIn("pair=", payload["selected_url"] or "")
+
+                # Single-use token exchange -> 302, cookie, token stripped from Location.
+                token = mint_pair_token("shop")
+                status, headers, _body = raw_get(f"/?pair={token}&view=shop")
+                self.assertEqual(status, 302)
+                self.assertEqual(headers.get("Location"), "/?view=shop")
+                self.assertIn("chow_pin=", headers.get("Set-Cookie", ""))
+                self.assertIn("HttpOnly", headers.get("Set-Cookie", ""))
+                self.assertIn("SameSite=Lax", headers.get("Set-Cookie", ""))
+                self.assertNotIn(token, headers.get("Location", ""))
+                paired_cookie = headers["Set-Cookie"].split(";", 1)[0]
+
+                # Second use is rejected.
+                status, _headers, raw = raw_get(f"/?pair={token}&view=shop")
+                self.assertEqual(status, 400)
+                self.assertEqual(json.loads(raw)["error"]["code"], "bad_pair")
+
+                # Expired token is rejected.
+                expired = mint_pair_token("week", ttl=300, now=time.time() - 1000)
+                status, _headers, raw = raw_get(f"/?pair={expired}&view=week")
+                self.assertEqual(status, 400)
+                self.assertEqual(json.loads(raw)["error"]["code"], "bad_pair")
+
+                # The cookie from the pair exchange unlocks the API.
+                status, _headers, raw = call(port, "/api/phone-qr?view=today", headers={"Cookie": paired_cookie})
+                self.assertEqual(status, 200)
+                self.assertEqual(json.loads(raw)["view"], "today")
+
+                # Custom view lands on the same path and drops the token.
+                other = mint_pair_token("meal-plan")
+                status, headers, _body = raw_get(f"/?pair={other}&view=shop")
+                self.assertEqual(status, 302)
+                self.assertEqual(headers.get("Location"), "/?view=meal-plan")
+            finally:
+                reset_pair_tokens()
+                server.shutdown()
+                server.server_close()
 
 
 if __name__ == "__main__":

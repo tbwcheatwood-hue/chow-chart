@@ -53,6 +53,9 @@ export function renderToday() {
       </section>`
     : "";
   root.innerHTML = `
+    <div class="meal-plan-toolbar no-print">
+      <div id="meal-plan-qr" data-meal-plan-qr></div>
+    </div>
     ${hero}
     ${alertHtml}
     <section class="rail">

@@ -330,6 +330,11 @@ class HearthHandler(BaseHTTPRequestHandler):
         if self.command == "GET" and tail == ["events"]:
             self._serve_events()
             return
+        if self.command == "GET" and tail == ["phone-qr"]:
+            from .qr_code import handle_phone_qr
+
+            handle_phone_qr(self)
+            return
         if self.command == "GET" and tail == ["recipes", "facets"]:
             self._send(200, hearth.recipe_facets())
             return

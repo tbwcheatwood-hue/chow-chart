@@ -83,9 +83,14 @@ def admit(handler) -> bool:
     path = _request_path(handler)
     pin = getattr(handler, "pin", None) or ""
     host, port = handler.server.server_address[:2]
-    if path in {"/", "/index.html"} and _lan_mode(host, pin):
-        _send_index(handler)
-        return False
+    if path in {"/", "/index.html"}:
+        from .qr_code import handle_pair_exchange
+
+        if handle_pair_exchange(handler):
+            return False
+        if _lan_mode(host, pin):
+            _send_index(handler)
+            return False
     if path == "/api/lan" and handler.command == "GET":
         if not _allowed(handler, pin):
             return False
