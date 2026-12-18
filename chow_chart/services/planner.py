@@ -79,9 +79,15 @@ class PlannerMixin:
             )
             if leftover_servings > 0:
                 portion_id = _nid("por")
-                consumer_day = leftover_day or (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+                if leftover_day:
+                    consumer_day = leftover_day
+                    consumer_slot = leftover_slot
+                else:
+                    # The portion is part of this batch. It is not a second shop.
+                    consumer_day = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+                    consumer_slot = "lunch"
                 consumer_id = _nid("meal")
-                consumer_sort = self._next_sort(consumer_day, leftover_slot)
+                consumer_sort = self._next_sort(consumer_day, consumer_slot)
                 self.conn.execute(
                     """INSERT INTO portions (
                         id, source_meal_id, kind, servings, status, allocated_meal_id, label
@@ -99,7 +105,7 @@ class PlannerMixin:
                         f"Leftover {recipe['title']}",
                         "The leftover",
                         consumer_day,
-                        leftover_slot,
+                        consumer_slot,
                         consumer_sort,
                         leftover_servings,
                         portion_id,
@@ -338,6 +344,12 @@ class PlannerMixin:
             "leftover_servings": meal["leftover_servings"],
             "basis": "These amounts come from the physical pantry, not from the rest of the plan. Nothing is deducted until you confirm.",
         }
+
+    def cook_from_preview(self, meal_id: str) -> dict:
+        """Cook from the preview lines. Still a deliberate action, not an automatic deduction."""
+        with self.lock:
+            preview = self._preview_cook(meal_id)
+            return self.cook(meal_id, preview["lines"])
 
     def cook(self, meal_id: str, lines: list[dict], leftover_servings: float | None = None) -> dict:
         with self.lock:

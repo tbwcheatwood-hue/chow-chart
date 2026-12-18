@@ -1,6 +1,26 @@
 import { $, esc } from "./api.js";
 import { ctx } from "./store.js";
 
+function orderedAisles(shop) {
+  const aisles = shop.aisles || [];
+  const order = Array.isArray(shop.aisle_order) ? shop.aisle_order : null;
+  if (!order || !order.length) return aisles;
+  const byName = new Map(aisles.map((aisle) => [aisle.name, aisle]));
+  const used = new Set();
+  const ranked = [];
+  for (const name of order) {
+    const aisle = byName.get(name);
+    if (aisle && !used.has(name)) {
+      ranked.push(aisle);
+      used.add(name);
+    }
+  }
+  for (const aisle of aisles) {
+    if (!used.has(aisle.name)) ranked.push(aisle);
+  }
+  return ranked;
+}
+
 export function renderShop() {
   const shop = ctx.state.shop;
   const root = $("#shop-list");
@@ -9,7 +29,7 @@ export function renderShop() {
     return;
   }
   const unresolved = (shop.unresolved || []).map((item) => `<li><strong>${esc(item.title)}</strong> — ${esc(item.summary)}</li>`).join("");
-  const aisles = shop.aisles.map((aisle) => `
+  const aisles = orderedAisles(shop).map((aisle) => `
     <section class="shop-aisle">
       <h2>${esc(aisle.name)}</h2>
       ${aisle.items.map((item) => `

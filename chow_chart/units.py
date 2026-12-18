@@ -110,6 +110,70 @@ def convert(qty: float, src: str, dst: str, ingredient: dict | None = None) -> f
     return from_grams(to_grams(qty, s, ingredient), d, ingredient)
 
 
+def _sum_unit(units: list[str], kind: str) -> str:
+    """One unit for a single dimension. Density is never applied here."""
+    present = set(units)
+    if kind == "weight":
+        metric = present <= {"g", "kg"}
+        imperial = present <= {"oz", "lb"}
+        if metric:
+            return "g"
+        if imperial:
+            return "lb" if "lb" in present else "oz"
+        return "g"
+    metric = present <= {"ml", "l"}
+    kitchen = present <= {"cup", "tbsp", "tsp"}
+    if metric:
+        return "ml"
+    if kitchen:
+        if "cup" in present:
+            return "cup"
+        if "tbsp" in present:
+            return "tbsp"
+        return "tsp"
+    return "ml"
+
+
+def sum_compatible(pairs) -> tuple[float, str]:
+    """Add quantities that share a dimension. Return one total and one unit.
+
+    g + kg becomes grams. oz + lb becomes pounds (or grams if metric weight
+    is in the same sum). tbsp + cup becomes cups, and a mix with millilitres
+    becomes millilitres. Identical counts add. A can is not grams, and a can
+    is not a clove.
+    """
+    items = list(pairs)
+    if not items:
+        raise ConversionError("There is no quantity to add.")
+    normalized: list[tuple[float, str, str]] = []
+    for qty, unit in items:
+        name = (unit or "").strip().lower()
+        kind = dimension(name)
+        if kind is None:
+            raise ConversionError(f"Unknown unit “{name}”.")
+        normalized.append((float(qty), name, kind))
+    kinds = {kind for _qty, _name, kind in normalized}
+    if len(kinds) != 1:
+        raise ConversionError(
+            "Those units are different kinds of measure, so they are not added together."
+        )
+    kind = kinds.pop()
+    names = [name for _qty, name, _kind in normalized]
+    if kind == "count":
+        if len(set(names)) != 1:
+            raise ConversionError(
+                "Those counts are not the same unit, so they are not added together."
+            )
+        total = sum(qty for qty, _name, _kind in normalized)
+        return tidy(total) or 0.0, names[0]
+    target = _sum_unit(names, kind)
+    if kind == "weight":
+        total = sum(qty * WEIGHT_TO_G[name] / WEIGHT_TO_G[target] for qty, name, _kind in normalized)
+    else:
+        total = sum(qty * VOLUME_TO_ML[name] / VOLUME_TO_ML[target] for qty, name, _kind in normalized)
+    return tidy(total) or 0.0, target
+
+
 def tidy(qty: float | None) -> float | None:
     if qty is None:
         return None

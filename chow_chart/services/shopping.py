@@ -5,17 +5,88 @@ from __future__ import annotations
 import json
 
 from ..engine import project
-from ..units import KNOWN_UNITS, tidy
+from ..units import KNOWN_UNITS, ConversionError, convert, sum_compatible, tidy
 from .common import HearthError, LOCATIONS, _nid, _now, _on_hand_note
+
+# Display order for the shop. Aisles already in the kitchen come first.
+DEFAULT_AISLE_ORDER = ["Produce", "Dairy", "Tins", "Dry goods", "Frozen", "Spices", "Other"]
+
+
+def _collapse_shortages(rows: list[dict]) -> list[dict]:
+    """One suggestion per ingredient when the units share a dimension."""
+    buckets: list[list[dict]] = []
+    for row in rows:
+        placed = False
+        if row.get("short_qty") is not None:
+            for bucket in buckets:
+                if bucket[0].get("ingredient_id") != row.get("ingredient_id"):
+                    continue
+                trial = [(item["short_qty"], item["unit"]) for item in bucket]
+                trial.append((row["short_qty"], row["unit"]))
+                try:
+                    sum_compatible(trial)
+                except ConversionError:
+                    continue
+                bucket.append(row)
+                placed = True
+                break
+        if not placed:
+            buckets.append([row])
+    merged = []
+    for bucket in buckets:
+        if len(bucket) == 1:
+            merged.append(bucket[0])
+            continue
+        total, unit = sum_compatible([(item["short_qty"], item["unit"]) for item in bucket])
+        base = dict(bucket[0])
+        causes = []
+        estimate = False
+        physical_unknown = False
+        for item in bucket:
+            estimate = estimate or bool(item.get("estimate"))
+            physical_unknown = physical_unknown or bool(item.get("physical_unknown"))
+            for cause in item.get("causes") or []:
+                copied = dict(cause)
+                qty = copied.get("short_qty")
+                if qty is not None and item["unit"] != unit:
+                    copied["short_qty"] = tidy(convert(float(qty), item["unit"], unit))
+                causes.append(copied)
+        physical_source = next((item for item in bucket if item["unit"] == unit), bucket[0])
+        physical = physical_source.get("physical_qty") or 0
+        if physical_source["unit"] != unit:
+            physical = tidy(convert(float(physical), physical_source["unit"], unit))
+        base["unit"] = unit
+        base["short_qty"] = total
+        base["causes"] = causes
+        base["estimate"] = estimate
+        base["physical_unknown"] = physical_unknown
+        base["physical_qty"] = physical
+        merged.append(base)
+    return merged
 
 
 class ShoppingMixin:
+    def __init_subclass__(cls, **kwargs):
+        super().__init_subclass__(**kwargs)
+        original = cls.__dict__.get("_state")
+        if original is None or getattr(original, "_aisle_wrapped", False):
+            return
+
+        def _state(self, *args, **kwargs):
+            payload = original(self, *args, **kwargs)
+            shop = payload.get("shop") if isinstance(payload, dict) else None
+            if isinstance(shop, dict):
+                shop["aisle_order"] = list(DEFAULT_AISLE_ORDER)
+            return payload
+
+        _state._aisle_wrapped = True
+        cls._state = _state
 
     def _reconcile(self, proj: dict | None = None) -> None:
         if proj is None:
             proj = project(self._world())
         wanted = {}
-        for row in proj["shop"]:
+        for row in _collapse_shortages(proj["shop"]):
             wanted[f"{row['ingredient_id']}|{row['unit']}"] = row
         existing = self._rows("SELECT * FROM shop_items WHERE origin = 'suggestion'")
         seen = set()
