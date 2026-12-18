@@ -171,7 +171,24 @@ def _validate_recipe(path: Path, recipe, index: int, seen_slugs: dict, seen_titl
         photo = recipe["photo"]
         if not isinstance(photo, str) or not photo.strip():
             errors.append(f"{locator}: photo must be a non-empty string")
+        else:
+            _photo(photo.strip(), locator, errors)
     return errors
+
+
+def _photo(photo: str, locator: str, errors: list[str]) -> None:
+    if photo.startswith(("/", "\\")) or "\\" in photo or ".." in photo.split("/"):
+        errors.append(f"{locator}: photo must stay inside the web folder")
+        return
+    root = Path(__file__).resolve().parents[1] / "web"
+    target = (root / photo).resolve()
+    try:
+        target.relative_to(root.resolve())
+    except ValueError:
+        errors.append(f"{locator}: photo must stay inside the web folder")
+        return
+    if not target.is_file():
+        errors.append(f"{locator}: photo file is missing: {photo}")
 
 
 def _locator(path: Path, recipe: dict, index: int) -> str:

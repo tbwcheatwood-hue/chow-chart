@@ -1,0 +1,7 @@
+include README.md
+include Launch-CHOW-Chart.sh
+recursive-include chow_chart/data *.json
+recursive-include data *.json
+recursive-include web *
+recursive-include packaging *
+recursive-include docs *

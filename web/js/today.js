@@ -1,4 +1,5 @@
 import { $, esc, photoPicture } from "./api.js";
+import { recipeArt } from "./recipe_art.js";
 import { ctx } from "./store.js";
 
 export function renderToday() {
@@ -13,7 +14,7 @@ export function renderToday() {
     hero = `
       <article class="hero" draggable="true" data-drag="recipe:${esc(rec.recipe_id)}">
         <div class="hero-photo">
-          ${photoPicture(rec.photo, rec.photo_alt || rec.title, "detail")}
+          ${rec.photo ? photoPicture(rec.photo, rec.photo_alt || rec.title, "detail") : recipeArt(rec)}
         </div>
         <div class="hero-copy">
           <p class="kicker">${esc(when)} evening</p>

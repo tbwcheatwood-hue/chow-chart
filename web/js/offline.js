@@ -4,6 +4,7 @@ import { ctx, takeState } from "./store.js";
 
 const DB_NAME = "chow-chart";
 const STORE = "outbox";
+const DB_VERSION = 1;
 
 const originalFetch = window.fetch.bind(window);
 let replaying = false;
@@ -40,7 +41,7 @@ function readJsonBody(init) {
 
 function openDb() {
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open(DB_NAME, 1);
+    const request = indexedDB.open(DB_NAME, DB_VERSION);
     request.onupgradeneeded = () => {
       const db = request.result;
       if (!db.objectStoreNames.contains(STORE)) {
@@ -49,59 +50,78 @@ function openDb() {
     };
     request.onsuccess = () => resolve(request.result);
     request.onerror = () => reject(request.error);
+    request.onblocked = () => reject(new Error("The offline queue is blocked by another tab."));
   });
 }
 
 async function addItem(item) {
   const db = await openDb();
-  await new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE, "readwrite");
-    tx.objectStore(STORE).add(item);
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-    tx.onabort = () => reject(tx.error);
-  });
+  try {
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readwrite");
+      tx.objectStore(STORE).add(item);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+      tx.onabort = () => reject(tx.error);
+    });
+  } finally {
+    db.close();
+  }
 }
 
 async function listItems() {
   const db = await openDb();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE, "readonly");
-    const request = tx.objectStore(STORE).getAll();
-    request.onsuccess = () => resolve(request.result || []);
-    request.onerror = () => reject(request.error);
-    tx.onerror = () => reject(tx.error);
-    tx.onabort = () => reject(tx.error);
-  });
+  try {
+    return await new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readonly");
+      const request = tx.objectStore(STORE).getAll();
+      request.onsuccess = () => resolve(request.result || []);
+      request.onerror = () => reject(request.error);
+      tx.onerror = () => reject(tx.error);
+      tx.onabort = () => reject(tx.error);
+    });
+  } finally {
+    db.close();
+  }
 }
 
 async function removeItem(id) {
   const db = await openDb();
-  await new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE, "readwrite");
-    tx.objectStore(STORE).delete(id);
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-    tx.onabort = () => reject(tx.error);
-  });
+  try {
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readwrite");
+      tx.objectStore(STORE).delete(id);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+      tx.onabort = () => reject(tx.error);
+    });
+  } finally {
+    db.close();
+  }
 }
 
-function markHeld(id) {
-  return openDb().then((db) => new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE, "readwrite");
-    const store = tx.objectStore(STORE);
-    const getRequest = store.get(id);
-    getRequest.onsuccess = () => {
-      const row = getRequest.result;
-      if (row) {
-        row.held = true;
-        store.put(row);
-      }
-    };
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-    tx.onabort = () => reject(tx.error);
-  }));
+async function markHeld(id) {
+  const db = await openDb();
+  try {
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readwrite");
+      const store = tx.objectStore(STORE);
+      const getRequest = store.get(id);
+      getRequest.onsuccess = () => {
+        const row = getRequest.result;
+        if (row) {
+          row.held = true;
+          store.put(row);
+        }
+      };
+      getRequest.onerror = () => reject(getRequest.error);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+      tx.onabort = () => reject(tx.error);
+    });
+  } finally {
+    db.close();
+  }
 }
 
 function lotDetail(lot) {
@@ -195,6 +215,17 @@ async function refreshIndicator() {
   node.textContent = "On this device";
 }
 
+async function refreshState() {
+  try {
+    const response = await originalFetch("/api/state", { headers: { Accept: "application/json" }, cache: "no-store" });
+    if (!response.ok) return;
+    const data = await response.json();
+    if (data && (data.state || data.today_view || data.version)) takeState(data);
+  } catch (error) {
+    /* The queue stays intact; the next reconnect or reload will refresh. */
+  }
+}
+
 async function replay() {
   if (replaying) return;
   let items = [];
@@ -204,15 +235,16 @@ async function replay() {
     await refreshIndicator();
     return;
   }
-  if (!items.length || items[0].held || navigator.onLine === false) {
+  if (!items.length || navigator.onLine === false) {
     await refreshIndicator();
     return;
   }
   replaying = true;
+  let heldAny = false;
   try {
     await refreshIndicator();
     for (const item of items) {
-      if (item.held) break;
+      if (item.held) continue;
       let response;
       try {
         response = await originalFetch(item.path, {
@@ -223,9 +255,12 @@ async function replay() {
       } catch (error) {
         break;
       }
-      if (response.status === 409) {
+      if (response.status === 409 || (response.status >= 400 && response.status < 500 && response.status !== 401)) {
+        // A conflict or bad request stays for a person to look at, but later
+        // independent queued items still get their chance to sync.
         await markHeld(item.id);
-        break;
+        heldAny = true;
+        continue;
       }
       if (!response.ok) break;
       let data = null;
@@ -239,6 +274,7 @@ async function replay() {
     }
   } finally {
     replaying = false;
+    if (heldAny) await refreshState();
     await refreshIndicator();
   }
 }

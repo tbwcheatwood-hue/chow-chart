@@ -33,7 +33,7 @@ Version=1.0
 Name=C.H.O.W. Chart
 GenericName=Cooking Healthy Options Weekly
 Comment=Plan the week from the groceries you already bought
-Exec=$BIN/chow-chart
+Exec="$BIN/chow-chart"
 Icon=$ICONS/chow-chart.svg
 Terminal=false
 Categories=Utility;Food;
@@ -59,6 +59,10 @@ if command -v update-desktop-database >/dev/null 2>&1; then
 fi
 
 if [ "$USER_SERVICE" -eq 1 ]; then
+  if ! command -v systemctl >/dev/null 2>&1; then
+    echo "systemd is not available; the launcher is installed without a user service." >&2
+    exit 1
+  fi
   UNIT_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
   mkdir -p "$UNIT_DIR"
   cp "$ROOT/packaging/chow-chart.service" "$UNIT_DIR/chow-chart.service"

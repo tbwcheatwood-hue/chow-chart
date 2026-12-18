@@ -34,7 +34,7 @@ export function renderShop() {
       <h2>${esc(aisle.name)}</h2>
       ${aisle.items.map((item) => `
         <article class="shop-item">
-          <input type="checkbox" data-check-item="${esc(item.id)}" ${item.checked ? "checked" : ""} aria-label="Check off ${esc(item.label)}">
+          <label class="shop-check"><input type="checkbox" data-check-item="${esc(item.id)}" ${item.checked ? "checked" : ""} aria-label="Check off ${esc(item.label)}"></label>
           <div>
             <p class="origin">${item.manual ? "Added by you" : "Suggested by the plan"}</p>
             <h3>${esc(item.label)}${item.amount_label && item.origin === "suggestion" ? ` · ${esc(item.amount_label)}` : ""}</h3>

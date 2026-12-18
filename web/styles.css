@@ -109,6 +109,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .mast-actions, .week-nav { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .file-button input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.notice {
+  width: min(76rem, calc(100% - 2rem));
+  margin: 0.75rem auto 0;
+  padding: 0.7rem 1rem;
+  background: var(--citrus-soft);
+  color: #6a2e12;
+  border: 1px solid #e0b9a4;
+}
+.notice[hidden] { display: none; }
 .sample {
   background: var(--lavender);
   color: var(--lavender-ink);
@@ -384,7 +393,16 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 0.6rem; }
   background: var(--paper);
   padding-inline: 0.8rem;
 }
-.shop-item input[type="checkbox"] { width: 1.4rem; height: 1.4rem; margin-top: 0.35rem; }
+.shop-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin: -0.4rem 0 0 -0.3rem;
+  cursor: pointer;
+}
+.shop-item input[type="checkbox"] { width: 1.5rem; height: 1.5rem; margin: 0; }
 .shop-item h3 { margin: 0; font-size: 1.45rem; }
 .origin { font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 details.causes { margin-top: 0.25rem; }

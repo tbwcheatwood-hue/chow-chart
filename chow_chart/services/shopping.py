@@ -6,7 +6,7 @@ import json
 
 from ..engine import project
 from ..units import KNOWN_UNITS, ConversionError, convert, sum_compatible, tidy
-from .common import HearthError, LOCATIONS, _nid, _now, _on_hand_note
+from .common import HearthError, LOCATIONS, _flag, _nid, _now, _number, _on_hand_note
 
 # Display order for the shop. Aisles already in the kitchen come first.
 DEFAULT_AISLE_ORDER = ["Produce", "Dairy", "Tins", "Dry goods", "Frozen", "Spices", "Other"]
@@ -167,13 +167,24 @@ class ShoppingMixin:
 
     def add_manual(self, label: str, aisle: str = "Other", amount: float | None = None, unit: str | None = None) -> dict:
         with self.lock:
-            if not label.strip():
+            if not isinstance(label, str) or not label.strip():
                 raise HearthError("bad_name", "Write what you want to buy.")
+            if aisle is None:
+                aisle = "Other"
+            if not isinstance(aisle, str) or not aisle.strip():
+                raise HearthError("bad_request", "Aisle must be text.")
+            amount = _number(amount, "Amount", minimum=0, allow_none=True)
+            if unit is not None:
+                if not isinstance(unit, str) or unit.strip().lower() not in KNOWN_UNITS:
+                    raise HearthError("bad_unit", f"Unknown unit “{unit}”.")
+                unit = unit.strip().lower()
+            if amount is None:
+                unit = None
             self.conn.execute(
                 """INSERT INTO shop_items (
                     id, origin, label, aisle, amount_needed, unit, causes_json, checked, created_at
                 ) VALUES (?, 'manual', ?, ?, ?, ?, '[]', 0, ?)""",
-                (_nid("shop"), label.strip(), aisle or "Other", amount, unit, _now()),
+                (_nid("shop"), label.strip(), aisle.strip(), amount, unit, _now()),
             )
             self.conn.commit()
             return {"state": self._state()}
@@ -183,6 +194,7 @@ class ShoppingMixin:
             row = self.conn.execute("SELECT id FROM shop_items WHERE id = ?", (item_id,)).fetchone()
             if not row:
                 raise HearthError("missing_item", "That list item is gone.")
+            checked = _flag(checked)
             self.conn.execute("UPDATE shop_items SET checked = ? WHERE id = ?", (1 if checked else 0, item_id))
             self.conn.commit()
             # Checking never touches lots. Return stock alongside state for tests.
@@ -190,6 +202,12 @@ class ShoppingMixin:
 
     def set_package_note(self, item_id: str, note: str) -> dict:
         with self.lock:
+            if not self.conn.execute("SELECT 1 FROM shop_items WHERE id = ?", (item_id,)).fetchone():
+                raise HearthError("missing_item", "That list item is gone.")
+            if note is None:
+                note = ""
+            if not isinstance(note, str):
+                raise HearthError("bad_request", "The package note must be text.")
             self.conn.execute("UPDATE shop_items SET package_note = ? WHERE id = ?", (note, item_id))
             self.conn.commit()
             return {"state": self._state()}
@@ -206,18 +224,24 @@ class ShoppingMixin:
         location: str = "fridge",
     ) -> dict:
         with self.lock:
-            if not idempotency_key:
+            if not isinstance(idempotency_key, str) or not idempotency_key.strip() or len(idempotency_key) > 200:
                 raise HearthError("bad_key", "A receipt needs an idempotency key so a double tap cannot add stock twice.")
+            idempotency_key = idempotency_key.strip()
             existing = self.conn.execute(
                 "SELECT * FROM receipts WHERE idempotency_key = ?",
                 (idempotency_key,),
             ).fetchone()
             if existing:
                 return {"replayed": True, "receipt_id": existing["id"], "lot_id": existing["lot_id"], "state": self._state()}
-            if unit.lower() not in KNOWN_UNITS:
+            if not isinstance(unit, str) or unit.strip().lower() not in KNOWN_UNITS:
                 raise HearthError("bad_unit", f"Unknown unit “{unit}”.")
             if location not in LOCATIONS:
                 raise HearthError("bad_location", "Location is fridge, freezer, or cupboard.")
+            quantity = tidy(_number(quantity, "Quantity", strictly_positive=True))
+            if shop_item_id is not None and not isinstance(shop_item_id, str):
+                raise HearthError("bad_request", "That list item does not exist.")
+            if ingredient_id is not None and not isinstance(ingredient_id, str):
+                raise HearthError("bad_request", "Say which ingredient arrived.")
             if ingredient_id is None and shop_item_id:
                 item = self.conn.execute("SELECT * FROM shop_items WHERE id = ?", (shop_item_id,)).fetchone()
                 if item and item["ingredient_id"]:
@@ -228,17 +252,17 @@ class ShoppingMixin:
                     raise HearthError("unmatched", "Name the ingredient exactly. A guessed alias will not receive stock.")
             if ingredient_id is None:
                 raise HearthError("unmatched", "Say which ingredient arrived.")
-            quantity = tidy(float(quantity))
-            if quantity is None or quantity <= 0:
-                raise HearthError("bad_quantity", "Receive a quantity greater than zero.")
-            lot_id = self._insert_lot(ingredient_id, location, quantity, unit.lower(), "known", sample=0)
+            if not self.conn.execute("SELECT 1 FROM ingredients WHERE id = ?", (ingredient_id,)).fetchone():
+                raise HearthError("unmatched", "Say which ingredient arrived.")
+            unit = unit.strip().lower()
+            lot_id = self._insert_lot(ingredient_id, location, quantity, unit, "known", sample=0)
             receipt_id = _nid("rcp")
             now = _now()
             self.conn.execute(
                 """INSERT INTO receipts (
                     id, idempotency_key, shop_item_id, ingredient_id, lot_id, quantity, unit, created_at
                 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
-                (receipt_id, idempotency_key, shop_item_id, ingredient_id, lot_id, quantity, unit.lower(), now),
+                (receipt_id, idempotency_key, shop_item_id, ingredient_id, lot_id, quantity, unit, now),
             )
             self.conn.execute(
                 "INSERT INTO events (id, kind, payload_json, created_at) VALUES (?, 'restock', ?, ?)",

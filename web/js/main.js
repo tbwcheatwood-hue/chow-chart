@@ -350,15 +350,25 @@ document.addEventListener("click", (event) => {
 $("#restore").addEventListener("change", async (event) => {
   const file = event.target.files[0];
   if (!file) return;
-  const bytes = await file.arrayBuffer();
-  const response = await fetch("/api/restore", {
-    method: "POST",
-    headers: { "Content-Type": "application/octet-stream", "X-CHOW-Restore": "replace" },
-    body: bytes,
-  });
-  const data = await response.json();
-  if (!response.ok) showError(data.error || { message: "Restore failed." });
-  else takeState(data);
+  try {
+    const bytes = await file.arrayBuffer();
+    event.target.value = "";
+    const response = await fetch("/api/restore", {
+      method: "POST",
+      headers: { "Content-Type": "application/octet-stream", "X-CHOW-Restore": "replace" },
+      body: bytes,
+    });
+    let data = null;
+    try {
+      data = await response.json();
+    } catch (error) {
+      throw { message: "The server returned an unexpected response." };
+    }
+    if (!response.ok) showError((data && data.error) || { message: "Restore failed." });
+    else takeState(data);
+  } catch (error) {
+    showError(error);
+  }
 });
 
 window.addEventListener("resize", drawLinks);

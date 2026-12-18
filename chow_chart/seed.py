@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -86,18 +87,18 @@ def seed(conn) -> None:
     now = datetime.now(timezone.utc).isoformat(timespec="microseconds")
     for ident, name, aisle in INGREDIENTS:
         conn.execute(
-            "INSERT INTO ingredients (id, name, aisle, created_by) VALUES (?, ?, ?, 'seed')",
+            "INSERT OR IGNORE INTO ingredients (id, name, aisle, created_by) VALUES (?, ?, ?, 'seed')",
             (ident, name, aisle),
         )
     for ident, ingredient_id, alias, status in ALIASES:
         conn.execute(
-            "INSERT INTO aliases (id, ingredient_id, alias, status) VALUES (?, ?, ?, ?)",
+            "INSERT OR IGNORE INTO aliases (id, ingredient_id, alias, status) VALUES (?, ?, ?, ?)",
             (ident, ingredient_id, alias, status),
         )
     for lot in LOTS:
         ident, ingredient_id, location, qty, unit, certainty, use_first, acquired, pack, note, _sample = lot
         conn.execute(
-            """INSERT INTO lots (
+            """INSERT OR IGNORE INTO lots (
                 id, ingredient_id, location, quantity, unit, certainty, use_first,
                 acquired_on, pack_date, note, sample, active, created_at, updated_at, label
             ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, 1, ?, ?, ?)""",
@@ -118,8 +119,8 @@ def seed(conn) -> None:
             ),
         )
     for recipe in RECIPES:
-        conn.execute(
-            """INSERT INTO recipes (
+        cursor = conn.execute(
+            """INSERT OR IGNORE INTO recipes (
                 id, title, spoken, summary, source_name, source_note, servings, minutes,
                 steps_json, photo, photo_credit, photo_alt, tags, created_by, created_at,
                 slug, description, total_minutes, source_type
@@ -144,6 +145,9 @@ def seed(conn) -> None:
                 recipe["minutes"],
             ),
         )
+        if cursor.rowcount == 0:
+            # A recipe imported before the first launch already owns this id.
+            continue
         for index, line in enumerate(recipe["lines"]):
             raw, ingredient_id, qty, unit, match, optional = line
             conn.execute(
@@ -173,7 +177,10 @@ def seed(conn) -> None:
 
 def catalog_directory() -> Path:
     """Repo-level catalog, separate from the sample kitchen in chow_chart/data."""
-    return Path(__file__).resolve().parents[1] / "data" / "recipes"
+    checkout = Path(__file__).resolve().parents[1] / "data" / "recipes"
+    if checkout.is_dir():
+        return checkout
+    return Path(sys.prefix) / "share" / "chow-chart" / "data" / "recipes"
 
 
 def content_hash(recipe: dict) -> str:

@@ -18,3 +18,20 @@ chow-chart = "chow_chart.__main__:main"
 
 [tool.setuptools.packages.find]
 include = ["chow_chart*"]
+
+[tool.setuptools.package-data]
+chow_chart = ["data/*.json"]
+
+[tool.setuptools.data-files]
+"share/chow-chart/web" = [
+    "web/index.html",
+    "web/styles.css",
+    "web/favicon.svg",
+    "web/manifest.json",
+    "web/sw.js",
+    "web/js/*.js",
+    "web/fonts/*.woff2",
+    "web/icons/*",
+    "web/photos/*",
+]
+"share/chow-chart/packaging" = ["packaging/*"]

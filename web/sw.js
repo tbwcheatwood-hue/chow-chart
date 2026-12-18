@@ -1,6 +1,6 @@
 /* Cache the chart shell. The kitchen record stays on GET /api/state. */
 
-const CACHE = "chow-chart-shell-v1";
+const CACHE = "chow-chart-shell-v2";
 const SHELL = [
   "/",
   "/index.html",
@@ -11,6 +11,7 @@ const SHELL = [
   "/js/main.js",
   "/js/offline.js",
   "/js/pantry.js",
+  "/js/recipe_art.js",
   "/js/recipes.js",
   "/js/shop.js",
   "/js/store.js",
@@ -26,18 +27,24 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(CACHE)
+      .then((cache) => cache.addAll(SHELL))
+      .then(() => self.skipWaiting()),
+  );
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(caches.keys().then((keys) => Promise.all(
-    keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)),
-  )).then(() => self.clients.claim()));
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
+  );
 });
 
-function isShellAsset(url, request) {
+function isShellAsset(url) {
   if (url.pathname === "/sw.js") return false;
-  if (request.mode === "navigate") return true;
+  if (url.pathname.startsWith("/api/")) return false;
   return /\.(?:html|css|js|woff2|png|jpe?g|gif|webp|avif|svg|ico)$/i.test(url.pathname);
 }
 
@@ -61,7 +68,7 @@ async function networkFirst(request) {
     }
     return response;
   } catch (error) {
-    const cached = await cache.match(request);
+    const cached = await cache.match(request) || (request.mode === "navigate" ? await cache.match("/") : null);
     if (cached) return cached;
     throw error;
   }
@@ -76,7 +83,12 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirst(request));
     return;
   }
-  if (isShellAsset(url, request)) {
+  if (url.pathname.startsWith("/api/")) return;
+  if (request.mode === "navigate") {
+    event.respondWith(networkFirst(request));
+    return;
+  }
+  if (isShellAsset(url)) {
     event.respondWith(cacheFirst(request));
   }
 });

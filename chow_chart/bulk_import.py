@@ -269,6 +269,14 @@ def _from_schema(recipe: dict) -> dict:
     source = author if isinstance(author, str) and author.strip() else "Imported recipe"
     if isinstance(author, dict) and isinstance(author.get("name"), str):
         source = author["name"].strip() or source
+    if isinstance(author, list):
+        for item in author:
+            if isinstance(item, str) and item.strip():
+                source = item.strip()
+                break
+            if isinstance(item, dict) and isinstance(item.get("name"), str) and item["name"].strip():
+                source = item["name"].strip()
+                break
     return _plain_record(
         str(recipe.get("name") or "").strip(),
         list(recipe.get("recipeIngredient") or []),
@@ -458,10 +466,9 @@ def _collect_schema(node, found: list[dict]) -> None:
     if _is_recipe(node):
         found.append(node)
         return
-    graph = node.get("@graph")
-    if isinstance(graph, list):
-        for item in graph:
-            _collect_schema(item, found)
+    for value in node.values():
+        if isinstance(value, (dict, list)):
+            _collect_schema(value, found)
 
 
 def _column(fieldnames, *options: str) -> str | None:

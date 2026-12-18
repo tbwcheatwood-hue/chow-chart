@@ -51,7 +51,7 @@ Opens http://127.0.0.1:8766, or the next free port. Useful flags:
 ```bash
 ./Launch-CHOW-Chart.sh --no-browser
 ./Launch-CHOW-Chart.sh --port 8777
-./Launch-CHOW-Chart.sh --home ~/some-other-profile
+./Launch-CHOW-Chart.sh --home ~/some-other-profile   # --data-dir is the same flag
 ./Launch-CHOW-Chart.sh --restore ~/chow-chart-backup.sqlite
 ./Launch-CHOW-Chart.sh --host 0.0.0.0 --pin 2468 --no-browser
 ```
@@ -123,7 +123,7 @@ The server still binds to 127.0.0.1 unless you pass `--host`. With `--host 0.0.0
 
 ```
 chow_chart/            server, units, planner engine, importer, photo files, LAN PIN
-chow_chart/services/   pantry, planner, recipes, shopping
+chow_chart/services/   pantry, planner, recipes, search, shopping
 chow_chart/data/       the sample kitchen, as JSON
 web/                   the page, ES modules, service worker, manifest, pictures
 packaging/             Linux launcher install and the optional user service
@@ -135,7 +135,7 @@ Photographs and fonts ship with the app. See [docs/ASSETS.md](docs/ASSETS.md). R
 
 ## What was verified
 
-`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, serving changes, an unknown quantity, a conversion that is refused, and backup into a clean profile. It also covers a leftover that lands at the next lunch, cooking from the preview, adding tablespoons to cups, a pre-version database that keeps its rows, JSON-LD and plain-text recipe previews, photo rejection, static ETag caching, and a PIN that blocks the API until the cookie matches. A separate test loads the page from the local server and checks that Today opens on the lemon chickpea skillet.
+`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, serving changes, an unknown quantity, a conversion that is refused, and backup into a clean profile. It also covers a leftover that lands at the next lunch, cooking from the preview, adding tablespoons to cups, a pre-version database that keeps its rows, JSON-LD and plain-text recipe previews, photo rejection, static ETag caching, and a PIN that blocks the API until the cookie matches. The HTTP test loads the page from the local server and checks that the state recommendation is the lemon chickpea skillet.
 
 In the browser, at desktop width and at phone width:
 

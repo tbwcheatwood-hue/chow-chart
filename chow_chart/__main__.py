@@ -20,7 +20,11 @@ def default_home() -> Path:
 
 def default_port() -> int:
     raw = os.environ.get("CHOW_PORT") or os.environ.get("HEARTHWEEK_PORT") or "8766"
-    return int(raw)
+    try:
+        port = int(raw)
+    except (TypeError, ValueError):
+        return 8766
+    return port if 1 <= port <= 65535 else 8766
 
 
 def open_server(home: Path, host: str, port: int):
@@ -35,7 +39,7 @@ def open_server(home: Path, host: str, port: int):
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="C.H.O.W. Chart — Cooking Healthy Options Weekly.")
-    parser.add_argument("--home", type=Path, default=None, help="Profile directory. Defaults to ~/.local/share/chow-chart")
+    parser.add_argument("--home", "--data-dir", dest="home", type=Path, default=None, help="Profile directory. Defaults to ~/.local/share/chow-chart")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=default_port())
     parser.add_argument("--pin", default=None, help="Require this PIN on /api/ requests. Pages stay open so a phone can pair.")
@@ -47,7 +51,20 @@ def main(argv: list[str] | None = None) -> None:
     if args.pin:
         server.RequestHandlerClass.pin = args.pin
     if args.restore:
-        server.hearth.restore_bytes(args.restore.read_bytes())
+        try:
+            data = args.restore.read_bytes()
+        except OSError as exc:
+            print(f"Could not read the backup file: {exc}")
+            server.server_close()
+            server.hearth.close()
+            raise SystemExit(2) from exc
+        try:
+            server.hearth.restore_bytes(data)
+        except Exception as exc:  # noqa: BLE001 — report a bad backup and stop cleanly
+            print(f"Could not restore that backup: {exc}")
+            server.server_close()
+            server.hearth.close()
+            raise SystemExit(2) from exc
     bound = server.server_address[1]
     url = http_url(args.host, bound)
     print(f"C.H.O.W. Chart is at {url}")

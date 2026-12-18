@@ -21,23 +21,36 @@ export const ctx = {
 export function takeState(payload) {
   if (payload.state) ctx.state = payload.state;
   else if (payload.today_view || payload.version) ctx.state = payload;
+  const notice = $("#app-notice");
+  if (notice) {
+    notice.hidden = true;
+    notice.textContent = "";
+  }
   render();
 }
 
 export function showError(error) {
+  const message = (error && error.message) || "That did not work.";
+  const notice = $("#app-notice");
+  if (notice) {
+    notice.textContent = message;
+    notice.hidden = false;
+  }
   const headline = $("#drawer-headline");
   if (ctx.view === "week" && headline) {
-    ctx.drawer = { mode: "blocked", result: { headline: error.message, details: [], blocked: true } };
+    ctx.drawer = { mode: "blocked", result: { headline: message, details: [], blocked: true } };
     renderDrawer();
     return;
   }
-  const note = $("#quick-note");
-  if (note) note.textContent = error.message;
-  else window.alert(error.message);
+  if (!notice) window.alert(message);
 }
 
 export function setView(next) {
   ctx.view = next;
+  if (next !== "cook") {
+    ctx.timers.forEach((handle) => window.clearTimeout(handle));
+    ctx.timers = [];
+  }
   $$(".tabs button").forEach((button) => {
     button.setAttribute("aria-current", button.dataset.view === next ? "page" : "false");
   });

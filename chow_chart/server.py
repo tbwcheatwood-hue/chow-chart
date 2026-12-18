@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import email
 import json
+import math
 import mimetypes
 import re
+import sys
 from email import policy
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -14,7 +16,18 @@ from urllib.parse import unquote, urlparse
 from .photos import MAX_PHOTO_BYTES, safe_name, upload_file
 from .service import Hearth, HearthError
 
-WEB = Path(__file__).resolve().parents[1] / "web"
+
+def _web_root() -> Path:
+    checkout = Path(__file__).resolve().parents[1] / "web"
+    if (checkout / "index.html").is_file():
+        return checkout
+    installed = Path(sys.prefix) / "share" / "chow-chart" / "web"
+    if (installed / "index.html").is_file():
+        return installed
+    return checkout
+
+
+WEB = _web_root()
 MAX_JSON = 2_000_000
 MAX_BACKUP = 40_000_000
 MAX_PHOTO = MAX_PHOTO_BYTES
@@ -37,13 +50,15 @@ _ASSET_SUFFIXES = {
     ".ico",
     ".svg",
 }
-_MISSING = {"missing_lot", "missing_recipe", "missing_meal", "missing_portion", "missing_event", "missing_item", "bad_path", "bad_method", "missing"}
-_CONFLICT = {"portion_taken", "pinned"}
+_MISSING = {"missing_lot", "missing_recipe", "missing_meal", "missing_portion", "missing_event", "missing_item", "missing_ingredient", "bad_path", "missing"}
+_CONFLICT = {"portion_taken", "pinned", "already_cooked"}
 
 
 def _status_for(code: str) -> int:
     if code == "too_large":
         return 413
+    if code == "bad_method":
+        return 405
     if code in _CONFLICT:
         return 409
     if code in _MISSING:
@@ -94,6 +109,18 @@ class HearthHandler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:  # noqa: N802
         self._dispatch()
 
+    def do_PUT(self) -> None:  # noqa: N802
+        self._method_not_allowed()
+
+    def do_PATCH(self) -> None:  # noqa: N802
+        self._method_not_allowed()
+
+    def do_DELETE(self) -> None:  # noqa: N802
+        self._method_not_allowed()
+
+    def _method_not_allowed(self) -> None:
+        self._send(405, {"error": {"code": "bad_method", "message": "That method is not allowed."}})
+
     def _dispatch(self) -> None:
         from .lan import admit
 
@@ -113,9 +140,9 @@ class HearthHandler(BaseHTTPRequestHandler):
         except HearthError as exc:
             self.hearth.conn.rollback()
             self._send(_status_for(exc.code), {"error": {"code": exc.code, "message": exc.message}})
-        except Exception as exc:  # noqa: BLE001 — local app, surface the message
+        except Exception:  # noqa: BLE001 — never leak a traceback through the API
             self.hearth.conn.rollback()
-            self._send(500, {"error": {"code": "server", "message": str(exc)}})
+            self._send(500, {"error": {"code": "server", "message": "The server could not complete that request."}})
 
     def _require_token(self, value: str) -> str:
         if not _TOKEN.fullmatch(value) or ".." in value or "/" in value or "\\" in value:
@@ -140,7 +167,7 @@ class HearthHandler(BaseHTTPRequestHandler):
             return {}
         try:
             data = json.loads(raw.decode("utf-8"))
-        except json.JSONDecodeError as exc:
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
             raise HearthError("bad_json", "The request was not valid JSON.") from exc
         if not isinstance(data, dict):
             raise HearthError("bad_json", "The request must be a JSON object.")
@@ -165,6 +192,8 @@ class HearthHandler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(data)))
         self.send_header("Cache-Control", cache_control)
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
         if etag:
             self.send_header("ETag", etag)
         self.end_headers()
@@ -223,9 +252,6 @@ class HearthHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(data)
             return
-        if self.command == "GET" and len(tail) == 3 and tail[:2] == ["recipes", "scaled"]:
-            # unused
-            pass
         if self.command == "GET" and tail == ["recipes", "facets"]:
             self._send(200, hearth.recipe_facets())
             return
@@ -243,8 +269,8 @@ class HearthHandler(BaseHTTPRequestHandler):
                     q=_one("q"),
                     meal_type=_one("meal_type"),
                     cuisine=_one("cuisine"),
-                    diet=_one("diet"),
-                    equipment=_one("equipment"),
+                    diet=query.get("diet", []),
+                    equipment=query.get("equipment", []),
                     max_time=_one("max_time"),
                     difficulty=_one("difficulty"),
                     cost_tier=_one("cost_tier"),
@@ -260,13 +286,19 @@ class HearthHandler(BaseHTTPRequestHandler):
             from urllib.parse import parse_qs
 
             query = parse_qs(urlparse(self.path).query)
-            servings = float(query.get("servings", ["0"])[0] or 0)
-            recipe = next((item for item in hearth.state()["recipes"] if item["id"] == tail[1]), None)
-            if not recipe:
-                recipe = hearth.recipe_view(tail[1])
+            raw_servings = (query.get("servings") or [""])[0]
+            servings = None
+            if raw_servings != "":
+                try:
+                    servings = float(raw_servings)
+                except ValueError as exc:
+                    raise HearthError("bad_query", "Servings must be a number.") from exc
+                if not math.isfinite(servings) or servings <= 0:
+                    raise HearthError("bad_query", "Servings must be greater than zero.")
+            recipe = hearth.recipe_view(tail[1])
             if not recipe:
                 raise HearthError("missing_recipe", "That recipe is not in the library.")
-            if servings:
+            if servings is not None:
                 recipe = {**recipe, "scaled": hearth.scaled_recipe(tail[1], servings)}
             self._send(200, recipe)
             return
@@ -281,6 +313,13 @@ class HearthHandler(BaseHTTPRequestHandler):
             self._send(200, hearth.set_recipe_photo(tail[1], self._image_bytes()))
             return
         data = self._json()
+
+        def required(name: str) -> str:
+            value = data.get(name)
+            if not isinstance(value, str) or not value.strip():
+                raise HearthError("bad_request", f"{name} is required.")
+            return value
+
         if tail == ["pantry", "quick"]:
             self._send(200, hearth.quick_add(data.get("line", "")))
         elif tail == ["pantry", "lots"] and len(tail) == 2:
@@ -293,8 +332,8 @@ class HearthHandler(BaseHTTPRequestHandler):
             self._send(200, hearth.update_lot(tail[2], **data))
         elif tail == ["plan"]:
             self._send(200, hearth.plan_meal(
-                data["recipe_id"],
-                data["day"],
+                required("recipe_id"),
+                required("day"),
                 data.get("slot", "dinner"),
                 data.get("servings"),
                 data.get("leftover_servings") or 0,
@@ -302,32 +341,32 @@ class HearthHandler(BaseHTTPRequestHandler):
                 data.get("leftover_slot", "lunch"),
             ))
         elif tail == ["plan", "preview"]:
-            self._send(200, hearth.preview_move(data["meal_id"], data["day"], data["slot"], data.get("before_meal_id")))
+            self._send(200, hearth.preview_move(required("meal_id"), required("day"), required("slot"), data.get("before_meal_id")))
         elif tail == ["plan", "apply"]:
-            self._send(200, hearth.apply_move(data["meal_id"], data["day"], data["slot"], data.get("before_meal_id")))
+            self._send(200, hearth.apply_move(required("meal_id"), required("day"), required("slot"), data.get("before_meal_id")))
         elif tail == ["undo"]:
             self._send(200, hearth.undo())
         elif len(tail) == 2 and tail[0] == "meals":
             self._send(200, hearth.update_meal(tail[1], **data))
         elif len(tail) == 3 and tail[0] == "portions" and tail[2] == "assign":
-            self._send(200, hearth.assign_portion(tail[1], data["day"], data.get("slot", "lunch")))
+            self._send(200, hearth.assign_portion(tail[1], required("day"), data.get("slot", "lunch")))
         elif tail == ["cook", "preview"]:
-            self._send(200, hearth.preview_cook(data["meal_id"]))
+            self._send(200, hearth.preview_cook(required("meal_id")))
         elif tail == ["cook"]:
-            self._send(200, hearth.cook(data["meal_id"], data.get("lines") or [], data.get("leftover_servings")))
+            self._send(200, hearth.cook(required("meal_id"), data.get("lines") if data.get("lines") is not None else [], data.get("leftover_servings")))
         elif len(tail) == 3 and tail[0] == "events" and tail[2] == "reverse":
             self._send(200, hearth.reverse_event(tail[1]))
         elif tail == ["shop"]:
             self._send(200, hearth.add_manual(data.get("label", ""), data.get("aisle", "Other"), data.get("amount"), data.get("unit")))
         elif len(tail) == 3 and tail[0] == "shop" and tail[2] == "check":
-            self._send(200, hearth.check_shop(tail[1], bool(data.get("checked"))))
+            self._send(200, hearth.check_shop(tail[1], data.get("checked", False)))
         elif len(tail) == 3 and tail[0] == "shop" and tail[2] == "package":
             self._send(200, hearth.set_package_note(tail[1], data.get("note", "")))
         elif tail == ["shop", "receive"]:
             self._send(200, hearth.receive(
-                quantity=data["quantity"],
-                unit=data["unit"],
-                idempotency_key=data["idempotency_key"],
+                quantity=data.get("quantity"),
+                unit=data.get("unit"),
+                idempotency_key=data.get("idempotency_key"),
                 ingredient_id=data.get("ingredient_id"),
                 name=data.get("name"),
                 shop_item_id=data.get("shop_item_id"),
@@ -340,20 +379,28 @@ class HearthHandler(BaseHTTPRequestHandler):
         elif tail == ["recipes"]:
             minutes = data.get("minutes")
             servings = data.get("servings")
+            if servings in (None, ""):
+                servings = 1
+            if minutes in (None, ""):
+                minutes = 20
+            if isinstance(servings, bool) or not isinstance(servings, (int, float)) or int(servings) != servings:
+                raise HearthError("bad_request", "Servings must be a whole number.")
+            if isinstance(minutes, bool) or not isinstance(minutes, (int, float)) or int(minutes) != minutes or minutes < 0:
+                raise HearthError("bad_request", "Minutes must be a whole number.")
             self._send(200, hearth.add_recipe(
-                data["title"],
-                int(servings) if servings not in (None, "") else 1,
-                int(minutes) if minutes not in (None, "") else 20,
-                data.get("lines") or [],
+                required("title"),
+                int(servings),
+                int(minutes),
+                data.get("lines") if data.get("lines") is not None else [],
                 data.get("steps"),
                 source_name=data.get("source_name") if isinstance(data.get("source_name"), str) else None,
                 source_note=data.get("source_note") if isinstance(data.get("source_note"), str) else None,
                 summary=data.get("summary") if isinstance(data.get("summary"), str) else None,
             ))
         elif tail == ["week"]:
-            self._send(200, hearth.set_week(data["start"]))
+            self._send(200, hearth.set_week(required("start")))
         elif tail == ["exclusions"]:
-            self._send(200, hearth.set_exclusion(data["ingredient_id"], bool(data.get("excluded", True))))
+            self._send(200, hearth.set_exclusion(required("ingredient_id"), data.get("excluded", True)))
         elif tail == ["sample", "clear"]:
             self._send(200, hearth.clear_sample())
         else:
@@ -375,6 +422,9 @@ class HearthHandler(BaseHTTPRequestHandler):
         mime = mimetypes.guess_type(target.name)[0] or "application/octet-stream"
         if target.suffix == ".woff2":
             mime = "font/woff2"
+        if target.name == "sw.js":
+            self._send(200, data, mime, cache_control="no-cache")
+            return
         if target.suffix.lower() in _ASSET_SUFFIXES:
             stat = target.stat()
             etag = f'"{stat.st_size:x}-{stat.st_mtime_ns:x}"'
@@ -408,9 +458,24 @@ def _multipart_image(body: bytes, content_type: str) -> bytes:
     raise HearthError("bad_photo", "Choose a JPEG, PNG, or WebP image.")
 
 
+class ChowHTTPServer(ThreadingHTTPServer):
+    daemon_threads = True
+
+    def server_close(self) -> None:
+        super().server_close()
+        hearth = getattr(self, "hearth", None)
+        if hearth is not None:
+            hearth.close()
+
+
 def make_server(home: Path, host: str = "127.0.0.1", port: int = 8766) -> ThreadingHTTPServer:
     hearth = Hearth(home)
     handler = type("BoundHandler", (HearthHandler,), {"hearth": hearth})
-    server = ThreadingHTTPServer((host, port), handler)
+    server = ChowHTTPServer((host, port), handler)
     server.hearth = hearth  # type: ignore[attr-defined]
+    import threading
+
+    server._chow_lock = threading.Lock()  # type: ignore[attr-defined]
+    server._chow_sessions = {}  # type: ignore[attr-defined]
+    server._chow_failures = {}  # type: ignore[attr-defined]
     return server

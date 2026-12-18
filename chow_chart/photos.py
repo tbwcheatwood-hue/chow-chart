@@ -13,6 +13,8 @@ from pathlib import Path
 from .services.common import HearthError
 
 MAX_PHOTO_BYTES = 8 * 1024 * 1024
+MAX_PHOTO_PIXELS = 40_000_000
+MAX_PHOTO_EDGE = 12_000
 _NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,180}$")
 
 
@@ -52,7 +54,12 @@ def prepare(data: bytes) -> tuple[bytes, str]:
     image_mod, ops = _pillow()
     try:
         image = image_mod.open(io.BytesIO(data))
+        width, height = image.size
+        if width <= 0 or height <= 0 or width * height > MAX_PHOTO_PIXELS or max(width, height) > MAX_PHOTO_EDGE:
+            raise HearthError("bad_photo", "That image has too many pixels to store.")
         image.load()
+    except HearthError:
+        raise
     except image_mod.DecompressionBombError as exc:
         raise HearthError("bad_photo", "That image is too large to open.") from exc
     except (image_mod.UnidentifiedImageError, OSError) as exc:

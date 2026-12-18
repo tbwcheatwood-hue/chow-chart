@@ -19,6 +19,7 @@ from .services.common import (
     HearthError,
     _amount_label,
     _now,
+    _number,
     _on_hand_note,
     sunday_on_or_before,
 )
@@ -29,6 +30,41 @@ from .services.shopping import ShoppingMixin
 from .units import KNOWN_UNITS, fmt_qty, tidy
 
 __all__ = ["Hearth", "HearthError"]
+
+
+def _jsonish(value, fallback):
+    if value is None:
+        return fallback
+    if isinstance(value, (list, dict)):
+        return value
+    if isinstance(value, str):
+        text = value.strip()
+        if not text:
+            return fallback
+        if text[0] in "[{":
+            try:
+                parsed = json.loads(text)
+            except json.JSONDecodeError:
+                return value
+            return parsed
+    return value
+
+
+def _catalog_fields(recipe: dict) -> dict:
+    """Catalog columns, when the recipe has them, in the shape the detail drawer reads."""
+    return {
+        "description": recipe.get("description") or recipe.get("summary") or "",
+        "cuisine": recipe.get("cuisine"),
+        "meal_type": recipe.get("meal_type"),
+        "total_minutes": recipe.get("total_minutes") if recipe.get("total_minutes") is not None else recipe.get("minutes"),
+        "difficulty": recipe.get("difficulty"),
+        "cost_tier": recipe.get("cost_tier"),
+        "season": recipe.get("season"),
+        "main_protein": recipe.get("main_protein"),
+        "equipment": _jsonish(recipe.get("equipment"), []),
+        "dietary_tags": _jsonish(recipe.get("dietary_tags"), []),
+        "storage_notes": _jsonish(recipe.get("storage_notes"), None),
+    }
 
 
 class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
@@ -44,10 +80,14 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 self._ensure_seed()
 
     def close(self) -> None:
-        self.conn.close()
+        conn = getattr(self, "conn", None)
+        if conn is not None:
+            conn.close()
+            self.conn = None
 
     def reopen(self) -> None:
-        self.conn.close()
+        if getattr(self, "conn", None) is not None:
+            self.conn.close()
         self.conn = connect(self.db_path)
 
     def _meta(self, key: str, default: str | None = None) -> str | None:
@@ -332,7 +372,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 {
                     "date": iso,
                     "label": cursor.strftime("%A"),
-                    "short": cursor.strftime("%a %-d") if hasattr(cursor, "strftime") else iso,
+                    "short": cursor.strftime("%a"),
                     "day_num": cursor.day,
                     "is_today": iso == today,
                     "meals": [meal for meal in meals_out if meal["day"] == iso],
@@ -353,29 +393,29 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 info["planned"] = recipe["id"] in planned_ids
             try:
                 steps = json.loads(recipe["steps_json"])
-            except json.JSONDecodeError:
+            except (TypeError, json.JSONDecodeError):
                 steps = []
-            recipe_cards.append(
-                {
-                    "id": recipe["id"],
-                    "title": recipe["title"],
-                    "spoken": recipe["spoken"],
-                    "summary": recipe["summary"],
-                    "source_name": recipe["source_name"],
-                    "source_note": recipe["source_note"],
-                    "servings": recipe["servings"],
-                    "minutes": recipe["minutes"],
-                    "photo": recipe.get("photo"),
-                    "photo_credit": recipe.get("photo_credit"),
-                    "photo_alt": recipe.get("photo_alt"),
-                    "tags": recipe.get("tags") or "",
-                    "created_by": recipe["created_by"],
-                    "steps": steps,
-                    "availability": info["state"] if not info["planned"] else "planned",
-                    "reason": info["reason"],
-                    "lines": info["lines"],
-                }
-            )
+            card = {
+                "id": recipe["id"],
+                "title": recipe["title"],
+                "spoken": recipe["spoken"],
+                "summary": recipe["summary"],
+                "source_name": recipe["source_name"],
+                "source_note": recipe["source_note"],
+                "servings": recipe["servings"],
+                "minutes": recipe["minutes"],
+                "photo": recipe.get("photo"),
+                "photo_credit": recipe.get("photo_credit"),
+                "photo_alt": recipe.get("photo_alt"),
+                "tags": recipe.get("tags") or "",
+                "created_by": recipe["created_by"],
+                "steps": steps,
+                "availability": info["state"] if not info["planned"] else "planned",
+                "reason": info["reason"],
+                "lines": info["lines"],
+            }
+            card.update(_catalog_fields(recipe))
+            recipe_cards.append(card)
 
         shop_items = self._rows("SELECT * FROM shop_items ORDER BY aisle, origin, label")
         aisles: dict[str, list] = {}
@@ -488,9 +528,9 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             info = classify_recipe(world, recipe, set(self._exclusions()))
             try:
                 steps = json.loads(recipe["steps_json"])
-            except json.JSONDecodeError:
+            except (TypeError, json.JSONDecodeError):
                 steps = []
-            return {
+            payload = {
                 "id": recipe["id"],
                 "title": recipe["title"],
                 "spoken": recipe["spoken"],
@@ -509,6 +549,8 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "reason": info["reason"],
                 "lines": info["lines"],
             }
+            payload.update(_catalog_fields(recipe))
+            return payload
 
     def export_document(self) -> dict:
         with self.lock:
@@ -557,29 +599,35 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             }
 
     def _import_recipe(self, recipe: dict) -> None:
-        if not isinstance(recipe, dict) or not recipe.get("id") or not str(recipe.get("title") or "").strip():
+        if not isinstance(recipe, dict) or not isinstance(recipe.get("id"), str) or not recipe["id"].strip() or not isinstance(recipe.get("title"), str) or not recipe["title"].strip():
             raise HearthError("bad_import", "Each recipe needs an id and a title.")
-        recipe_id = str(recipe["id"])
+        recipe_id = recipe["id"].strip()
         steps = recipe.get("steps_json")
         if steps is None and "steps" in recipe:
             steps = recipe.get("steps")
         if not isinstance(steps, str):
             steps = json.dumps(steps or [])
-        existing = self.conn.execute("SELECT created_at FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
+        servings = recipe.get("servings") if recipe.get("servings") not in (None, "") else 1
+        minutes = recipe.get("minutes") if recipe.get("minutes") not in (None, "") else 0
+        if isinstance(servings, bool) or not isinstance(servings, (int, float)) or int(servings) != servings or servings < 1:
+            raise HearthError("bad_import", "Recipe servings must be a whole number.")
+        if isinstance(minutes, bool) or not isinstance(minutes, (int, float)) or int(minutes) != minutes or minutes < 0:
+            raise HearthError("bad_import", "Recipe minutes must be a whole number.")
+        existing = self.conn.execute("SELECT created_at, source_type FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
         now = _now()
         fields = (
             recipe_id,
-            str(recipe["title"]).strip(),
+            recipe["title"].strip(),
             str(recipe.get("spoken") or recipe["title"]).strip(),
             str(recipe.get("summary") or ""),
             str(recipe.get("source_name") or "Imported"),
             str(recipe.get("source_note") or "Imported from a C.H.O.W. Chart export."),
-            int(recipe.get("servings") or 1),
-            int(recipe.get("minutes") or 0),
+            int(servings),
+            int(minutes),
             steps,
-            recipe.get("photo"),
-            recipe.get("photo_credit"),
-            recipe.get("photo_alt"),
+            recipe.get("photo") if isinstance(recipe.get("photo"), str) else None,
+            recipe.get("photo_credit") if isinstance(recipe.get("photo_credit"), str) else None,
+            recipe.get("photo_alt") if isinstance(recipe.get("photo_alt"), str) else None,
             str(recipe.get("tags") or ""),
             str(recipe.get("created_by") or "user"),
             existing["created_at"] if existing else str(recipe.get("created_at") or now),
@@ -593,6 +641,13 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 WHERE id = ?""",
                 (*fields[1:14], recipe_id),
             )
+            if (existing["source_type"] or "") == "catalog":
+                # A household edit to a catalog recipe makes it a user recipe; the
+                # catalog sync must never overwrite that edit later.
+                self.conn.execute(
+                    "UPDATE recipes SET source_type = 'user', content_hash = NULL WHERE id = ?",
+                    (recipe_id,),
+                )
         else:
             self.conn.execute(
                 """INSERT INTO recipes (
@@ -602,12 +657,23 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 fields,
             )
         self.conn.execute("DELETE FROM recipe_ingredients WHERE recipe_id = ?", (recipe_id,))
-        for index, line in enumerate(recipe.get("lines") or []):
+        lines = recipe.get("lines") or []
+        if not isinstance(lines, list):
+            raise HearthError("bad_import", "Recipe lines must be a list.")
+        for index, line in enumerate(lines):
             if not isinstance(line, dict):
                 raise HearthError("bad_import", "A recipe line was not an object.")
             status = line.get("match_status") or "unmatched"
             if status not in {"confirmed", "unmatched"}:
                 status = "unmatched"
+            quantity = line.get("quantity")
+            if quantity is not None:
+                quantity = _number(quantity, "Ingredient quantity", minimum=0)
+            unit = line.get("unit")
+            if unit is not None:
+                if not isinstance(unit, str) or unit.strip().lower() not in KNOWN_UNITS:
+                    raise HearthError("bad_unit", f"Unknown unit “{unit}”.")
+                unit = unit.strip().lower()
             self.conn.execute(
                 """INSERT INTO recipe_ingredients (
                     id, recipe_id, ingredient_id, raw_text, quantity, unit, match_status, optional, sort_index
@@ -615,10 +681,10 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 (
                     str(line.get("id") or f"{recipe_id}-l{index}"),
                     recipe_id,
-                    line.get("ingredient_id"),
+                    line.get("ingredient_id") if isinstance(line.get("ingredient_id"), str) else None,
                     str(line.get("raw_text") or line.get("raw") or "unspecified"),
-                    line.get("quantity"),
-                    line.get("unit"),
+                    quantity,
+                    unit,
                     status,
                     1 if line.get("optional") else 0,
                     int(line.get("sort_index") if line.get("sort_index") is not None else index),
@@ -626,7 +692,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             )
 
     def _import_lot(self, lot: dict) -> None:
-        if not isinstance(lot, dict) or not lot.get("id") or not lot.get("ingredient_id"):
+        if not isinstance(lot, dict) or not isinstance(lot.get("id"), str) or not lot["id"].strip() or not isinstance(lot.get("ingredient_id"), str) or not lot["ingredient_id"].strip():
             raise HearthError("bad_import", "Each pantry lot needs an id and an ingredient.")
         location = str(lot.get("location") or "")
         unit = str(lot.get("unit") or "")
@@ -637,14 +703,14 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             raise HearthError("bad_unit", f"Unknown unit “{unit}”.")
         if certainty not in {"known", "estimate", "unknown"}:
             raise HearthError("bad_import", "A pantry amount must be known, an estimate, or unknown.")
-        ingredient_id = str(lot["ingredient_id"])
+        ingredient_id = lot["ingredient_id"].strip()
         if not self.conn.execute("SELECT 1 FROM ingredients WHERE id = ?", (ingredient_id,)).fetchone():
             name = str(lot.get("ingredient") or lot.get("name") or ingredient_id).strip().lower()
             self.conn.execute(
                 "INSERT INTO ingredients (id, name, aisle, created_by) VALUES (?, ?, 'Other', 'import')",
                 (ingredient_id, name or ingredient_id),
             )
-        quantity = None if certainty == "unknown" else lot.get("quantity")
+        quantity = None if certainty == "unknown" else _number(lot.get("quantity"), "Pantry quantity", minimum=0)
         now = _now()
         existing = self.conn.execute("SELECT created_at FROM lots WHERE id = ?", (lot["id"],)).fetchone()
         values = (
@@ -697,7 +763,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
 
     def restore_bytes(self, data: bytes) -> dict:
         with self.lock:
-            if not data.startswith(b"SQLite format 3"):
+            if not isinstance(data, (bytes, bytearray)) or not bytes(data).startswith(b"SQLite format 3"):
                 raise HearthError("bad_backup", "That file is not a C.H.O.W. Chart backup.")
             tmp = self.db_path.with_suffix(".restore")
             tmp.write_bytes(data)
@@ -719,8 +785,15 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 raise HearthError("bad_backup", "That backup could not be read.") from exc
             else:
                 probe.close()
-            self.conn.close()
-            tmp.replace(self.db_path)
+            try:
+                self.conn.close()
+                # A stale WAL/SHM from the replaced profile must not replay over the backup.
+                for suffix in ("-wal", "-shm"):
+                    Path(f"{self.db_path}{suffix}").unlink(missing_ok=True)
+                tmp.replace(self.db_path)
+            except OSError:
+                tmp.unlink(missing_ok=True)
+                raise
             self.conn = connect(self.db_path)
             return {"state": self._state()}
 

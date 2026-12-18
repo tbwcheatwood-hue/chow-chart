@@ -94,12 +94,12 @@ def from_grams(grams: float, unit: str, ingredient: dict | None) -> float:
 def convert(qty: float, src: str, dst: str, ingredient: dict | None = None) -> float:
     s = (src or "").strip().lower()
     d = (dst or "").strip().lower()
+    if s not in KNOWN_UNITS:
+        raise ConversionError(f"Unknown unit “{s}”.")
+    if d not in KNOWN_UNITS:
+        raise ConversionError(f"Unknown unit “{d}”.")
     if s == d:
         return float(qty)
-    if dimension(s) is None:
-        raise ConversionError(f"Unknown unit “{s}”.")
-    if dimension(d) is None:
-        raise ConversionError(f"Unknown unit “{d}”.")
     # Same family, no ingredient facts required.
     if s in WEIGHT_TO_G and d in WEIGHT_TO_G:
         return float(qty) * WEIGHT_TO_G[s] / WEIGHT_TO_G[d]

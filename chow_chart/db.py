@@ -8,7 +8,7 @@ from pathlib import Path
 
 SCHEMA = """
 PRAGMA journal_mode = WAL;
-PRAGMA foreign_keys = OFF;
+PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS meta (
   key TEXT PRIMARY KEY,
@@ -216,17 +216,19 @@ def connect(path: Path) -> sqlite3.Connection:
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists() and path.stat().st_size > 0:
         _backup_before_migration(path)
-    conn = sqlite3.connect(path, check_same_thread=False)
+    conn = sqlite3.connect(path, timeout=15.0, check_same_thread=False)
     conn.row_factory = sqlite3.Row
     _apply_pragmas(conn)
     _migrate(conn)
+    _ensure_indexes(conn)
     _sync_ready_catalog(conn)
     return conn
 
 
 def _apply_pragmas(conn: sqlite3.Connection) -> None:
     conn.execute("PRAGMA journal_mode = WAL")
-    conn.execute("PRAGMA foreign_keys = OFF")
+    conn.execute("PRAGMA foreign_keys = ON")
+    conn.execute("PRAGMA busy_timeout = 5000")
 
 
 def _is_legacy_schema(path: Path) -> bool:
@@ -332,6 +334,33 @@ def _migrate_v2(conn: sqlite3.Connection) -> None:
     _install_fts_triggers(conn)
     rebuild_recipe_fts(conn)
     conn.execute("PRAGMA user_version = 2")
+    conn.commit()
+
+
+# Hot filter and join columns. Created idempotently on every connect so a kitchen
+# migrated before these existed gains them without bumping the schema version.
+_INDEX_STATEMENTS = (
+    "CREATE INDEX IF NOT EXISTS recipe_ingredients_recipe ON recipe_ingredients(recipe_id)",
+    "CREATE INDEX IF NOT EXISTS recipe_ingredients_ingredient ON recipe_ingredients(ingredient_id)",
+    "CREATE INDEX IF NOT EXISTS lots_ingredient_active ON lots(ingredient_id, active)",
+    "CREATE INDEX IF NOT EXISTS lots_location ON lots(location)",
+    "CREATE INDEX IF NOT EXISTS meals_day_slot ON meals(day, slot)",
+    "CREATE INDEX IF NOT EXISTS meals_recipe ON meals(recipe_id)",
+    "CREATE INDEX IF NOT EXISTS portions_source ON portions(source_meal_id)",
+    "CREATE INDEX IF NOT EXISTS shop_items_origin_aisle ON shop_items(origin, aisle)",
+    "CREATE INDEX IF NOT EXISTS receipts_shop_item ON receipts(shop_item_id)",
+    "CREATE INDEX IF NOT EXISTS aliases_ingredient ON aliases(ingredient_id)",
+)
+
+
+def _ensure_indexes(conn: sqlite3.Connection) -> None:
+    for statement in _INDEX_STATEMENTS:
+        try:
+            conn.execute(statement)
+        except sqlite3.OperationalError:
+            # A legacy kitchen may be missing a table; CREATE IF NOT EXISTS above
+            # still runs for every table that is present.
+            continue
     conn.commit()
 
 

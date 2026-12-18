@@ -4,11 +4,14 @@ from __future__ import annotations
 
 import ipaddress
 import json
+import secrets
+import threading
+import time
+from collections import deque
 from hmac import compare_digest
 from pathlib import Path
 from urllib.parse import quote, unquote, urlparse
 
-_INDEX = Path(__file__).resolve().parents[1] / "web" / "index.html"
 _ECC = (0, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18)
 _BLOCKS = (0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4)
 
@@ -103,28 +106,113 @@ def _allowed(handler, pin: str) -> bool:
     return True
 
 
-def _cookie_matches(handler, pin: str) -> bool:
+SESSION_TTL = 12 * 60 * 60
+AUTH_WINDOW = 60.0
+AUTH_MAX_FAILURES = 5
+
+
+def _server_state(handler) -> tuple[dict, dict, threading.Lock]:
+    server = handler.server
+    lock = getattr(server, "_chow_lock", None)
+    if lock is None:
+        lock = threading.Lock()
+        server._chow_lock = lock
+    sessions = getattr(server, "_chow_sessions", None)
+    if sessions is None:
+        sessions = {}
+        server._chow_sessions = sessions
+    failures = getattr(server, "_chow_failures", None)
+    if failures is None:
+        failures = {}
+        server._chow_failures = failures
+    return sessions, failures, lock
+
+
+def _cookie_token(handler) -> str | None:
     raw = handler.headers.get("Cookie") or ""
     for part in raw.split(";"):
         name, _, value = part.strip().partition("=")
-        if name == "chow_pin" and compare_digest(unquote(value).encode(), pin.encode()):
-            return True
-    return False
+        if name == "chow_pin":
+            return unquote(value)
+    return None
+
+
+def _cookie_matches(handler, pin: str) -> bool:
+    token = _cookie_token(handler)
+    if not token:
+        return False
+    sessions, _failures, lock = _server_state(handler)
+    now = time.monotonic()
+    with lock:
+        entry = sessions.get(token)
+        if not entry:
+            return False
+        if entry["expires"] <= now:
+            sessions.pop(token, None)
+            return False
+        return compare_digest(entry["pin"].encode(), pin.encode())
+
+
+def _client_key(handler) -> str:
+    try:
+        return str(handler.client_address[0])
+    except (AttributeError, IndexError, TypeError):
+        return "unknown"
+
+
+def _too_many_attempts(handler) -> bool:
+    _sessions, failures, lock = _server_state(handler)
+    now = time.monotonic()
+    with lock:
+        bucket = failures.setdefault(_client_key(handler), deque())
+        while bucket and now - bucket[0] > AUTH_WINDOW:
+            bucket.popleft()
+        return len(bucket) >= AUTH_MAX_FAILURES
+
+
+def _record_failure(handler) -> None:
+    _sessions, failures, lock = _server_state(handler)
+    with lock:
+        failures.setdefault(_client_key(handler), deque()).append(time.monotonic())
+
+
+def _clear_failures(handler) -> None:
+    _sessions, failures, lock = _server_state(handler)
+    with lock:
+        failures.pop(_client_key(handler), None)
 
 
 def _post_auth(handler, pin: str) -> None:
     if not pin:
         _send_json(handler, 404, {"error": {"code": "bad_path", "message": "That action does not exist."}})
         return
+    if _too_many_attempts(handler):
+        _send_json(
+            handler,
+            429,
+            {"error": {"code": "rate_limited", "message": "Too many PIN attempts. Wait a minute and try again."}},
+            {"Retry-After": str(int(AUTH_WINDOW))},
+        )
+        return
     supplied = _read_pin(handler)
     if supplied is None or not compare_digest(supplied.encode(), pin.encode()):
+        _record_failure(handler)
         _unauthorized(handler)
         return
+    _clear_failures(handler)
+    token = secrets.token_urlsafe(32)
+    sessions, _failures, lock = _server_state(handler)
+    now = time.monotonic()
+    with lock:
+        # Drop expired sessions before adding the new one.
+        for existing in [key for key, value in sessions.items() if value["expires"] <= now]:
+            sessions.pop(existing, None)
+        sessions[token] = {"pin": pin, "expires": now + SESSION_TTL}
     _send_json(
         handler,
         200,
         {"ok": True},
-        {"Set-Cookie": f"chow_pin={quote(pin, safe='')}; HttpOnly; Path=/; SameSite=Lax"},
+        {"Set-Cookie": f"chow_pin={quote(token, safe='')}; HttpOnly; Path=/; SameSite=Lax; Max-Age={SESSION_TTL}"},
     )
 
 
@@ -154,7 +242,9 @@ def _unauthorized(handler) -> None:
 
 
 def _send_index(handler) -> None:
-    html = _INDEX.read_text(encoding="utf-8")
+    from .server import WEB
+
+    html = (WEB / "index.html").read_text(encoding="utf-8")
     html = html.replace('name="chow-lan" content="0"', 'name="chow-lan" content="1"', 1)
     _send_bytes(handler, 200, html.encode("utf-8"), "text/html; charset=utf-8")
 

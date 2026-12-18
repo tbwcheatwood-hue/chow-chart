@@ -7,7 +7,17 @@ from datetime import date, timedelta
 
 from ..engine import PlanError, explain_move, place_meals, project
 from ..units import fmt_qty, tidy
-from .common import HearthError, _nid, _now
+from .common import HearthError, _flag, _nid, _now, _number, _parse_day
+
+_SLOTS = {"prep", "breakfast", "lunch", "dinner"}
+
+
+def _slot(value, default: str = "dinner") -> str:
+    if value is None:
+        return default
+    if not isinstance(value, str) or value not in _SLOTS:
+        raise HearthError("bad_slot", "Choose prep, breakfast, lunch, or dinner.")
+    return value
 
 
 class PlannerMixin:
@@ -54,17 +64,18 @@ class PlannerMixin:
         leftover_slot: str = "lunch",
     ) -> dict:
         with self.lock:
+            if not isinstance(recipe_id, str) or not recipe_id.strip():
+                raise HearthError("bad_request", "Choose a recipe to plan.")
             recipe = self.conn.execute("SELECT * FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
             if not recipe:
                 raise HearthError("missing_recipe", "That recipe is not in the library.")
             recipe = dict(recipe)
-            if slot not in {"prep", "breakfast", "lunch", "dinner"}:
-                raise HearthError("bad_slot", "Choose prep, breakfast, lunch, or dinner.")
-            batch = float(servings if servings is not None else recipe["servings"])
-            if batch <= 0:
-                raise HearthError("bad_servings", "Servings have to be greater than zero.")
-            leftover_servings = float(leftover_servings or 0)
-            if leftover_servings < 0 or leftover_servings > batch:
+            day = _parse_day(day)
+            slot = _slot(slot, "dinner")
+            selected = _number(servings, "Servings", allow_none=True) if servings is not None else recipe["servings"]
+            batch = _number(selected, "Servings", strictly_positive=True)
+            leftover_servings = _number(leftover_servings if leftover_servings is not None else 0, "Leftover", minimum=0)
+            if leftover_servings > batch:
                 raise HearthError("bad_leftover", "The leftover has to be part of the batch, not an extra ghost portion.")
             self._save_undo(f"Plan {recipe['spoken']}")
             meal_id = _nid("meal")
@@ -80,8 +91,8 @@ class PlannerMixin:
             if leftover_servings > 0:
                 portion_id = _nid("por")
                 if leftover_day:
-                    consumer_day = leftover_day
-                    consumer_slot = leftover_slot
+                    consumer_day = _parse_day(leftover_day, "Leftover day")
+                    consumer_slot = _slot(leftover_slot, "lunch")
                 else:
                     # The portion is part of this batch. It is not a second shop.
                     consumer_day = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
@@ -125,6 +136,12 @@ class PlannerMixin:
 
     def preview_move(self, meal_id: str, day: str, slot: str, before_meal_id: str | None = None) -> dict:
         with self.lock:
+            if not isinstance(meal_id, str) or not meal_id.strip():
+                raise HearthError("missing_meal", "That meal is not on this week.")
+            day = _parse_day(day)
+            slot = _slot(slot, "dinner")
+            if before_meal_id is not None and not isinstance(before_meal_id, str):
+                raise HearthError("bad_move", "Put it before a meal that is already in that slot.")
             world = self._world()
             moved = next((meal for meal in world["meals"] if meal["id"] == meal_id), None)
             if moved is None:
@@ -147,6 +164,12 @@ class PlannerMixin:
 
     def apply_move(self, meal_id: str, day: str, slot: str, before_meal_id: str | None = None) -> dict:
         with self.lock:
+            if not isinstance(meal_id, str) or not meal_id.strip():
+                raise HearthError("missing_meal", "That meal is not on this week.")
+            day = _parse_day(day)
+            slot = _slot(slot, "dinner")
+            if before_meal_id is not None and not isinstance(before_meal_id, str):
+                raise HearthError("bad_move", "Put it before a meal that is already in that slot.")
             world = self._world()
             all_meals = self._meals()
             # Placement must see every meal in the destination slot, including ones outside a filter.
@@ -170,27 +193,34 @@ class PlannerMixin:
     def update_meal(self, meal_id: str, **fields) -> dict:
         with self.lock:
             meal = self._require_meal(meal_id)
-            if meal["status"] != "planned" and any(key in fields for key in ("servings", "day", "slot")):
+            if "day" in fields or "slot" in fields:
+                raise HearthError("bad_request", "Use the move action to change the day or slot.")
+            if meal["status"] != "planned" and "servings" in fields:
                 raise HearthError("not_planned", "Change a cooked meal by reversing the cook, not by editing the plan.")
+            servings = None
             if "servings" in fields:
-                servings = float(fields["servings"])
-                if servings <= 0:
-                    raise HearthError("bad_servings", "Servings have to be greater than zero.")
+                servings = _number(fields["servings"], "Servings", strictly_positive=True)
                 if meal["leftover_servings"] and servings < meal["leftover_servings"]:
                     raise HearthError("bad_servings", "The batch cannot be smaller than the portion you already set aside.")
+            pinned = _flag(fields["pinned"]) if "pinned" in fields else None
+            notes = fields.get("notes") if "notes" in fields else None
+            if "notes" in fields and notes is not None and not isinstance(notes, str):
+                raise HearthError("bad_request", "Notes must be text.")
             self._save_undo(f"Edit {meal['spoken']}")
-            if "pinned" in fields:
-                self.conn.execute("UPDATE meals SET pinned = ? WHERE id = ?", (1 if fields["pinned"] else 0, meal_id))
-            if "servings" in fields:
-                self.conn.execute("UPDATE meals SET servings = ? WHERE id = ?", (float(fields["servings"]), meal_id))
+            if pinned is not None:
+                self.conn.execute("UPDATE meals SET pinned = ? WHERE id = ?", (1 if pinned else 0, meal_id))
+            if servings is not None:
+                self.conn.execute("UPDATE meals SET servings = ? WHERE id = ?", (servings, meal_id))
             if "notes" in fields:
-                self.conn.execute("UPDATE meals SET notes = ? WHERE id = ?", (fields["notes"], meal_id))
+                self.conn.execute("UPDATE meals SET notes = ? WHERE id = ?", (notes, meal_id))
             self._reconcile()
             self.conn.commit()
             return {"state": self._state()}
 
     def assign_portion(self, portion_id: str, day: str, slot: str = "lunch") -> dict:
         with self.lock:
+            day = _parse_day(day)
+            slot = _slot(slot, "lunch")
             portion = self.conn.execute("SELECT * FROM portions WHERE id = ?", (portion_id,)).fetchone()
             if not portion:
                 raise HearthError("missing_portion", "That portion does not exist.")
@@ -253,13 +283,18 @@ class PlannerMixin:
 
     def set_week(self, start: str) -> dict:
         with self.lock:
-            date.fromisoformat(start)
+            start = _parse_day(start, "Week start")
             self._set_meta("week_start", start)
             self.conn.commit()
             return {"state": self._state()}
 
     def set_exclusion(self, ingredient_id: str, excluded: bool) -> dict:
         with self.lock:
+            if not isinstance(ingredient_id, str) or not ingredient_id.strip():
+                raise HearthError("bad_request", "Choose an ingredient to exclude.")
+            if not self.conn.execute("SELECT 1 FROM ingredients WHERE id = ?", (ingredient_id,)).fetchone():
+                raise HearthError("missing_ingredient", "That ingredient does not exist.")
+            excluded = _flag(excluded)
             current = self._exclusions()
             if excluded and ingredient_id not in current:
                 current.append(ingredient_id)
@@ -356,6 +391,15 @@ class PlannerMixin:
             meal = self._require_meal(meal_id)
             if meal["status"] == "cooked":
                 raise HearthError("already_cooked", "This meal is already cooked.")
+            if not isinstance(lines, (list, tuple)):
+                raise HearthError("bad_request", "The deduction lines must be a list.")
+            for line in lines:
+                if not isinstance(line, dict):
+                    raise HearthError("bad_request", "Each deduction line must be an object.")
+            if leftover_servings is not None:
+                leftover_servings = _number(leftover_servings, "Leftover", minimum=0)
+                if leftover_servings > float(meal["servings"]) + 1e-9:
+                    raise HearthError("bad_leftover", "The leftover has to be part of the batch.")
             now = _now()
             event_id = _nid("evt")
             if meal.get("consumes_portion_id"):
@@ -385,10 +429,13 @@ class PlannerMixin:
                 lot = self._require_lot(line["lot_id"])
                 if lot["certainty"] == "unknown" or lot["quantity"] is None:
                     raise HearthError("unknown_lot", "Set a quantity on this item before cooking deducts it.")
-                unit = (line.get("unit") or lot["unit"]).lower()
-                if unit != lot["unit"]:
+                unit = line.get("unit") or lot["unit"]
+                if not isinstance(unit, str):
                     raise HearthError("bad_unit", "Confirm the deduction in the lot's own unit.")
-                quantity = tidy(float(line["quantity"]))
+                unit = unit.strip().lower()
+                if unit != str(lot["unit"]).strip().lower():
+                    raise HearthError("bad_unit", "Confirm the deduction in the lot's own unit.")
+                quantity = tidy(_number(line.get("quantity"), "Deduction quantity", minimum=0))
                 if quantity < 0:
                     raise HearthError("bad_quantity", "A deduction cannot be negative.")
                 if quantity - float(lot["quantity"]) > 1e-6:
@@ -405,8 +452,19 @@ class PlannerMixin:
 
             planned_left = float(meal["leftover_servings"] or 0)
             actual_left = planned_left if leftover_servings is None else float(leftover_servings)
+            if actual_left > float(meal["servings"]) + 1e-9:
+                raise HearthError("bad_leftover", "The leftover has to be part of the batch.")
             portion_notes = []
             portions = self._rows("SELECT * FROM portions WHERE source_meal_id = ?", (meal_id,))
+            if not portions and actual_left > 0:
+                portion_id = _nid("por")
+                self.conn.execute(
+                    """INSERT INTO portions (
+                        id, source_meal_id, kind, servings, status, allocated_meal_id, label
+                    ) VALUES (?, ?, 'actual', ?, 'open', NULL, ?)""",
+                    (portion_id, meal_id, actual_left, f"From {meal['spoken']}"),
+                )
+                portion_notes.append({"id": portion_id, "action": "actual", "created": True, "allocated_meal_id": None})
             for portion in portions:
                 if actual_left <= 0:
                     self.conn.execute("UPDATE portions SET status = 'void', kind = 'actual' WHERE id = ?", (portion["id"],))
@@ -491,13 +549,20 @@ class PlannerMixin:
                     (restored, now, lot["id"]),
                 )
             for note in payload.get("portions") or []:
-                if note["action"] == "void":
-                    self.conn.execute(
-                        "UPDATE portions SET status = 'allocated', kind = 'projected' WHERE id = ?",
-                        (note["id"],),
-                    )
-                else:
+                portion = self.conn.execute("SELECT * FROM portions WHERE id = ?", (note["id"],)).fetchone()
+                if portion is None:
+                    continue
+                if note.get("created"):
+                    if not portion["allocated_meal_id"] and portion["status"] == "open":
+                        self.conn.execute("DELETE FROM portions WHERE id = ?", (note["id"],))
+                        continue
                     self.conn.execute("UPDATE portions SET kind = 'projected' WHERE id = ?", (note["id"],))
+                else:
+                    restored_status = "allocated" if portion["allocated_meal_id"] else "open"
+                    self.conn.execute(
+                        "UPDATE portions SET status = ?, kind = 'projected' WHERE id = ?",
+                        (restored_status, note["id"],),
+                    )
                 if note.get("allocated_meal_id"):
                     consumer = self.conn.execute(
                         "SELECT status FROM meals WHERE id = ?",

@@ -63,19 +63,24 @@ def search_recipes(
         protein=protein or "",
     )
     where_sql = " AND ".join(where) if where else "1=1"
-    total = int(conn.execute(f"SELECT COUNT(*) FROM recipes WHERE {where_sql}", args).fetchone()[0])
-    pages = (total + limit_n - 1) // limit_n if total else 0
     facets = _facet_payload(conn, cols, where_sql, args)
-    want_pantry_sort = _pantry_sort(pantry_match, sort)
+    filter_pantry = _flag(pantry_match)
+    want_pantry_sort = _pantry_sort(pantry_match, sort) or filter_pantry
     selected = _select_list(cols)
     if want_pantry_sort:
         rows = conn.execute(f"SELECT {selected} FROM recipes WHERE {where_sql}", args).fetchall()
         scored = _attach_pantry(conn, rows, cols)
+        if filter_pantry:
+            scored = [pair for pair in scored if not pair[1]["missing"]]
         scored.sort(key=lambda pair: _pantry_key(pair[0], pair[1]))
+        total = len(scored)
+        pages = (total + limit_n - 1) // limit_n if total else 0
         start = (page_n - 1) * limit_n
         page_rows = scored[start : start + limit_n]
         items = [_item(row, cols, pantry) for row, pantry in page_rows]
     else:
+        total = int(conn.execute(f"SELECT COUNT(*) FROM recipes WHERE {where_sql}", args).fetchone()[0])
+        pages = (total + limit_n - 1) // limit_n if total else 0
         offset = (page_n - 1) * limit_n
         order = _order_sql(cols, sort)
         rows = conn.execute(
@@ -126,8 +131,10 @@ def _filters(conn, cols, **fields) -> tuple[list[str], list, str]:
             args.extend([needle, needle])
     _eq(where, args, cols, "meal_type", fields["meal_type"], tokens=True)
     _eq(where, args, cols, "cuisine", fields["cuisine"], tokens=True)
-    _eq(where, args, cols, "dietary_tags", fields["diet"], tokens=True)
-    _eq(where, args, cols, "equipment", fields["equipment"], tokens=True)
+    for diet_value in _values(fields["diet"]):
+        _eq(where, args, cols, "dietary_tags", diet_value, tokens=True)
+    for equipment_value in _values(fields["equipment"]):
+        _eq(where, args, cols, "equipment", equipment_value, tokens=True)
     _eq(where, args, cols, "difficulty", fields["difficulty"], tokens=False)
     _eq(where, args, cols, "cost_tier", fields["cost_tier"], tokens=False)
     _eq(where, args, cols, "main_protein", fields["protein"], tokens=True)
@@ -139,6 +146,15 @@ def _filters(conn, cols, **fields) -> tuple[list[str], list, str]:
             where.append("(minutes IS NOT NULL AND minutes <= ?)")
         args.append(cap)
     return where, args, text_note
+
+
+def _values(raw) -> list:
+    if raw is None:
+        return []
+    if isinstance(raw, (list, tuple)):
+        return [item for item in raw if str(item or "").strip()]
+    text = str(raw).strip()
+    return [text] if text else []
 
 
 def _eq(where: list[str], args: list, cols: set[str], column: str, raw, *, tokens: bool) -> None:

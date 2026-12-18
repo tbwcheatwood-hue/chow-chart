@@ -15,8 +15,13 @@ export async function api(path, body, extra) {
     : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
   if (extra) Object.assign(options, extra);
   const response = await fetch(path, options);
-  const data = await response.json();
-  if (!response.ok) throw data.error || { message: "Request failed." };
+  let data = null;
+  try {
+    data = await response.json();
+  } catch (error) {
+    throw { code: "bad_response", message: "The server returned an unexpected response." };
+  }
+  if (!response.ok) throw (data && data.error) || { message: "Request failed." };
   return data;
 }
 
@@ -51,10 +56,16 @@ const THUMB_SIZE = {
 };
 
 export function photoPicture(src, alt, kind = "detail") {
-  const stem = String(src ?? "").replace(/\.[^.]+$/, "");
-  const webp = kind === "thumb" ? `${stem}-thumb.webp` : `${stem}.webp`;
-  const jpeg = kind === "thumb" ? `${stem}-thumb.jpg` : src;
-  const box = (kind === "thumb" ? THUMB_SIZE : DETAIL_SIZE)[src] || (kind === "thumb" ? [600, 450] : [1200, 900]);
+  const url = String(src ?? "").trim();
+  if (!url) return "";
+  const box = (kind === "thumb" ? THUMB_SIZE : DETAIL_SIZE)[url] || (kind === "thumb" ? [600, 450] : [1200, 900]);
   const [width, height] = box;
+  if (url.startsWith("/api/")) {
+    // A photo uploaded to this kitchen has no bundled webp/thumb variant.
+    return `<img src="${esc(url)}" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy">`;
+  }
+  const stem = url.replace(/\.[^.]+$/, "");
+  const webp = kind === "thumb" ? `${stem}-thumb.webp` : `${stem}.webp`;
+  const jpeg = kind === "thumb" ? `${stem}-thumb.jpg` : url;
   return `<picture><source type="image/webp" srcset="${esc(webp)}"><img src="${esc(jpeg)}" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy"></picture>`;
 }

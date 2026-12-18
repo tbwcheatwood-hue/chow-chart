@@ -79,6 +79,7 @@ def _ingredient_map(world: dict) -> dict:
 class LotPool:
     def __init__(self, lots: list[dict]):
         self.lots = []
+        self._by_ingredient: dict[str, list[dict]] = {}
         for lot in lots:
             if not lot.get("active", 1):
                 continue
@@ -86,9 +87,11 @@ class LotPool:
             copy["remaining"] = lot.get("quantity")
             self.lots.append(copy)
         self.lots.sort(key=lambda lot: (0 if lot.get("use_first") else 1, lot.get("acquired_on") or "9999-99-99", lot["id"]))
+        for lot in self.lots:
+            self._by_ingredient.setdefault(lot["ingredient_id"], []).append(lot)
 
     def for_ingredient(self, ingredient_id: str) -> list[dict]:
-        return [lot for lot in self.lots if lot["ingredient_id"] == ingredient_id]
+        return self._by_ingredient.get(ingredient_id, [])
 
 
 def physical_amount(lots: list[dict], ingredient: dict, unit: str) -> tuple[float, bool, bool]:
@@ -229,6 +232,13 @@ def project(world: dict) -> dict:
     portions = {p["id"]: dict(p) for p in world["portions"]}
     pool = LotPool(world["lots"])
     original_lots = world["lots"]
+    physical_by_ingredient: dict[str, list[dict]] = {}
+    for lot in original_lots:
+        if lot.get("active", 1):
+            physical_by_ingredient.setdefault(lot["ingredient_id"], []).append(lot)
+    portions_by_source: dict[str, list[dict]] = {}
+    for portion in portions.values():
+        portions_by_source.setdefault(portion["source_meal_id"], []).append(portion)
 
     available: set[str] = set()
     taken: set[str] = set()
@@ -238,8 +248,8 @@ def project(world: dict) -> dict:
     links = []
 
     def release(meal_id: str) -> None:
-        for portion in portions.values():
-            if portion["source_meal_id"] == meal_id and portion["status"] != "void":
+        for portion in portions_by_source.get(meal_id, ()):
+            if portion["status"] != "void":
                 available.add(portion["id"])
 
     for meal in meals:
@@ -344,7 +354,9 @@ def project(world: dict) -> dict:
                 any_unknown = True
                 continue
             taken_line = allocate(pool, ingredient, need, unit)
-            physical, phys_unknown, _phys_incomp = physical_amount(original_lots, ingredient, unit)
+            physical, phys_unknown, _phys_incomp = physical_amount(
+                physical_by_ingredient.get(ingredient["id"], []), ingredient, unit
+            )
             raw.update(taken_line)
             raw["name"] = ingredient["name"]
             raw["physical_qty"] = physical

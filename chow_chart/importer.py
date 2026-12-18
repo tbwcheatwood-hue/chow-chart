@@ -8,9 +8,12 @@ ignored: a picture we cannot attribute is not stored.
 from __future__ import annotations
 
 import html
+import ipaddress
 import json
 import re
+import socket
 import urllib.error
+import urllib.parse
 import urllib.request
 from fractions import Fraction
 
@@ -169,22 +172,74 @@ def _is_url(text: str) -> bool:
     return "\n" not in text and (lowered.startswith("http://") or lowered.startswith("https://"))
 
 
-def _fetch(url: str) -> str:
-    parsed = urllib.request.urlparse(url)
+def _address_is_public(address: str) -> bool:
+    try:
+        ip = ipaddress.ip_address(address)
+    except ValueError:
+        return False
+    if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped is not None:
+        ip = ip.ipv4_mapped
+    return bool(ip.is_global) and not (
+        ip.is_private
+        or ip.is_loopback
+        or ip.is_link_local
+        or ip.is_multicast
+        or ip.is_reserved
+        or ip.is_unspecified
+    )
+
+
+def _validate_fetch_url(url: str) -> None:
+    parsed = urllib.parse.urlparse(url)
     if parsed.scheme not in {"http", "https"} or not parsed.netloc:
         raise HearthError("bad_import", "Only an http or https address can be read.")
-    request = urllib.request.Request(url, headers={"User-Agent": "CHOW-Chart/import"})
+    if parsed.username or parsed.password:
+        raise HearthError("bad_import", "An address with a username or password cannot be read.")
+    host = parsed.hostname
+    if not host:
+        raise HearthError("bad_import", "Only an http or https address can be read.")
     try:
-        with urllib.request.urlopen(request, timeout=_FETCH_TIMEOUT) as response:  # noqa: S310 — explicit user url
+        port = parsed.port
+    except ValueError as exc:
+        raise HearthError("bad_import", "That address could not be read.") from exc
+    try:
+        infos = socket.getaddrinfo(host, port or (443 if parsed.scheme == "https" else 80), type=socket.SOCK_STREAM)
+    except (socket.gaierror, UnicodeError, OSError) as exc:
+        raise HearthError("bad_import", "That address could not be read.") from exc
+    if not infos:
+        raise HearthError("bad_import", "That address could not be read.")
+    for info in infos:
+        address = info[4][0]
+        if not _address_is_public(address):
+            raise HearthError("bad_import", "That address is on a private or local network, so it was not read.")
+
+
+class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+    max_redirections = 5
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        _validate_fetch_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def _fetch(url: str) -> str:
+    _validate_fetch_url(url)
+    request = urllib.request.Request(url, headers={"User-Agent": "CHOW-Chart/import"})
+    opener = urllib.request.build_opener(_SafeRedirectHandler())
+    try:
+        with opener.open(request, timeout=_FETCH_TIMEOUT) as response:  # noqa: S310 — validated public http(s) url
             raw = response.read(_FETCH_LIMIT + 1)
             if len(raw) > _FETCH_LIMIT:
                 raise HearthError("too_large", "That page is too large to import.")
             charset = response.headers.get_content_charset() or "utf-8"
     except HearthError:
         raise
-    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+    except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
         raise HearthError("bad_import", "That address could not be read.") from exc
-    return raw.decode(charset, errors="replace")
+    try:
+        return raw.decode(charset, errors="replace")
+    except LookupError:
+        return raw.decode("utf-8", errors="replace")
 
 
 def _from_jsonld(text: str) -> dict:
@@ -308,7 +363,10 @@ def _parse_line(text: str) -> dict:
     match = _QTY.match(cleaned)
     if not match:
         return _unmatched(raw)
-    quantity = _quantity_from(match)
+    try:
+        quantity = _quantity_from(match)
+    except (ZeroDivisionError, ValueError):
+        return _unmatched(raw)
     rest = (match.group("rest") or "").strip()
     glued = _GLUED.match(rest)
     if not glued:
@@ -377,10 +435,16 @@ def _normalize_fractions(text: str) -> str:
 def _quantity_from(match: re.Match) -> float:
     if match.group("whole"):
         whole = int(match.group("whole"))
-        frac = Fraction(int(match.group("num")), int(match.group("den")))
+        denominator = int(match.group("den"))
+        if denominator == 0:
+            raise ZeroDivisionError("zero denominator")
+        frac = Fraction(int(match.group("num")), denominator)
         return float(whole + frac)
     if match.group("num2"):
-        return float(Fraction(int(match.group("num2")), int(match.group("den2"))))
+        denominator = int(match.group("den2"))
+        if denominator == 0:
+            raise ZeroDivisionError("zero denominator")
+        return float(Fraction(int(match.group("num2")), denominator))
     return float(match.group("dec"))
 
 
@@ -456,8 +520,11 @@ def _instruction_steps(value) -> list[dict]:
             return
         if not isinstance(node, dict):
             return
-        if isinstance(node.get("itemListElement"), list) and not node.get("text"):
-            walk(node["itemListElement"])
+        children = node.get("itemListElement")
+        if isinstance(children, list):
+            # HowToSection / ItemList: flatten the steps inside. A section heading
+            # is not itself a cooking step.
+            walk(children)
             return
         text = node.get("text") if isinstance(node.get("text"), str) else None
         if text is None and isinstance(node.get("name"), str):
@@ -549,4 +616,4 @@ def _duration_seconds(value) -> int | None:
 
 
 def _plain(value: str) -> str:
-    return " ".join(_TAG.sub(" ", value).split())
+    return " ".join(html.unescape(_TAG.sub(" ", value)).split())

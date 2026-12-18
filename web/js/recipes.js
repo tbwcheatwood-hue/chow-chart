@@ -52,7 +52,7 @@ function recipePhoto(recipe, kind) {
   const src = typeof recipe.photo === "string" ? recipe.photo.trim() : "";
   if (!src) return recipeArt(recipe);
   if (src.startsWith("/api/")) {
-    return `<img src="${esc(src)}" alt="${esc(recipe.photo_alt || recipe.title || "")}" loading="lazy">`;
+    return `<img src="${esc(src)}" alt="${esc(recipe.photo_alt || recipe.title || "")}" width="1200" height="900" loading="lazy">`;
   }
   return photoPicture(src, recipe.photo_alt || recipe.title || "", kind);
 }
@@ -587,6 +587,8 @@ function rescaleDrawer(servings) {
 
 export async function renderCook() {
   const root = $("#view-cook");
+  ctx.timers.forEach((handle) => window.clearTimeout(handle));
+  ctx.timers = [];
   let preview;
   try {
     preview = await api("/api/cook/preview", { meal_id: ctx.cookMealId });
