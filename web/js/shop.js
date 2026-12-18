@@ -95,7 +95,7 @@ export function renderShop() {
             </label>
             ${item.ingredient_id ? `
               <form class="receive" data-receive="${esc(item.id)}" data-ingredient="${esc(item.ingredient_id)}" data-unit="${esc(item.unit || "each")}">
-                <label>Received <input name="quantity" inputmode="decimal" value="${item.amount_needed || ""}" required></label>
+                <label>Received <input name="quantity" inputmode="decimal" value="${esc(item.amount_needed ?? "")}" required></label>
                 <span>${esc(item.unit || "")}</span>
                 <button type="submit">Put groceries away</button>
               </form>` : ""}

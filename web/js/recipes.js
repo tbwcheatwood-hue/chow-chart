@@ -601,11 +601,16 @@ function drawDetail(recipe, servings) {
   if (nutritionHost && recipe.id) {
     api(`/api/recipes/${encodeURIComponent(recipe.id)}/nutrition`)
       .then((data) => renderRecipeNutrition(nutritionHost, data))
-      .catch(() => { /* nutrition is optional */ });
+      .catch((error) => {
+        nutritionHost.hidden = false;
+        nutritionHost.textContent = (error && error.message) || "Nutrition information is not available.";
+      });
   }
   const aiHost = $("#recipe-ai");
   if (aiHost && recipe.id && missing.length) {
-    renderSubstitutionButtons(aiHost, recipe.id, missing).catch(() => {});
+    renderSubstitutionButtons(aiHost, recipe.id, missing).catch((error) => {
+      aiHost.textContent = (error && error.message) || "Local AI swaps are not available.";
+    });
   }
 }
 
@@ -662,7 +667,7 @@ export async function renderCook() {
     <p class="lede">${esc(preview.basis || preview.note || "")}</p>
     ${steps.map((step, index) => `
       <p class="cook-step">${esc(step.text)}</p>
-      ${step.seconds ? `<p><button type="button" class="timer" data-timer="${step.seconds}" data-index="${index}">Start ${Math.round(step.seconds / 60)} min timer</button> <span id="timer-${index}" class="timer"></span></p>` : ""}
+      ${step.seconds ? `<p><button type="button" class="timer" data-timer="${esc(step.seconds)}" data-index="${index}">Start ${Math.round(step.seconds / 60)} min timer</button> <span id="timer-${index}" class="timer"></span></p>` : ""}
     `).join("")}
     <form id="cook-form">
       <h2>Confirm what you used</h2>
@@ -730,6 +735,8 @@ if (recipeImport) {
     event.preventDefault();
     const note = $("#import-note");
     note.textContent = "";
+    const submit = recipeImport.querySelector("button[type=submit]");
+    if (submit) submit.disabled = true;
     try {
       const result = await api("/api/recipes/import", {
         source: $("#import-source").value,
@@ -739,6 +746,8 @@ if (recipeImport) {
     } catch (error) {
       note.textContent = error.message || "That recipe could not be read.";
       showError(error);
+    } finally {
+      if (submit) submit.disabled = false;
     }
   });
 }
@@ -748,6 +757,8 @@ document.addEventListener("submit", async (event) => {
   event.preventDefault();
   if (!importPreview) return;
   const note = $("#import-note");
+  const submit = event.target.querySelector("button[type=submit]");
+  if (submit) submit.disabled = true;
   try {
     const saved = await api("/api/recipes", {
       title: $("#import-title").value.trim(),
@@ -768,6 +779,8 @@ document.addEventListener("submit", async (event) => {
   } catch (error) {
     if (note) note.textContent = error.message || "That recipe was not saved.";
     showError(error);
+  } finally {
+    if (submit && submit.isConnected) submit.disabled = false;
   }
 });
 

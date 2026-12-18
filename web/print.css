@@ -22,6 +22,59 @@
     min-height: 0;
   }
 
+  /* Dark Mode still prints as black ink on white paper. */
+  html[data-theme="dark"] {
+    background: #fff !important;
+    color: #000 !important;
+    --oat: #fff;
+    --paper: #fff;
+    --paper-deep: #fff;
+    --ink: #000;
+    --muted: #000;
+    --line: #000;
+    --olive: #000;
+    --olive-deep: #000;
+    --olive-soft: #fff;
+    --burgundy: #000;
+    --burgundy-soft: #fff;
+    --peach: #fff;
+    --citrus-soft: #fff;
+    --lavender-soft: #fff;
+    --lavender-ink: #000;
+  }
+  html[data-theme="dark"] body,
+  html[data-theme="dark"] body * {
+    background-color: transparent !important;
+    background-image: none !important;
+    color: #000 !important;
+    border-color: #000 !important;
+  }
+  html[data-theme="dark"] .card,
+  html[data-theme="dark"] .recipe,
+  html[data-theme="dark"] .meal,
+  html[data-theme="dark"] .day,
+  html[data-theme="dark"] .week-rail-card,
+  html[data-theme="dark"] #recipe-detail {
+    background: #fff !important;
+  }
+
+  /* Never print QR dialogs, modals, toasts, or AI/media panels. */
+  .phone-qr-backdrop,
+  [data-phone-qr-backdrop],
+  .phone-qr-popover,
+  .phone-qr-trigger,
+  .meal-plan-toolbar,
+  [data-meal-plan-qr],
+  .phone-qr-frame,
+  .media-panel,
+  .ai-souschef,
+  #sync-live,
+  dialog,
+  .modal,
+  .toast {
+    display: none !important;
+  }
+
   /* Strip all navigation, controls, and interactive chrome. */
   .no-print,
   .topbar,
@@ -157,11 +210,19 @@
   .meal input { border: 0 !important; background: transparent !important; }
   #links { display: none !important; }
 
-  /* Prep-Ahead Sheet */
+  /* Prep-Ahead Sheet: it lives in the Week rail, which stays visible on paper. */
+  .week-side { display: block !important; }
+  .week-side .grocery { display: none !important; }
+  .week-rail-card.prep, .week-rail-card.prep-sheet,
   #prep-sheet, .prep-sheet {
     display: block !important;
+    background: #fff !important;
+    color: #000 !important;
+    border: 1pt solid #000 !important;
     break-inside: avoid;
   }
+  #prep-sheet ol, .prep-sheet ol,
+  #prep-sheet ul, .prep-sheet ul { padding-left: 5mm; }
   #prep-sheet ol, .prep-sheet ol,
   #prep-sheet ul, .prep-sheet ul { padding-left: 5mm; }
   #prep-sheet li, .prep-sheet li { margin: 0 0 1.5mm; }

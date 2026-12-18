@@ -7,7 +7,20 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#fbf6ee">
+  <meta name="color-scheme" content="light dark">
   <meta name="chow-lan" content="0">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("chow-theme");
+        if (theme === "dark" || theme === "light") {
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#15130f" : "#fbf6ee");
+        }
+      } catch (error) { /* private mode */ }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="print.css">
 </head>

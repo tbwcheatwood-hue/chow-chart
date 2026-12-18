@@ -57,9 +57,12 @@ document.addEventListener("click", async (event) => {
     const day = event.target.id === "plan-monday"
       ? ctx.state.week.days.find((item) => item.label === "Monday")
       : ctx.state.week.days.find((item) => item.is_today) || ctx.state.week.days[0];
+    const button = event.target;
+    button.disabled = true;
     try {
       await planRecipe(rec.recipe_id, day.date, $("#save-portion") && $("#save-portion").checked);
     } catch (error) { showError(error); }
+    finally { if (button.isConnected) button.disabled = false; }
     return;
   }
   const open = event.target.closest("[data-open-recipe]");
@@ -455,6 +458,8 @@ if (lanPair) {
 function setTheme(theme, persist) {
   const value = theme === "dark" ? "dark" : "light";
   document.documentElement.dataset.theme = value;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", value === "dark" ? "#15130f" : "#fbf6ee");
   const button = $("#theme-toggle");
   if (button) {
     button.setAttribute("aria-pressed", value === "dark" ? "true" : "false");
@@ -475,15 +480,75 @@ try {
   if (savedTheme) setTheme(savedTheme, false);
 } catch (error) { /* ignore */ }
 
+let pendingStateRefresh = false;
+let stateRefreshInFlight = false;
+
+function interactionBusy() {
+  if (ctx.view === "cook") return true;
+  if (document.body.classList.contains("cook-mode-open")) return true;
+  if (document.body.classList.contains("drawer-open")) return true;
+  if (document.querySelector(".phone-qr-backdrop, #cook-mode-overlay")) return true;
+  if (document.querySelector(".move-fields:not([hidden]) input:focus, .move-fields:not([hidden]) select:focus")) return true;
+  const active = document.activeElement;
+  if (active && active.matches) {
+    const tag = active.tagName ? active.tagName.toLowerCase() : "";
+    if ((tag === "textarea" || tag === "select") && !active.disabled) return true;
+    if (tag === "input" && !active.disabled && !["checkbox", "radio", "file", "button", "submit"].includes((active.type || "text").toLowerCase())) return true;
+  }
+  return false;
+}
+
 function scheduleStateRefresh() {
   window.clearTimeout(scheduleStateRefresh.timer);
-  scheduleStateRefresh.timer = window.setTimeout(async () => {
-    try {
-      const data = await api("/api/state");
-      ctx.state = data;
-      render();
-    } catch (error) { /* stay with the current view */ }
+  scheduleStateRefresh.timer = window.setTimeout(() => {
+    if (interactionBusy()) {
+      pendingStateRefresh = true;
+      retryStateRefreshWhileBusy();
+      return;
+    }
+    runStateRefresh();
   }, 220);
+}
+
+function retryStateRefreshWhileBusy() {
+  window.clearTimeout(retryStateRefreshWhileBusy.timer);
+  retryStateRefreshWhileBusy.timer = window.setTimeout(() => {
+    if (!pendingStateRefresh) return;
+    if (interactionBusy()) {
+      retryStateRefreshWhileBusy();
+      return;
+    }
+    pendingStateRefresh = false;
+    scheduleStateRefresh();
+  }, 900);
+}
+
+async function runStateRefresh() {
+  if (stateRefreshInFlight) {
+    pendingStateRefresh = true;
+    return;
+  }
+  stateRefreshInFlight = true;
+  try {
+    const data = await api("/api/state");
+    if (interactionBusy()) {
+      pendingStateRefresh = true;
+      retryStateRefreshWhileBusy();
+      return;
+    }
+    ctx.state = data;
+    render();
+  } catch (error) {
+    if (!navigator.onLine) return;
+    if (error && error.code === "auth") showError(error);
+    else showError({ message: (error && error.message) || "The live update could not be read." });
+  } finally {
+    stateRefreshInFlight = false;
+    if (pendingStateRefresh && !interactionBusy()) {
+      pendingStateRefresh = false;
+      scheduleStateRefresh();
+    }
+  }
 }
 
 let extrasTimer = null;
@@ -498,7 +563,10 @@ async function refreshExtras() {
     try {
       const data = await api("/api/week/nutrition");
       if (token === extrasToken) renderWeekNutritionBar(weekHost, data);
-    } catch (error) { /* nutrition is optional */ }
+    } catch (error) {
+      weekHost.hidden = false;
+      weekHost.textContent = "Weekly nutrition summary is unavailable.";
+    }
     weekHost.dataset.loading = "";
   }
   const priceHost = $("#price-overrides");
@@ -509,6 +577,7 @@ async function refreshExtras() {
       renderPriceOverrides(priceHost, data.overrides || data, null, { apiBase: "/api", onChange: () => scheduleStateRefresh() });
     } catch (error) {
       pricesLoaded = false;
+      priceHost.textContent = "Local grocery prices could not be read. Reload to try again.";
     }
   }
   const remixHost = $("#pantry-remix");
@@ -575,13 +644,21 @@ initSync({
   },
 });
 
+setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", false);
+
+window.addEventListener("chow:error", (event) => {
+  showError({ message: event.detail || "That action did not work." });
+});
+
 api("/api/settings").then((settings) => {
   if (settings && settings.theme) {
     let local = null;
     try { local = localStorage.getItem("chow-theme"); } catch (error) { local = null; }
     if (!local) setTheme(settings.theme, false);
   }
-}).catch(() => {});
+}).catch((error) => {
+  if (error && error.code === "auth") showError(error);
+});
 
 try {
   startOffline();
@@ -602,7 +679,7 @@ if (cleanHost) {
     cleanHost.value = [recipe.title || "", "", ...lines, "", ...steps].join("\n");
     const note = $("#import-note");
     if (note) note.textContent = "Cleaned by local AI. Choose Preview import to review it.";
-  }).catch(() => {});
+  }).catch((error) => showError(error));
 }
 
 refreshLan();

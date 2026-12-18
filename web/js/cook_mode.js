@@ -210,7 +210,10 @@ function playChime() {
     const Ctx = window.AudioContext || window.webkitAudioContext;
     if (!Ctx) return;
     if (!audioCtx) audioCtx = new Ctx();
-    if (audioCtx.state === "suspended") audioCtx.resume();
+    if (audioCtx.state === "suspended") {
+      const resumed = audioCtx.resume();
+      if (resumed && typeof resumed.catch === "function") resumed.catch(() => {});
+    }
     const now = audioCtx.currentTime;
     [880, 1320].forEach((freq, index) => {
       const osc = audioCtx.createOscillator();
@@ -232,10 +235,18 @@ function playChime() {
 async function requestWakeLock() {
   if (!state || !state.open) return;
   if (typeof navigator === "undefined" || !navigator.wakeLock || typeof navigator.wakeLock.request !== "function") return;
+  const currentState = state;
   try {
-    wakeLock = await navigator.wakeLock.request("screen");
-    if (wakeLock && typeof wakeLock.addEventListener === "function") {
-      wakeLock.addEventListener("release", () => { wakeLock = null; });
+    const lock = await navigator.wakeLock.request("screen");
+    if (!state || state !== currentState || !state.open) {
+      if (lock && typeof lock.release === "function") {
+        try { const released = lock.release(); if (released && typeof released.catch === "function") released.catch(() => {}); } catch (error) { /* already released */ }
+      }
+      return;
+    }
+    wakeLock = lock;
+    if (lock && typeof lock.addEventListener === "function") {
+      lock.addEventListener("release", () => { if (wakeLock === lock) wakeLock = null; });
     }
     updateStatus("Screen stays awake while cooking.");
   } catch (error) {
@@ -532,6 +543,14 @@ export function closeCookMode() {
   overlay = null;
   state = null;
   releaseWakeLock();
+  if (audioCtx) {
+    const closing = audioCtx;
+    audioCtx = null;
+    try {
+      const closed = closing.close();
+      if (closed && typeof closed.catch === "function") closed.catch(() => {});
+    } catch (error) { /* already closed */ }
+  }
   if (previousFocus && previousFocus.isConnected && typeof previousFocus.focus === "function") {
     previousFocus.focus();
   }
@@ -594,8 +613,9 @@ export function initCookMode() {
       const recipe = await (loader || defaultLoader)(recipeId);
       openCookMode(recipe);
     } catch (error) {
-      /* Let the caller's own error path show it; do not crash the page. */
-      console.error(error);
+      window.dispatchEvent(new CustomEvent("chow:error", {
+        detail: (error && error.message) || "That recipe could not be opened in Cook Mode.",
+      }));
     }
   });
   window.addEventListener("chow:open-cook", (event) => {
