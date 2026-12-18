@@ -91,6 +91,10 @@ class HearthHandler(BaseHTTPRequestHandler):
         self._dispatch()
 
     def _dispatch(self) -> None:
+        from .lan import admit
+
+        if not admit(self):
+            return
         path = _decode_path(urlparse(self.path).path)
         try:
             if _unsafe_path(path):

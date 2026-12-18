@@ -1,0 +1,13 @@
+[Unit]
+Description=C.H.O.W. Chart
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/chow-chart --no-browser
+Restart=on-failure
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

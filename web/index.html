@@ -26,6 +26,20 @@
     </div>
   </header>
   <div id="sample-banner" class="sample no-print" hidden></div>
+  <meta name="chow-lan" content="0">
+  <section id="lan-pair-panel" class="sample no-print" hidden>
+    <form id="lan-pair" class="quick">
+      <label for="lan-pin">Pairing PIN</label>
+      <input id="lan-pin" name="pin" autocomplete="off" inputmode="numeric">
+      <button type="submit">Pair this browser</button>
+      <p id="lan-pair-note" class="note" role="status"></p>
+    </form>
+  </section>
+  <section id="lan-panel" class="sample no-print" hidden>
+    <h2>Open on a phone on this network</h2>
+    <p id="lan-url"></p>
+    <img id="lan-qr" alt="QR code for this kitchen on the local network" width="180" height="180" hidden>
+  </section>
   <nav class="tabs no-print" aria-label="Sections">
     <button type="button" data-view="today" aria-current="page">Today</button>
     <button type="button" data-view="pantry">Pantry</button>
