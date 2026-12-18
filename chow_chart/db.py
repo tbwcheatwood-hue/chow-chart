@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import shutil
 import sqlite3
 from pathlib import Path
 
@@ -164,9 +165,72 @@ CREATE TABLE IF NOT EXISTS receipts (
 """
 
 
+# Version 1 is the schema above. Later versions append steps; nothing here rewrites rows.
+LATEST_VERSION = 1
+
+
 def connect(path: Path) -> sqlite3.Connection:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.stat().st_size > 0 and _is_legacy_schema(path):
+        _backup_database(path, 0)
     conn = sqlite3.connect(path, check_same_thread=False)
     conn.row_factory = sqlite3.Row
-    conn.executescript(SCHEMA)
+    _apply_pragmas(conn)
+    _migrate(conn)
     return conn
+
+
+def _apply_pragmas(conn: sqlite3.Connection) -> None:
+    conn.execute("PRAGMA journal_mode = WAL")
+    conn.execute("PRAGMA foreign_keys = OFF")
+
+
+def _is_legacy_schema(path: Path) -> bool:
+    """True when this file is the original kitchen: meta exists and user_version is still 0."""
+    uri = path.resolve().as_uri() + "?mode=ro"
+    try:
+        peek = sqlite3.connect(uri, uri=True)
+    except sqlite3.Error:
+        return False
+    try:
+        row = peek.execute("PRAGMA user_version").fetchone()
+        version = int(row[0]) if row else 0
+        if version != 0:
+            return False
+        found = peek.execute(
+            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'meta'"
+        ).fetchone()
+        return found is not None
+    except sqlite3.Error:
+        return False
+    finally:
+        peek.close()
+
+
+def _backup_database(path: Path, version: int) -> Path:
+    """Copy the database beside itself before a migration changes the header."""
+    dest = path.with_name(f"{path.name}.pre-migrate-{version}")
+    index = 2
+    while dest.exists():
+        dest = path.with_name(f"{path.name}.pre-migrate-{version}-{index}")
+        index += 1
+    shutil.copy2(path, dest)
+    for suffix in ("-wal", "-shm"):
+        source = Path(f"{path}{suffix}")
+        if source.is_file():
+            side = Path(f"{dest}{suffix}")
+            if not side.exists():
+                shutil.copy2(source, side)
+    return dest
+
+
+def _migrate(conn: sqlite3.Connection) -> None:
+    version = int(conn.execute("PRAGMA user_version").fetchone()[0])
+    if version >= LATEST_VERSION:
+        return
+    if version < 1:
+        # CREATE IF NOT EXISTS only. Existing rows stay where they are.
+        conn.executescript(SCHEMA)
+        conn.execute("PRAGMA user_version = 1")
+        conn.commit()

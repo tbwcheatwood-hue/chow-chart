@@ -4,15 +4,78 @@ from __future__ import annotations
 
 import json
 import mimetypes
+import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 from .service import Hearth, HearthError
 
 WEB = Path(__file__).resolve().parents[1] / "web"
 MAX_JSON = 2_000_000
 MAX_BACKUP = 40_000_000
+_TOKEN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$")
+_ASSET_SUFFIXES = {
+    ".css",
+    ".js",
+    ".mjs",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".otf",
+    ".eot",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".webp",
+    ".avif",
+    ".ico",
+    ".svg",
+}
+_MISSING = {"missing_lot", "missing_recipe", "missing_meal", "missing_portion", "missing_event", "missing_item", "bad_path", "bad_method", "missing"}
+_CONFLICT = {"portion_taken", "pinned"}
+
+
+def _status_for(code: str) -> int:
+    if code == "too_large":
+        return 413
+    if code in _CONFLICT:
+        return 409
+    if code in _MISSING:
+        return 404
+    return 400
+
+
+def _decode_path(path: str) -> str:
+    decoded = path
+    for _ in range(5):
+        nxt = unquote(decoded)
+        if nxt == decoded:
+            break
+        decoded = nxt
+    return decoded
+
+
+def _unsafe_path(path: str) -> bool:
+    if "\\" in path or "\x00" in path:
+        return True
+    return any(part in {".", ".."} for part in path.split("/"))
+
+
+def _etag_matches(header: str | None, etag: str) -> bool:
+    if not header:
+        return False
+    opaque = etag.strip().strip('"')
+    for part in header.split(","):
+        token = part.strip()
+        if token == "*":
+            return True
+        if token.startswith("W/"):
+            token = token[2:].strip()
+        if token.strip('"') == opaque:
+            return True
+    return False
 
 
 class HearthHandler(BaseHTTPRequestHandler):
@@ -28,22 +91,37 @@ class HearthHandler(BaseHTTPRequestHandler):
         self._dispatch()
 
     def _dispatch(self) -> None:
-        parsed = urlparse(self.path)
-        path = parsed.path
+        path = _decode_path(urlparse(self.path).path)
         try:
-            if path.startswith("/api/"):
+            if _unsafe_path(path):
+                if path.startswith("/api/") or path == "/api":
+                    raise HearthError("bad_path", "That action does not exist.")
+                self._send(404, {"error": {"code": "missing", "message": "Not found."}})
+                return
+            if path.startswith("/api/") or path == "/api":
                 self._api(path)
             else:
                 self._static(path)
         except HearthError as exc:
             self.hearth.conn.rollback()
-            self._send(400 if exc.code not in {"portion_taken", "pinned"} else 409, {"error": {"code": exc.code, "message": exc.message}})
+            self._send(_status_for(exc.code), {"error": {"code": exc.code, "message": exc.message}})
         except Exception as exc:  # noqa: BLE001 — local app, surface the message
             self.hearth.conn.rollback()
             self._send(500, {"error": {"code": "server", "message": str(exc)}})
 
+    def _require_token(self, value: str) -> str:
+        if not _TOKEN.fullmatch(value) or ".." in value or "/" in value or "\\" in value:
+            raise HearthError("bad_path", "That action does not exist.")
+        return value
+
     def _body(self, limit: int = MAX_JSON) -> bytes:
-        length = int(self.headers.get("Content-Length") or 0)
+        raw_length = self.headers.get("Content-Length") or "0"
+        try:
+            length = int(raw_length)
+        except ValueError as exc:
+            raise HearthError("bad_json", "The request was not valid JSON.") from exc
+        if length < 0:
+            raise HearthError("bad_json", "The request was not valid JSON.")
         if length > limit:
             raise HearthError("too_large", "That upload is too large.")
         return self.rfile.read(length) if length else b""
@@ -60,7 +138,15 @@ class HearthHandler(BaseHTTPRequestHandler):
             raise HearthError("bad_json", "The request must be a JSON object.")
         return data
 
-    def _send(self, status: int, payload, content_type: str = "application/json; charset=utf-8") -> None:
+    def _send(
+        self,
+        status: int,
+        payload,
+        content_type: str = "application/json; charset=utf-8",
+        *,
+        cache_control: str = "no-store",
+        etag: str | None = None,
+    ) -> None:
         if isinstance(payload, (dict, list)):
             data = json.dumps(payload).encode("utf-8")
         elif isinstance(payload, str):
@@ -70,15 +156,20 @@ class HearthHandler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(data)))
-        self.send_header("Cache-Control", "no-store")
+        self.send_header("Cache-Control", cache_control)
+        if etag:
+            self.send_header("ETag", etag)
         self.end_headers()
-        self.wfile.write(data)
+        if status != 304:
+            self.wfile.write(data)
 
     def _api(self, path: str) -> None:
         hearth = self.hearth
         parts = [part for part in path.split("/") if part]
         # ["api", ...]
         tail = parts[1:]
+        for part in tail:
+            self._require_token(part)
         if self.command == "GET" and tail == ["state"]:
             self._send(200, hearth.state())
             return
@@ -93,6 +184,7 @@ class HearthHandler(BaseHTTPRequestHandler):
             self.send_header("Content-Type", "application/octet-stream")
             self.send_header("Content-Disposition", 'attachment; filename="chow-chart-backup.sqlite"')
             self.send_header("Content-Length", str(len(data)))
+            self.send_header("Cache-Control", "no-store")
             self.end_headers()
             self.wfile.write(data)
             return
@@ -184,8 +276,11 @@ class HearthHandler(BaseHTTPRequestHandler):
 
     def _static(self, path: str) -> None:
         rel = "index.html" if path in {"", "/"} else path.lstrip("/")
-        target = (WEB / rel).resolve()
-        if WEB.resolve() not in target.parents and target != WEB.resolve():
+        root = WEB.resolve()
+        target = (root / rel).resolve()
+        try:
+            target.relative_to(root)
+        except ValueError:
             self._send(404, {"error": {"code": "missing", "message": "Not found."}})
             return
         if not target.is_file():
@@ -195,6 +290,15 @@ class HearthHandler(BaseHTTPRequestHandler):
         mime = mimetypes.guess_type(target.name)[0] or "application/octet-stream"
         if target.suffix == ".woff2":
             mime = "font/woff2"
+        if target.suffix.lower() in _ASSET_SUFFIXES:
+            stat = target.stat()
+            etag = f'"{stat.st_size:x}-{stat.st_mtime_ns:x}"'
+            cache = "public, max-age=86400"
+            if _etag_matches(self.headers.get("If-None-Match"), etag):
+                self._send(304, b"", mime, cache_control=cache, etag=etag)
+                return
+            self._send(200, data, mime, cache_control=cache, etag=etag)
+            return
         self._send(200, data, mime)
 
 
