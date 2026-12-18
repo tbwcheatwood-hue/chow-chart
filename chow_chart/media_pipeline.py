@@ -910,6 +910,9 @@ class MediaEngine:
     def _connect(self) -> sqlite3.Connection:
         conn = sqlite3.connect(self.db_path, timeout=15.0)
         conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA journal_mode = WAL")
+        conn.execute("PRAGMA synchronous = NORMAL")
+        conn.execute("PRAGMA foreign_keys = ON")
         conn.execute("PRAGMA busy_timeout = 5000")
         return conn
 
@@ -1236,7 +1239,7 @@ def _build_parser() -> argparse.ArgumentParser:
         prog="python -m chow_chart.media_pipeline",
         description="Fill missing C.H.O.W. Chart recipe photos from local ComfyUI or open-license sources.",
     )
-    parser.add_argument("--home", default=str(DEFAULT_HOME), help="Profile folder (default ~/.local/share/chow-chart).")
+    parser.add_argument("--home", "--data-dir", dest="home", default=str(DEFAULT_HOME), help="Profile folder (default ~/.local/share/chow-chart).")
     parser.add_argument("--db", default=None, help="SQLite database path (default <home>/chow-chart.db).")
     parser.add_argument("--provider", choices=("auto", "comfyui", "open"), default="auto", help="Image provider (default auto).")
     parser.add_argument("--comfy-url", default=os.environ.get("CHOW_COMFYUI_URL") or DEFAULT_COMFY_URL, help="ComfyUI base URL.")

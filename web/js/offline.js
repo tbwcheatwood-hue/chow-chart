@@ -301,12 +301,53 @@ async function renderPanel() {
   list.replaceChildren(...rows);
 }
 
+let pendingOfflineState = null;
+let pendingStateTimer = null;
+
+function interactionBusy() {
+  if (document.body.classList.contains("cook-mode-open")) return true;
+  if (document.body.classList.contains("drawer-open")) return true;
+  if (document.querySelector(".phone-qr-backdrop, #cook-mode-overlay")) return true;
+  const active = document.activeElement;
+  if (active && active.matches) {
+    const tag = active.tagName ? active.tagName.toLowerCase() : "";
+    if ((tag === "textarea" || tag === "select") && !active.disabled) return true;
+    if (tag === "input" && !active.disabled && !["checkbox", "radio", "file", "button", "submit"].includes((active.type || "text").toLowerCase())) return true;
+  }
+  return false;
+}
+
+function applyOfflineState(data) {
+  if (!data || !(data.state || data.today_view || data.version)) return;
+  if (interactionBusy()) {
+    pendingOfflineState = data;
+    if (!pendingStateTimer) {
+      pendingStateTimer = window.setInterval(() => {
+        if (!pendingOfflineState) {
+          window.clearInterval(pendingStateTimer);
+          pendingStateTimer = null;
+          return;
+        }
+        if (interactionBusy()) return;
+        const next = pendingOfflineState;
+        pendingOfflineState = null;
+        window.clearInterval(pendingStateTimer);
+        pendingStateTimer = null;
+        takeState(next);
+      }, 900);
+    }
+    return;
+  }
+  pendingOfflineState = null;
+  takeState(data);
+}
+
 async function refreshState() {
   try {
     const response = await originalFetch("/api/state", { headers: { Accept: "application/json" }, cache: "no-store" });
     if (!response.ok) return;
     const data = await response.json();
-    if (data && (data.state || data.today_view || data.version)) takeState(data);
+    applyOfflineState(data);
   } catch (error) {
     /* The queue stays intact; the next reconnect or reload will refresh. */
   }
@@ -383,7 +424,7 @@ async function replay() {
       }
       await removeItem(item.id);
       changedDuringReplay = true;
-      if (data && (data.state || data.today_view || data.version)) takeState(data);
+      applyOfflineState(data);
     }
   } finally {
     replaying = false;

@@ -13,6 +13,7 @@ import json
 import math
 import re
 import sqlite3
+import sys
 from datetime import date, timedelta
 from functools import lru_cache
 from pathlib import Path
@@ -33,6 +34,7 @@ CREATE TABLE IF NOT EXISTS ingredient_price_overrides (
 _REF_CANDIDATES = (
     lambda: Path(__file__).resolve().parents[1] / "data" / "ingredient_ref.json",
     lambda: Path(__file__).resolve().parent / "data" / "ingredient_ref.json",
+    lambda: Path(sys.prefix) / "share" / "chow-chart" / "data" / "ingredient_ref.json",
 )
 
 _TOKEN = re.compile(r"[a-z0-9]+")

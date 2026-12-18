@@ -105,7 +105,7 @@ def admit(handler) -> bool:
     if path == "/api/auth" and handler.command == "POST":
         _post_auth(handler, pin)
         return False
-    if pin and _is_api(path) and not _cookie_matches(handler, pin):
+    if pin and (_is_api(path) or path.startswith("/media/")) and not _cookie_matches(handler, pin):
         _unauthorized(handler)
         return False
     return True

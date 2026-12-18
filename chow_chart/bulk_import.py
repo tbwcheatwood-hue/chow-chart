@@ -79,7 +79,7 @@ _AISLE_PATTERNS = (
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import recipes into a C.H.O.W. Chart profile.")
     parser.add_argument("file", type=Path, help="JSON, JSONL, JSON-LD, or CSV")
-    parser.add_argument("--home", type=Path, required=True, help="Profile directory")
+    parser.add_argument("--home", "--data-dir", dest="home", type=Path, required=True, help="Profile directory")
     parser.add_argument("--progress", action="store_true", help="Print a count after each committed chunk")
     args = parser.parse_args(argv)
 
