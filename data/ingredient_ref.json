@@ -1,0 +1,5374 @@
+{
+ "active dry yeast": {
+  "category": "baking",
+  "kcal_per_100g": 325,
+  "protein_g": 40,
+  "carbs_g": 41,
+  "fat_g": 8,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 3.1,
+  "grams_per_count": {
+   "tsp": 3.1,
+   "packet": 7
+  },
+  "aliases": [
+   "yeast",
+   "instant yeast"
+  ]
+ },
+ "agave syrup": {
+  "category": "sweetener",
+  "kcal_per_100g": 310,
+  "protein_g": 0,
+  "carbs_g": 76,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 21,
+  "grams_per_count": {
+   "tbsp": 21
+  }
+ },
+ "aioli": {
+  "category": "condiment",
+  "kcal_per_100g": 680,
+  "protein_g": 1,
+  "carbs_g": 1,
+  "fat_g": 75,
+  "unit": "tbsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 14,
+  "grams_per_count": {
+   "tbsp": 14
+  }
+ },
+ "alfredo sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 150,
+  "protein_g": 3,
+  "carbs_g": 7,
+  "fat_g": 13,
+  "unit": "cup",
+  "usd_per_unit": 1.3,
+  "grams_per_cup": 245
+ },
+ "all-purpose flour": {
+  "category": "baking",
+  "kcal_per_100g": 364,
+  "protein_g": 10,
+  "carbs_g": 76,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.25,
+  "grams_per_cup": 125,
+  "aliases": [
+   "flour",
+   "plain flour",
+   "white flour"
+  ]
+ },
+ "almond butter": {
+  "category": "condiment",
+  "kcal_per_100g": 614,
+  "protein_g": 21,
+  "carbs_g": 19,
+  "fat_g": 56,
+  "unit": "tbsp",
+  "usd_per_unit": 0.28,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16
+  }
+ },
+ "almond flour": {
+  "category": "baking",
+  "kcal_per_100g": 571,
+  "protein_g": 21,
+  "carbs_g": 21,
+  "fat_g": 50,
+  "unit": "cup",
+  "usd_per_unit": 1.6,
+  "grams_per_cup": 96
+ },
+ "almond milk": {
+  "category": "dairy",
+  "kcal_per_100g": 17,
+  "protein_g": 1,
+  "carbs_g": 1,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 240,
+  "grams_per_ml": 1.0
+ },
+ "almonds": {
+  "category": "nut",
+  "kcal_per_100g": 579,
+  "protein_g": 21,
+  "carbs_g": 22,
+  "fat_g": 50,
+  "unit": "100g",
+  "usd_per_unit": 1.45,
+  "grams_per_unit": 1.2,
+  "grams_per_cup": 143,
+  "grams_per_count": {
+   "each": 1.2,
+   "cup": 143
+  },
+  "aliases": [
+   "almond"
+  ]
+ },
+ "amaranth": {
+  "category": "grain",
+  "kcal_per_100g": 371,
+  "protein_g": 14,
+  "carbs_g": 65,
+  "fat_g": 7,
+  "unit": "cup",
+  "usd_per_unit": 0.95,
+  "grams_per_cup": 193
+ },
+ "anchovies": {
+  "category": "meat",
+  "kcal_per_100g": 210,
+  "protein_g": 29,
+  "carbs_g": 0,
+  "fat_g": 10,
+  "unit": "100g",
+  "usd_per_unit": 2.6,
+  "grams_per_count": {
+   "can": 45
+  },
+  "aliases": [
+   "anchovy fillets"
+  ]
+ },
+ "apple": {
+  "category": "produce",
+  "kcal_per_100g": 52,
+  "protein_g": 0,
+  "carbs_g": 14,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.7,
+  "grams_per_unit": 182,
+  "grams_per_cup": 125,
+  "grams_per_count": {
+   "each": 182
+  },
+  "aliases": [
+   "apples"
+  ]
+ },
+ "apple cider vinegar": {
+  "category": "condiment",
+  "kcal_per_100g": 22,
+  "protein_g": 0,
+  "carbs_g": 1,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15
+  }
+ },
+ "apricot": {
+  "category": "produce",
+  "kcal_per_100g": 48,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.55,
+  "grams_per_unit": 35,
+  "grams_per_count": {
+   "each": 35
+  }
+ },
+ "arrowroot starch": {
+  "category": "baking",
+  "kcal_per_100g": 357,
+  "protein_g": 0,
+  "carbs_g": 88,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 8,
+  "grams_per_count": {
+   "tbsp": 8
+  }
+ },
+ "artichoke hearts": {
+  "category": "canned",
+  "kcal_per_100g": 47,
+  "protein_g": 3,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_count": {
+   "can": 240
+  }
+ },
+ "arugula": {
+  "category": "produce",
+  "kcal_per_100g": 25,
+  "protein_g": 3,
+  "carbs_g": 4,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 20,
+  "aliases": [
+   "rocket"
+  ]
+ },
+ "asparagus": {
+  "category": "produce",
+  "kcal_per_100g": 20,
+  "protein_g": 2,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 134
+ },
+ "avocado": {
+  "category": "produce",
+  "kcal_per_100g": 160,
+  "protein_g": 2,
+  "carbs_g": 9,
+  "fat_g": 15,
+  "unit": "each",
+  "usd_per_unit": 1.25,
+  "grams_per_unit": 150,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "each": 150
+  },
+  "aliases": [
+   "avocados"
+  ]
+ },
+ "avocado oil": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.28,
+  "grams_per_unit": 13.5,
+  "grams_per_count": {
+   "tbsp": 13.5
+  }
+ },
+ "baby spinach": {
+  "category": "produce",
+  "kcal_per_100g": 23,
+  "protein_g": 3,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 30,
+  "grams_per_count": {
+   "bag": 140,
+   "cup": 30
+  },
+  "aliases": [
+   "spinach",
+   "fresh spinach"
+  ]
+ },
+ "bacon": {
+  "category": "meat",
+  "kcal_per_100g": 541,
+  "protein_g": 37,
+  "carbs_g": 1,
+  "fat_g": 42,
+  "unit": "100g",
+  "usd_per_unit": 1.4,
+  "grams_per_count": {
+   "slice": 16,
+   "each": 16
+  },
+  "aliases": [
+   "streaky bacon"
+  ]
+ },
+ "bagels": {
+  "category": "bakery",
+  "kcal_per_100g": 250,
+  "protein_g": 10,
+  "carbs_g": 49,
+  "fat_g": 1,
+  "unit": "each",
+  "usd_per_unit": 0.65,
+  "grams_per_unit": 98,
+  "grams_per_count": {
+   "each": 98
+  },
+  "aliases": [
+   "bagel"
+  ]
+ },
+ "baking powder": {
+  "category": "baking",
+  "kcal_per_100g": 53,
+  "protein_g": 0,
+  "carbs_g": 28,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.04,
+  "grams_per_unit": 4,
+  "grams_per_count": {
+   "tsp": 4,
+   "tbsp": 12
+  }
+ },
+ "baking soda": {
+  "category": "baking",
+  "kcal_per_100g": 0,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.02,
+  "grams_per_unit": 4.6,
+  "grams_per_count": {
+   "tsp": 4.6,
+   "tbsp": 14
+  }
+ },
+ "balsamic glaze": {
+  "category": "condiment",
+  "kcal_per_100g": 270,
+  "protein_g": 1,
+  "carbs_g": 67,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 18,
+  "grams_per_count": {
+   "tbsp": 18
+  }
+ },
+ "balsamic vinegar": {
+  "category": "condiment",
+  "kcal_per_100g": 88,
+  "protein_g": 1,
+  "carbs_g": 17,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 16,
+  "grams_per_ml": 1.05,
+  "grams_per_count": {
+   "tbsp": 16,
+   "cup": 255
+  }
+ },
+ "bamboo shoots": {
+  "category": "canned",
+  "kcal_per_100g": 27,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 140,
+  "grams_per_count": {
+   "can": 225
+  }
+ },
+ "banana": {
+  "category": "produce",
+  "kcal_per_100g": 89,
+  "protein_g": 1,
+  "carbs_g": 23,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 118,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "each": 118
+  },
+  "aliases": [
+   "bananas"
+  ]
+ },
+ "barbecue sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 172,
+  "protein_g": 1,
+  "carbs_g": 42,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 18,
+  "grams_per_count": {
+   "tbsp": 18,
+   "cup": 290
+  },
+  "aliases": [
+   "bbq sauce"
+  ]
+ },
+ "barley": {
+  "category": "grain",
+  "kcal_per_100g": 354,
+  "protein_g": 12,
+  "carbs_g": 73,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 157
+ },
+ "basil pesto sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 322,
+  "protein_g": 5,
+  "carbs_g": 6,
+  "fat_g": 30,
+  "unit": "cup",
+  "usd_per_unit": 4.5,
+  "grams_per_cup": 240
+ },
+ "bay leaves": {
+  "category": "spice",
+  "kcal_per_100g": 313,
+  "protein_g": 8,
+  "carbs_g": 75,
+  "fat_g": 8,
+  "unit": "each",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "each": 1,
+   "leaf": 1
+  }
+ },
+ "bean sprouts": {
+  "category": "produce",
+  "kcal_per_100g": 30,
+  "protein_g": 3,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.3,
+  "grams_per_cup": 104,
+  "aliases": [
+   "mung bean sprouts"
+  ]
+ },
+ "beef brisket": {
+  "category": "meat",
+  "kcal_per_100g": 200,
+  "protein_g": 22,
+  "carbs_g": 0,
+  "fat_g": 12,
+  "unit": "100g",
+  "usd_per_unit": 1.35
+ },
+ "beef chuck": {
+  "category": "meat",
+  "kcal_per_100g": 217,
+  "protein_g": 19,
+  "carbs_g": 0,
+  "fat_g": 15,
+  "unit": "100g",
+  "usd_per_unit": 1.2
+ },
+ "beef stock": {
+  "category": "canned",
+  "kcal_per_100g": 7,
+  "protein_g": 1,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 240,
+  "grams_per_ml": 1.0
+ },
+ "beef strips": {
+  "category": "meat",
+  "kcal_per_100g": 192,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 10,
+  "unit": "100g",
+  "usd_per_unit": 1.6,
+  "grams_per_cup": 190,
+  "aliases": [
+   "stew beef",
+   "beef steak strips",
+   "sirloin strips"
+  ]
+ },
+ "beets": {
+  "category": "produce",
+  "kcal_per_100g": 43,
+  "protein_g": 2,
+  "carbs_g": 10,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 82,
+  "grams_per_cup": 136,
+  "aliases": [
+   "beetroot",
+   "beet"
+  ]
+ },
+ "bell pepper": {
+  "category": "produce",
+  "kcal_per_100g": 26,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.85,
+  "grams_per_unit": 120,
+  "grams_per_cup": 149,
+  "grams_per_count": {
+   "each": 120
+  },
+  "aliases": [
+   "red bell pepper",
+   "yellow bell pepper",
+   "green bell pepper",
+   "capsicum"
+  ]
+ },
+ "black beans": {
+  "category": "legume",
+  "kcal_per_100g": 132,
+  "protein_g": 9,
+  "carbs_g": 24,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 172,
+  "grams_per_count": {
+   "can": 240
+  }
+ },
+ "black olives": {
+  "category": "canned",
+  "kcal_per_100g": 115,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 10,
+  "unit": "100g",
+  "usd_per_unit": 0.75,
+  "grams_per_count": {
+   "can": 140,
+   "cup": 135
+  }
+ },
+ "black pepper": {
+  "category": "spice",
+  "kcal_per_100g": 251,
+  "protein_g": 10,
+  "carbs_g": 64,
+  "fat_g": 3,
+  "unit": "tsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 2.3,
+  "grams_per_count": {
+   "tsp": 2.3,
+   "tbsp": 7,
+   "pinch": 0.2
+  },
+  "aliases": [
+   "pepper",
+   "ground black pepper"
+  ]
+ },
+ "black-eyed peas": {
+  "category": "legume",
+  "kcal_per_100g": 116,
+  "protein_g": 8,
+  "carbs_g": 21,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 172
+ },
+ "blackberries": {
+  "category": "produce",
+  "kcal_per_100g": 43,
+  "protein_g": 1,
+  "carbs_g": 10,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 1.0,
+  "grams_per_cup": 144
+ },
+ "blueberries": {
+  "category": "produce",
+  "kcal_per_100g": 57,
+  "protein_g": 1,
+  "carbs_g": 14,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 148,
+  "aliases": [
+   "blueberry"
+  ]
+ },
+ "bok choy": {
+  "category": "produce",
+  "kcal_per_100g": 13,
+  "protein_g": 2,
+  "carbs_g": 2,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.38,
+  "grams_per_unit": 250,
+  "grams_per_cup": 70,
+  "grams_per_count": {
+   "head": 250,
+   "each": 250
+  },
+  "aliases": [
+   "pak choi",
+   "baby bok choy"
+  ]
+ },
+ "brazil nuts": {
+  "category": "nut",
+  "kcal_per_100g": 659,
+  "protein_g": 14,
+  "carbs_g": 12,
+  "fat_g": 67,
+  "unit": "100g",
+  "usd_per_unit": 2.2,
+  "grams_per_cup": 133
+ },
+ "bread crumbs": {
+  "category": "bakery",
+  "kcal_per_100g": 395,
+  "protein_g": 13,
+  "carbs_g": 72,
+  "fat_g": 5,
+  "unit": "cup",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 108,
+  "aliases": [
+   "panko",
+   "panko breadcrumbs",
+   "breadcrumbs"
+  ]
+ },
+ "breadsticks": {
+  "category": "bakery",
+  "kcal_per_100g": 412,
+  "protein_g": 12,
+  "carbs_g": 68,
+  "fat_g": 10,
+  "unit": "each",
+  "usd_per_unit": 0.15,
+  "grams_per_unit": 5,
+  "grams_per_count": {
+   "each": 5
+  }
+ },
+ "broccoli": {
+  "category": "produce",
+  "kcal_per_100g": 34,
+  "protein_g": 3,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.28,
+  "grams_per_unit": 400,
+  "grams_per_cup": 91,
+  "grams_per_count": {
+   "head": 400,
+   "each": 400
+  },
+  "aliases": [
+   "broccoli florets"
+  ]
+ },
+ "brown rice": {
+  "category": "grain",
+  "kcal_per_100g": 370,
+  "protein_g": 8,
+  "carbs_g": 77,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 195
+ },
+ "brown sugar": {
+  "category": "sweetener",
+  "kcal_per_100g": 380,
+  "protein_g": 0,
+  "carbs_g": 98,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.04,
+  "grams_per_unit": 13.8,
+  "grams_per_cup": 220,
+  "grams_per_count": {
+   "tbsp": 13.8,
+   "cup": 220
+  },
+  "aliases": [
+   "light brown sugar",
+   "dark brown sugar"
+  ]
+ },
+ "brussels sprouts": {
+  "category": "produce",
+  "kcal_per_100g": 43,
+  "protein_g": 3,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 88
+ },
+ "buckwheat": {
+  "category": "grain",
+  "kcal_per_100g": 343,
+  "protein_g": 13,
+  "carbs_g": 72,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 170
+ },
+ "bulgur wheat": {
+  "category": "grain",
+  "kcal_per_100g": 342,
+  "protein_g": 12,
+  "carbs_g": 76,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 182,
+  "aliases": [
+   "bulgur"
+  ]
+ },
+ "burger buns": {
+  "category": "bakery",
+  "kcal_per_100g": 279,
+  "protein_g": 9,
+  "carbs_g": 50,
+  "fat_g": 4,
+  "unit": "each",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 60,
+  "grams_per_count": {
+   "each": 60
+  },
+  "aliases": [
+   "buns",
+   "rolls",
+   "hamburger buns"
+  ]
+ },
+ "butter": {
+  "category": "dairy",
+  "kcal_per_100g": 717,
+  "protein_g": 1,
+  "carbs_g": 0,
+  "fat_g": 81,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 14,
+  "grams_per_cup": 227,
+  "grams_per_count": {
+   "tbsp": 14,
+   "stick": 113,
+   "cup": 227
+  },
+  "aliases": [
+   "unsalted butter",
+   "salted butter"
+  ]
+ },
+ "buttermilk": {
+  "category": "dairy",
+  "kcal_per_100g": 40,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03
+ },
+ "butternut squash": {
+  "category": "produce",
+  "kcal_per_100g": 45,
+  "protein_g": 1,
+  "carbs_g": 12,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 1000,
+  "grams_per_cup": 140,
+  "grams_per_count": {
+   "each": 1000
+  }
+ },
+ "canned tuna in oil": {
+  "category": "meat",
+  "kcal_per_100g": 198,
+  "protein_g": 25,
+  "carbs_g": 0,
+  "fat_g": 11,
+  "unit": "100g",
+  "usd_per_unit": 1.5,
+  "grams_per_count": {
+   "can": 142
+  }
+ },
+ "capers": {
+  "category": "condiment",
+  "kcal_per_100g": 23,
+  "protein_g": 2,
+  "carbs_g": 5,
+  "fat_g": 1,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 8,
+  "grams_per_count": {
+   "tbsp": 8
+  }
+ },
+ "carrots": {
+  "category": "produce",
+  "kcal_per_100g": 41,
+  "protein_g": 1,
+  "carbs_g": 10,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 65,
+  "grams_per_cup": 110,
+  "grams_per_count": {
+   "each": 65
+  },
+  "aliases": [
+   "carrot"
+  ]
+ },
+ "cashew cream": {
+  "category": "dairy",
+  "kcal_per_100g": 130,
+  "protein_g": 4,
+  "carbs_g": 7,
+  "fat_g": 10,
+  "unit": "cup",
+  "usd_per_unit": 1.6,
+  "grams_per_cup": 240
+ },
+ "cashews": {
+  "category": "nut",
+  "kcal_per_100g": 553,
+  "protein_g": 18,
+  "carbs_g": 30,
+  "fat_g": 44,
+  "unit": "100g",
+  "usd_per_unit": 1.55,
+  "grams_per_cup": 137,
+  "grams_per_count": {
+   "cup": 137
+  }
+ },
+ "cauliflower": {
+  "category": "produce",
+  "kcal_per_100g": 25,
+  "protein_g": 2,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 600,
+  "grams_per_cup": 107,
+  "grams_per_count": {
+   "head": 600,
+   "each": 600
+  }
+ },
+ "cayenne pepper": {
+  "category": "spice",
+  "kcal_per_100g": 318,
+  "protein_g": 12,
+  "carbs_g": 57,
+  "fat_g": 17,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 1.8,
+  "grams_per_count": {
+   "tsp": 1.8
+  },
+  "aliases": [
+   "cayenne"
+  ]
+ },
+ "celeriac": {
+  "category": "produce",
+  "kcal_per_100g": 42,
+  "protein_g": 2,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 600
+ },
+ "celery": {
+  "category": "produce",
+  "kcal_per_100g": 16,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 40,
+  "grams_per_cup": 101,
+  "grams_per_count": {
+   "each": 40,
+   "stalk": 40
+  },
+  "aliases": [
+   "celery stalk",
+   "celery stalks"
+  ]
+ },
+ "cheddar": {
+  "category": "dairy",
+  "kcal_per_100g": 404,
+  "protein_g": 25,
+  "carbs_g": 1,
+  "fat_g": 33,
+  "unit": "100g",
+  "usd_per_unit": 1.0,
+  "grams_per_cup": 113,
+  "grams_per_count": {
+   "slice": 28
+  }
+ },
+ "cherries": {
+  "category": "produce",
+  "kcal_per_100g": 63,
+  "protein_g": 1,
+  "carbs_g": 16,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.8,
+  "grams_per_cup": 154
+ },
+ "cherry tomatoes": {
+  "category": "produce",
+  "kcal_per_100g": 18,
+  "protein_g": 1,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.5,
+  "grams_per_unit": 12,
+  "grams_per_cup": 149,
+  "grams_per_count": {
+   "each": 12,
+   "cup": 149
+  }
+ },
+ "chia seeds": {
+  "category": "seed",
+  "kcal_per_100g": 486,
+  "protein_g": 17,
+  "carbs_g": 42,
+  "fat_g": 31,
+  "unit": "tbsp",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 12,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "tbsp": 12,
+   "tsp": 4,
+   "cup": 150
+  },
+  "aliases": [
+   "chia"
+  ]
+ },
+ "chicken breast": {
+  "category": "meat",
+  "kcal_per_100g": 165,
+  "protein_g": 31,
+  "carbs_g": 0,
+  "fat_g": 4,
+  "unit": "100g",
+  "usd_per_unit": 0.95,
+  "grams_per_unit": 174,
+  "grams_per_count": {
+   "each": 174
+  },
+  "aliases": [
+   "chicken breasts",
+   "chicken breast fillets"
+  ]
+ },
+ "chicken drumsticks": {
+  "category": "meat",
+  "kcal_per_100g": 161,
+  "protein_g": 19,
+  "carbs_g": 0,
+  "fat_g": 9,
+  "unit": "each",
+  "usd_per_unit": 0.85,
+  "grams_per_unit": 110,
+  "grams_per_count": {
+   "each": 110
+  },
+  "aliases": [
+   "drumsticks",
+   "chicken drumstick"
+  ]
+ },
+ "chicken stock": {
+  "category": "canned",
+  "kcal_per_100g": 6,
+  "protein_g": 1,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 240,
+  "grams_per_ml": 1.0,
+  "grams_per_count": {
+   "can": 400,
+   "cup": 240
+  },
+  "aliases": [
+   "chicken broth"
+  ]
+ },
+ "chicken thighs": {
+  "category": "meat",
+  "kcal_per_100g": 209,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 11,
+  "unit": "100g",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 110,
+  "grams_per_count": {
+   "each": 110
+  },
+  "aliases": [
+   "chicken thigh",
+   "boneless chicken thighs",
+   "chicken thigh fillets"
+  ]
+ },
+ "chicken wings": {
+  "category": "meat",
+  "kcal_per_100g": 203,
+  "protein_g": 20,
+  "carbs_g": 0,
+  "fat_g": 13,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_count": {
+   "each": 45
+  }
+ },
+ "chickpea flour": {
+  "category": "baking",
+  "kcal_per_100g": 387,
+  "protein_g": 22,
+  "carbs_g": 58,
+  "fat_g": 7,
+  "unit": "cup",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 92,
+  "aliases": [
+   "gram flour",
+   "besan"
+  ]
+ },
+ "chickpeas": {
+  "category": "legume",
+  "kcal_per_100g": 164,
+  "protein_g": 9,
+  "carbs_g": 27,
+  "fat_g": 3,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 164,
+  "grams_per_count": {
+   "can": 240
+  },
+  "aliases": [
+   "garbanzo beans",
+   "chickpea"
+  ]
+ },
+ "chili pepper": {
+  "category": "produce",
+  "kcal_per_100g": 40,
+  "protein_g": 2,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "each": 20
+  },
+  "aliases": [
+   "jalapeno",
+   "jalapeño",
+   "green chili",
+   "red chili"
+  ]
+ },
+ "chili powder": {
+  "category": "spice",
+  "kcal_per_100g": 282,
+  "protein_g": 13,
+  "carbs_g": 50,
+  "fat_g": 14,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 2.7,
+  "grams_per_cup": 128,
+  "grams_per_count": {
+   "tsp": 2.7,
+   "tbsp": 8
+  }
+ },
+ "chocolate chips": {
+  "category": "sweetener",
+  "kcal_per_100g": 480,
+  "protein_g": 5,
+  "carbs_g": 63,
+  "fat_g": 24,
+  "unit": "cup",
+  "usd_per_unit": 1.4,
+  "grams_per_cup": 170,
+  "grams_per_count": {
+   "cup": 170
+  }
+ },
+ "chorizo": {
+  "category": "meat",
+  "kcal_per_100g": 455,
+  "protein_g": 24,
+  "carbs_g": 2,
+  "fat_g": 38,
+  "unit": "100g",
+  "usd_per_unit": 1.4
+ },
+ "ciabatta": {
+  "category": "bakery",
+  "kcal_per_100g": 271,
+  "protein_g": 9,
+  "carbs_g": 52,
+  "fat_g": 2,
+  "unit": "slice",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 50,
+  "grams_per_count": {
+   "slice": 50,
+   "roll": 80
+  }
+ },
+ "cocoa powder": {
+  "category": "baking",
+  "kcal_per_100g": 228,
+  "protein_g": 20,
+  "carbs_g": 58,
+  "fat_g": 14,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 5,
+  "grams_per_cup": 86,
+  "grams_per_count": {
+   "tbsp": 5,
+   "tsp": 1.7,
+   "cup": 86
+  },
+  "aliases": [
+   "unsweetened cocoa",
+   "cacao powder"
+  ]
+ },
+ "coconut aminos": {
+  "category": "condiment",
+  "kcal_per_100g": 73,
+  "protein_g": 1,
+  "carbs_g": 17,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16
+  }
+ },
+ "coconut cream": {
+  "category": "canned",
+  "kcal_per_100g": 330,
+  "protein_g": 2,
+  "carbs_g": 8,
+  "fat_g": 34,
+  "unit": "cup",
+  "usd_per_unit": 1.35,
+  "grams_per_cup": 240,
+  "grams_per_count": {
+   "can": 400
+  }
+ },
+ "coconut flakes": {
+  "category": "nut",
+  "kcal_per_100g": 660,
+  "protein_g": 7,
+  "carbs_g": 24,
+  "fat_g": 64,
+  "unit": "cup",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 93,
+  "grams_per_count": {
+   "cup": 93
+  }
+ },
+ "coconut flour": {
+  "category": "baking",
+  "kcal_per_100g": 443,
+  "protein_g": 18,
+  "carbs_g": 60,
+  "fat_g": 15,
+  "unit": "cup",
+  "usd_per_unit": 1.2,
+  "grams_per_cup": 112
+ },
+ "coconut milk": {
+  "category": "canned",
+  "kcal_per_100g": 197,
+  "protein_g": 2,
+  "carbs_g": 3,
+  "fat_g": 21,
+  "unit": "ml",
+  "usd_per_unit": 0.012,
+  "grams_per_unit": 400,
+  "grams_per_count": {
+   "can": 400
+  },
+  "aliases": [
+   "coconut milk can",
+   "full-fat coconut milk"
+  ]
+ },
+ "coconut oil": {
+  "category": "fat",
+  "kcal_per_100g": 862,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 13.5,
+  "grams_per_cup": 218,
+  "grams_per_count": {
+   "tbsp": 13.5,
+   "cup": 218
+  }
+ },
+ "coconut yogurt": {
+  "category": "dairy",
+  "kcal_per_100g": 95,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 5,
+  "unit": "cup",
+  "usd_per_unit": 1.2,
+  "grams_per_cup": 245
+ },
+ "collard greens": {
+  "category": "produce",
+  "kcal_per_100g": 32,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 36
+ },
+ "condensed milk": {
+  "category": "dairy",
+  "kcal_per_100g": 321,
+  "protein_g": 8,
+  "carbs_g": 54,
+  "fat_g": 9,
+  "unit": "cup",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 306
+ },
+ "corn kernels": {
+  "category": "frozen",
+  "kcal_per_100g": 86,
+  "protein_g": 3,
+  "carbs_g": 19,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.2,
+  "grams_per_cup": 164,
+  "aliases": [
+   "sweetcorn",
+   "corn",
+   "frozen corn"
+  ]
+ },
+ "corn tortillas": {
+  "category": "bakery",
+  "kcal_per_100g": 218,
+  "protein_g": 6,
+  "carbs_g": 45,
+  "fat_g": 3,
+  "unit": "each",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 30,
+  "grams_per_count": {
+   "each": 30,
+   "tortilla": 30
+  },
+  "aliases": [
+   "tortillas",
+   "corn tortilla"
+  ]
+ },
+ "cornstarch": {
+  "category": "baking",
+  "kcal_per_100g": 381,
+  "protein_g": 0,
+  "carbs_g": 91,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.05,
+  "grams_per_unit": 8,
+  "grams_per_cup": 128,
+  "grams_per_count": {
+   "tbsp": 8,
+   "tsp": 2.7,
+   "cup": 128
+  },
+  "aliases": [
+   "corn starch",
+   "cornflour"
+  ]
+ },
+ "cottage cheese": {
+  "category": "dairy",
+  "kcal_per_100g": 98,
+  "protein_g": 11,
+  "carbs_g": 3,
+  "fat_g": 4,
+  "unit": "cup",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 226
+ },
+ "couscous": {
+  "category": "grain",
+  "kcal_per_100g": 376,
+  "protein_g": 13,
+  "carbs_g": 77,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 173
+ },
+ "crab meat": {
+  "category": "meat",
+  "kcal_per_100g": 97,
+  "protein_g": 19,
+  "carbs_g": 0,
+  "fat_g": 2,
+  "unit": "100g",
+  "usd_per_unit": 3.8
+ },
+ "crackers": {
+  "category": "bakery",
+  "kcal_per_100g": 455,
+  "protein_g": 9,
+  "carbs_g": 59,
+  "fat_g": 20,
+  "unit": "each",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 4,
+  "grams_per_count": {
+   "each": 4
+  }
+ },
+ "cranberries": {
+  "category": "produce",
+  "kcal_per_100g": 46,
+  "protein_g": 0,
+  "carbs_g": 12,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.7,
+  "grams_per_cup": 100
+ },
+ "cream cheese": {
+  "category": "dairy",
+  "kcal_per_100g": 342,
+  "protein_g": 6,
+  "carbs_g": 4,
+  "fat_g": 34,
+  "unit": "tbsp",
+  "usd_per_unit": 0.16,
+  "grams_per_cup": 232,
+  "grams_per_count": {
+   "tbsp": 14,
+   "cup": 232
+  }
+ },
+ "cream of tartar": {
+  "category": "baking",
+  "kcal_per_100g": 258,
+  "protein_g": 0,
+  "carbs_g": 61,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.04,
+  "grams_per_unit": 3.2,
+  "grams_per_count": {
+   "tsp": 3.2
+  }
+ },
+ "croissants": {
+  "category": "bakery",
+  "kcal_per_100g": 406,
+  "protein_g": 8,
+  "carbs_g": 45,
+  "fat_g": 21,
+  "unit": "each",
+  "usd_per_unit": 1.1,
+  "grams_per_unit": 60,
+  "grams_per_count": {
+   "each": 60
+  },
+  "aliases": [
+   "croissant"
+  ]
+ },
+ "crushed tomatoes": {
+  "category": "canned",
+  "kcal_per_100g": 32,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "can",
+  "usd_per_unit": 1.1,
+  "grams_per_unit": 400,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03,
+  "grams_per_count": {
+   "can": 400,
+   "cup": 245
+  },
+  "aliases": [
+   "tomato puree",
+   "canned tomatoes"
+  ]
+ },
+ "cucumber": {
+  "category": "produce",
+  "kcal_per_100g": 15,
+  "protein_g": 1,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 200,
+  "grams_per_cup": 104,
+  "grams_per_count": {
+   "each": 200
+  }
+ },
+ "curry paste": {
+  "category": "condiment",
+  "kcal_per_100g": 180,
+  "protein_g": 4,
+  "carbs_g": 14,
+  "fat_g": 12,
+  "unit": "tbsp",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16,
+   "can": 400
+  },
+  "aliases": [
+   "red curry paste",
+   "green curry paste",
+   "thai curry paste"
+  ]
+ },
+ "curry powder": {
+  "category": "spice",
+  "kcal_per_100g": 325,
+  "protein_g": 14,
+  "carbs_g": 56,
+  "fat_g": 14,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 2,
+  "grams_per_cup": 105,
+  "grams_per_count": {
+   "tsp": 2,
+   "tbsp": 6
+  }
+ },
+ "curry simmer sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 95,
+  "protein_g": 2,
+  "carbs_g": 10,
+  "fat_g": 6,
+  "unit": "cup",
+  "usd_per_unit": 1.6,
+  "grams_per_cup": 245
+ },
+ "dark chocolate": {
+  "category": "sweetener",
+  "kcal_per_100g": 598,
+  "protein_g": 8,
+  "carbs_g": 46,
+  "fat_g": 43,
+  "unit": "100g",
+  "usd_per_unit": 1.2,
+  "grams_per_count": {
+   "square": 10
+  }
+ },
+ "diced tomatoes": {
+  "category": "canned",
+  "kcal_per_100g": 21,
+  "protein_g": 1,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "can",
+  "usd_per_unit": 1.0,
+  "grams_per_unit": 400,
+  "grams_per_cup": 240,
+  "grams_per_count": {
+   "can": 400,
+   "cup": 240
+  }
+ },
+ "dijon mustard": {
+  "category": "condiment",
+  "kcal_per_100g": 66,
+  "protein_g": 4,
+  "carbs_g": 6,
+  "fat_g": 3,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16,
+   "tsp": 5
+  },
+  "aliases": [
+   "mustard",
+   "wholegrain mustard"
+  ]
+ },
+ "dragon fruit": {
+  "category": "produce",
+  "kcal_per_100g": 60,
+  "protein_g": 1,
+  "carbs_g": 13,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 2.5,
+  "grams_per_unit": 300,
+  "grams_per_count": {
+   "each": 300
+  }
+ },
+ "dried apricots": {
+  "category": "produce",
+  "kcal_per_100g": 241,
+  "protein_g": 3,
+  "carbs_g": 63,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 130
+ },
+ "dried basil": {
+  "category": "spice",
+  "kcal_per_100g": 233,
+  "protein_g": 23,
+  "carbs_g": 48,
+  "fat_g": 4,
+  "unit": "tsp",
+  "usd_per_unit": 0.07,
+  "grams_per_unit": 0.7,
+  "grams_per_count": {
+   "tsp": 0.7
+  }
+ },
+ "dried cranberries": {
+  "category": "produce",
+  "kcal_per_100g": 308,
+  "protein_g": 0,
+  "carbs_g": 82,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.8,
+  "grams_per_cup": 120
+ },
+ "dried dill": {
+  "category": "spice",
+  "kcal_per_100g": 253,
+  "protein_g": 20,
+  "carbs_g": 56,
+  "fat_g": 4,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "tsp": 1
+  }
+ },
+ "dried oregano": {
+  "category": "spice",
+  "kcal_per_100g": 265,
+  "protein_g": 9,
+  "carbs_g": 69,
+  "fat_g": 4,
+  "unit": "tsp",
+  "usd_per_unit": 0.07,
+  "grams_per_unit": 1,
+  "grams_per_cup": 26,
+  "grams_per_count": {
+   "tsp": 1,
+   "tbsp": 3
+  },
+  "aliases": [
+   "oregano"
+  ]
+ },
+ "dried parsley": {
+  "category": "spice",
+  "kcal_per_100g": 292,
+  "protein_g": 27,
+  "carbs_g": 51,
+  "fat_g": 5,
+  "unit": "tsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 0.5,
+  "grams_per_count": {
+   "tsp": 0.5
+  }
+ },
+ "dried rosemary": {
+  "category": "spice",
+  "kcal_per_100g": 331,
+  "protein_g": 5,
+  "carbs_g": 64,
+  "fat_g": 15,
+  "unit": "tsp",
+  "usd_per_unit": 0.07,
+  "grams_per_unit": 1.2,
+  "grams_per_count": {
+   "tsp": 1.2
+  }
+ },
+ "dried thyme": {
+  "category": "spice",
+  "kcal_per_100g": 276,
+  "protein_g": 9,
+  "carbs_g": 64,
+  "fat_g": 7,
+  "unit": "tsp",
+  "usd_per_unit": 0.07,
+  "grams_per_unit": 0.9,
+  "grams_per_count": {
+   "tsp": 0.9
+  }
+ },
+ "duck breast": {
+  "category": "meat",
+  "kcal_per_100g": 337,
+  "protein_g": 19,
+  "carbs_g": 0,
+  "fat_g": 28,
+  "unit": "100g",
+  "usd_per_unit": 2.2
+ },
+ "duck fat": {
+  "category": "fat",
+  "kcal_per_100g": 882,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.4,
+  "grams_per_unit": 13,
+  "grams_per_count": {
+   "tbsp": 13
+  }
+ },
+ "dumpling wrappers": {
+  "category": "pasta",
+  "kcal_per_100g": 291,
+  "protein_g": 8,
+  "carbs_g": 57,
+  "fat_g": 2,
+  "unit": "each",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "each": 10
+  }
+ },
+ "edamame": {
+  "category": "plant-protein",
+  "kcal_per_100g": 121,
+  "protein_g": 12,
+  "carbs_g": 9,
+  "fat_g": 5,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 155
+ },
+ "egg noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 384,
+  "protein_g": 14,
+  "carbs_g": 71,
+  "fat_g": 4,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 160
+ },
+ "egg whites": {
+  "category": "dairy",
+  "kcal_per_100g": 52,
+  "protein_g": 11,
+  "carbs_g": 1,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 33,
+  "grams_per_count": {
+   "each": 33
+  },
+  "aliases": [
+   "egg white"
+  ]
+ },
+ "eggplant": {
+  "category": "produce",
+  "kcal_per_100g": 25,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.32,
+  "grams_per_unit": 450,
+  "grams_per_cup": 82,
+  "grams_per_count": {
+   "each": 450
+  },
+  "aliases": [
+   "aubergine"
+  ]
+ },
+ "eggs": {
+  "category": "dairy",
+  "kcal_per_100g": 143,
+  "protein_g": 13,
+  "carbs_g": 1,
+  "fat_g": 10,
+  "unit": "each",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 50,
+  "grams_per_cup": 243,
+  "grams_per_count": {
+   "each": 50
+  },
+  "aliases": [
+   "egg",
+   "large egg",
+   "large eggs"
+  ]
+ },
+ "enchilada sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 45,
+  "protein_g": 1,
+  "carbs_g": 8,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 245
+ },
+ "endive": {
+  "category": "produce",
+  "kcal_per_100g": 17,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 50
+ },
+ "english muffins": {
+  "category": "bakery",
+  "kcal_per_100g": 227,
+  "protein_g": 8,
+  "carbs_g": 44,
+  "fat_g": 2,
+  "unit": "each",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 57,
+  "grams_per_count": {
+   "each": 57
+  }
+ },
+ "evaporated milk": {
+  "category": "dairy",
+  "kcal_per_100g": 134,
+  "protein_g": 7,
+  "carbs_g": 10,
+  "fat_g": 7,
+  "unit": "cup",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 252
+ },
+ "farro": {
+  "category": "grain",
+  "kcal_per_100g": 353,
+  "protein_g": 15,
+  "carbs_g": 70,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 170
+ },
+ "fennel": {
+  "category": "produce",
+  "kcal_per_100g": 31,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.1,
+  "grams_per_unit": 250,
+  "grams_per_count": {
+   "each": 250,
+   "bulb": 250
+  }
+ },
+ "feta": {
+  "category": "dairy",
+  "kcal_per_100g": 264,
+  "protein_g": 14,
+  "carbs_g": 4,
+  "fat_g": 21,
+  "unit": "100g",
+  "usd_per_unit": 1.3,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "cup": 150
+  }
+ },
+ "figs": {
+  "category": "produce",
+  "kcal_per_100g": 74,
+  "protein_g": 1,
+  "carbs_g": 19,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.9,
+  "grams_per_unit": 50,
+  "grams_per_count": {
+   "each": 50
+  }
+ },
+ "firm tofu": {
+  "category": "plant-protein",
+  "kcal_per_100g": 144,
+  "protein_g": 17,
+  "carbs_g": 3,
+  "fat_g": 8,
+  "unit": "100g",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 252,
+  "grams_per_count": {
+   "block": 400
+  },
+  "aliases": [
+   "tofu",
+   "extra firm tofu"
+  ]
+ },
+ "fish sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 35,
+  "protein_g": 5,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 18,
+  "grams_per_ml": 1.2,
+  "grams_per_count": {
+   "tbsp": 18,
+   "tsp": 6
+  }
+ },
+ "five-spice powder": {
+  "category": "spice",
+  "kcal_per_100g": 300,
+  "protein_g": 10,
+  "carbs_g": 55,
+  "fat_g": 8,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2,
+  "grams_per_count": {
+   "tsp": 2
+  }
+ },
+ "flatbread": {
+  "category": "bakery",
+  "kcal_per_100g": 297,
+  "protein_g": 9,
+  "carbs_g": 50,
+  "fat_g": 7,
+  "unit": "each",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 90,
+  "grams_per_count": {
+   "each": 90
+  },
+  "aliases": [
+   "naan",
+   "naan bread",
+   "tortilla wrap"
+  ]
+ },
+ "flax seeds": {
+  "category": "seed",
+  "kcal_per_100g": 534,
+  "protein_g": 18,
+  "carbs_g": 29,
+  "fat_g": 42,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 10,
+  "grams_per_cup": 168,
+  "aliases": [
+   "flaxseed",
+   "ground flaxseed"
+  ]
+ },
+ "flour tortillas": {
+  "category": "bakery",
+  "kcal_per_100g": 306,
+  "protein_g": 8,
+  "carbs_g": 50,
+  "fat_g": 8,
+  "unit": "each",
+  "usd_per_unit": 0.28,
+  "grams_per_unit": 45,
+  "grams_per_count": {
+   "each": 45
+  },
+  "aliases": [
+   "wraps"
+  ]
+ },
+ "focaccia": {
+  "category": "bakery",
+  "kcal_per_100g": 290,
+  "protein_g": 8,
+  "carbs_g": 45,
+  "fat_g": 8,
+  "unit": "100g",
+  "usd_per_unit": 0.55
+ },
+ "fresh basil": {
+  "category": "produce",
+  "kcal_per_100g": 23,
+  "protein_g": 3,
+  "carbs_g": 3,
+  "fat_g": 1,
+  "unit": "bunch",
+  "usd_per_unit": 0.9,
+  "grams_per_unit": 25,
+  "grams_per_count": {
+   "bunch": 25,
+   "cup": 24
+  },
+  "aliases": [
+   "basil",
+   "basil leaves"
+  ]
+ },
+ "fresh cilantro": {
+  "category": "produce",
+  "kcal_per_100g": 23,
+  "protein_g": 2,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "bunch",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 30,
+  "grams_per_count": {
+   "bunch": 30,
+   "cup": 16,
+   "tbsp": 3
+  },
+  "aliases": [
+   "cilantro",
+   "coriander leaf",
+   "coriander leaves",
+   "coriander"
+  ]
+ },
+ "fresh dill": {
+  "category": "produce",
+  "kcal_per_100g": 43,
+  "protein_g": 3,
+  "carbs_g": 7,
+  "fat_g": 1,
+  "unit": "bunch",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "bunch": 20,
+   "cup": 9
+  },
+  "aliases": [
+   "dill"
+  ]
+ },
+ "fresh ginger": {
+  "category": "produce",
+  "kcal_per_100g": 80,
+  "protein_g": 2,
+  "carbs_g": 18,
+  "fat_g": 1,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 12,
+  "grams_per_count": {
+   "tbsp": 6,
+   "tsp": 2,
+   "each": 50
+  },
+  "aliases": [
+   "ginger",
+   "ginger root"
+  ]
+ },
+ "fresh herbs": {
+  "category": "produce",
+  "kcal_per_100g": 30,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "bunch",
+  "usd_per_unit": 0.85,
+  "grams_per_unit": 30,
+  "grams_per_count": {
+   "bunch": 30,
+   "cup": 20
+  },
+  "aliases": [
+   "herbs",
+   "mixed herbs"
+  ]
+ },
+ "fresh mint": {
+  "category": "produce",
+  "kcal_per_100g": 44,
+  "protein_g": 3,
+  "carbs_g": 8,
+  "fat_g": 1,
+  "unit": "bunch",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 25,
+  "grams_per_count": {
+   "bunch": 25,
+   "cup": 25
+  },
+  "aliases": [
+   "mint",
+   "mint leaves"
+  ]
+ },
+ "fresh mozzarella": {
+  "category": "dairy",
+  "kcal_per_100g": 280,
+  "protein_g": 17,
+  "carbs_g": 3,
+  "fat_g": 22,
+  "unit": "100g",
+  "usd_per_unit": 1.05,
+  "grams_per_unit": 125,
+  "grams_per_count": {
+   "each": 125
+  },
+  "aliases": [
+   "mozzarella"
+  ]
+ },
+ "fresh oregano": {
+  "category": "produce",
+  "kcal_per_100g": 265,
+  "protein_g": 9,
+  "carbs_g": 69,
+  "fat_g": 4,
+  "unit": "tsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "bunch": 20,
+   "tsp": 1
+  }
+ },
+ "fresh parsley": {
+  "category": "produce",
+  "kcal_per_100g": 36,
+  "protein_g": 3,
+  "carbs_g": 6,
+  "fat_g": 1,
+  "unit": "bunch",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 30,
+  "grams_per_count": {
+   "bunch": 30,
+   "cup": 20,
+   "tbsp": 4
+  },
+  "aliases": [
+   "parsley",
+   "flat-leaf parsley"
+  ]
+ },
+ "fresh rosemary": {
+  "category": "produce",
+  "kcal_per_100g": 131,
+  "protein_g": 3,
+  "carbs_g": 21,
+  "fat_g": 6,
+  "unit": "tsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "bunch": 20,
+   "tsp": 1,
+   "sprig": 2
+  },
+  "aliases": [
+   "rosemary",
+   "rosemary sprigs"
+  ]
+ },
+ "fresh sage": {
+  "category": "produce",
+  "kcal_per_100g": 315,
+  "protein_g": 10,
+  "carbs_g": 60,
+  "fat_g": 12,
+  "unit": "tsp",
+  "usd_per_unit": 0.15,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "bunch": 20
+  }
+ },
+ "fresh thyme": {
+  "category": "produce",
+  "kcal_per_100g": 101,
+  "protein_g": 6,
+  "carbs_g": 24,
+  "fat_g": 2,
+  "unit": "tsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "bunch": 15,
+   "tsp": 1,
+   "sprig": 1
+  },
+  "aliases": [
+   "thyme",
+   "thyme leaves",
+   "thyme sprigs"
+  ]
+ },
+ "fresh turmeric": {
+  "category": "produce",
+  "kcal_per_100g": 88,
+  "protein_g": 2,
+  "carbs_g": 16,
+  "fat_g": 1,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 3,
+  "aliases": [
+   "turmeric root"
+  ]
+ },
+ "garam masala": {
+  "category": "spice",
+  "kcal_per_100g": 350,
+  "protein_g": 14,
+  "carbs_g": 50,
+  "fat_g": 15,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2.2,
+  "grams_per_count": {
+   "tsp": 2.2,
+   "tbsp": 6.6
+  }
+ },
+ "garlic": {
+  "category": "produce",
+  "kcal_per_100g": 149,
+  "protein_g": 6,
+  "carbs_g": 33,
+  "fat_g": 0,
+  "unit": "clove",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 3,
+  "grams_per_cup": 136,
+  "grams_per_count": {
+   "clove": 3,
+   "each": 45,
+   "head": 45
+  },
+  "aliases": [
+   "garlic clove",
+   "garlic cloves"
+  ]
+ },
+ "gelatin": {
+  "category": "baking",
+  "kcal_per_100g": 335,
+  "protein_g": 86,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.15,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "tbsp": 10,
+   "packet": 7
+  }
+ },
+ "ghee": {
+  "category": "dairy",
+  "kcal_per_100g": 900,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 14,
+  "grams_per_count": {
+   "tbsp": 14,
+   "cup": 218
+  }
+ },
+ "glass noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 351,
+  "protein_g": 0,
+  "carbs_g": 86,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 140
+ },
+ "gnocchi": {
+  "category": "pasta",
+  "kcal_per_100g": 133,
+  "protein_g": 5,
+  "carbs_g": 27,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 180
+ },
+ "goat cheese": {
+  "category": "dairy",
+  "kcal_per_100g": 365,
+  "protein_g": 22,
+  "carbs_g": 1,
+  "fat_g": 30,
+  "unit": "100g",
+  "usd_per_unit": 1.6,
+  "grams_per_count": {
+   "cup": 130
+  }
+ },
+ "gochujang": {
+  "category": "condiment",
+  "kcal_per_100g": 242,
+  "protein_g": 5,
+  "carbs_g": 45,
+  "fat_g": 4,
+  "unit": "tbsp",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 18,
+  "grams_per_ml": 1.2,
+  "grams_per_count": {
+   "tbsp": 18,
+   "tsp": 6
+  }
+ },
+ "grapes": {
+  "category": "produce",
+  "kcal_per_100g": 69,
+  "protein_g": 1,
+  "carbs_g": 18,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 151
+ },
+ "greek yogurt": {
+  "category": "dairy",
+  "kcal_per_100g": 59,
+  "protein_g": 10,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.95,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03,
+  "grams_per_count": {
+   "cup": 245,
+   "tbsp": 15
+  },
+  "aliases": [
+   "greek yoghurt",
+   "thick yogurt"
+  ]
+ },
+ "green beans": {
+  "category": "produce",
+  "kcal_per_100g": 31,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.36,
+  "grams_per_cup": 100,
+  "aliases": [
+   "string beans",
+   "french beans"
+  ]
+ },
+ "green cabbage": {
+  "category": "produce",
+  "kcal_per_100g": 25,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 900,
+  "grams_per_cup": 89,
+  "grams_per_count": {
+   "head": 900
+  },
+  "aliases": [
+   "cabbage"
+  ]
+ },
+ "green lentils": {
+  "category": "legume",
+  "kcal_per_100g": 116,
+  "protein_g": 9,
+  "carbs_g": 20,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 198
+ },
+ "green olives": {
+  "category": "canned",
+  "kcal_per_100g": 145,
+  "protein_g": 1,
+  "carbs_g": 4,
+  "fat_g": 15,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_count": {
+   "can": 140,
+   "cup": 135
+  }
+ },
+ "green peas": {
+  "category": "frozen",
+  "kcal_per_100g": 81,
+  "protein_g": 5,
+  "carbs_g": 14,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.22,
+  "grams_per_cup": 145,
+  "aliases": [
+   "peas",
+   "frozen peas"
+  ]
+ },
+ "ground allspice": {
+  "category": "spice",
+  "kcal_per_100g": 263,
+  "protein_g": 6,
+  "carbs_g": 72,
+  "fat_g": 9,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2,
+  "grams_per_count": {
+   "tsp": 2
+  }
+ },
+ "ground beef": {
+  "category": "meat",
+  "kcal_per_100g": 250,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 17,
+  "unit": "100g",
+  "usd_per_unit": 1.15,
+  "grams_per_cup": 210,
+  "aliases": [
+   "minced beef",
+   "beef mince"
+  ]
+ },
+ "ground cardamom": {
+  "category": "spice",
+  "kcal_per_100g": 311,
+  "protein_g": 11,
+  "carbs_g": 68,
+  "fat_g": 7,
+  "unit": "tsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 2,
+  "grams_per_count": {
+   "tsp": 2
+  },
+  "aliases": [
+   "cardamom"
+  ]
+ },
+ "ground cinnamon": {
+  "category": "spice",
+  "kcal_per_100g": 247,
+  "protein_g": 4,
+  "carbs_g": 81,
+  "fat_g": 1,
+  "unit": "tsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 2.6,
+  "grams_per_cup": 125,
+  "grams_per_count": {
+   "tsp": 2.6,
+   "tbsp": 8
+  },
+  "aliases": [
+   "cinnamon"
+  ]
+ },
+ "ground cloves": {
+  "category": "spice",
+  "kcal_per_100g": 274,
+  "protein_g": 6,
+  "carbs_g": 66,
+  "fat_g": 13,
+  "unit": "tsp",
+  "usd_per_unit": 0.09,
+  "grams_per_unit": 2.1,
+  "grams_per_count": {
+   "tsp": 2.1
+  },
+  "aliases": [
+   "cloves"
+  ]
+ },
+ "ground coriander": {
+  "category": "spice",
+  "kcal_per_100g": 298,
+  "protein_g": 12,
+  "carbs_g": 55,
+  "fat_g": 18,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 2,
+  "grams_per_cup": 100,
+  "grams_per_count": {
+   "tsp": 2,
+   "tbsp": 6
+  },
+  "aliases": [
+   "coriander powder"
+  ]
+ },
+ "ground cumin": {
+  "category": "spice",
+  "kcal_per_100g": 375,
+  "protein_g": 18,
+  "carbs_g": 44,
+  "fat_g": 22,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 2,
+  "grams_per_cup": 120,
+  "grams_per_count": {
+   "tsp": 2,
+   "tbsp": 6
+  },
+  "aliases": [
+   "cumin"
+  ]
+ },
+ "ground ginger": {
+  "category": "spice",
+  "kcal_per_100g": 335,
+  "protein_g": 9,
+  "carbs_g": 72,
+  "fat_g": 4,
+  "unit": "tsp",
+  "usd_per_unit": 0.07,
+  "grams_per_unit": 1.8,
+  "grams_per_count": {
+   "tsp": 1.8
+  }
+ },
+ "ground lamb": {
+  "category": "meat",
+  "kcal_per_100g": 282,
+  "protein_g": 17,
+  "carbs_g": 0,
+  "fat_g": 23,
+  "unit": "100g",
+  "usd_per_unit": 1.45,
+  "aliases": [
+   "lamb mince"
+  ]
+ },
+ "ground nutmeg": {
+  "category": "spice",
+  "kcal_per_100g": 525,
+  "protein_g": 6,
+  "carbs_g": 49,
+  "fat_g": 36,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2.2,
+  "grams_per_count": {
+   "tsp": 2.2
+  },
+  "aliases": [
+   "nutmeg"
+  ]
+ },
+ "ground pork": {
+  "category": "meat",
+  "kcal_per_100g": 263,
+  "protein_g": 17,
+  "carbs_g": 0,
+  "fat_g": 21,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 210,
+  "aliases": [
+   "pork mince"
+  ]
+ },
+ "ground turkey": {
+  "category": "meat",
+  "kcal_per_100g": 170,
+  "protein_g": 20,
+  "carbs_g": 0,
+  "fat_g": 10,
+  "unit": "100g",
+  "usd_per_unit": 0.9,
+  "grams_per_cup": 210,
+  "aliases": [
+   "turkey mince",
+   "minced turkey"
+  ]
+ },
+ "ground turmeric": {
+  "category": "spice",
+  "kcal_per_100g": 312,
+  "protein_g": 10,
+  "carbs_g": 67,
+  "fat_g": 3,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 3,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "tsp": 3,
+   "tbsp": 9
+  },
+  "aliases": [
+   "turmeric"
+  ]
+ },
+ "guava": {
+  "category": "produce",
+  "kcal_per_100g": 68,
+  "protein_g": 3,
+  "carbs_g": 14,
+  "fat_g": 1,
+  "unit": "each",
+  "usd_per_unit": 1.0,
+  "grams_per_unit": 55,
+  "grams_per_count": {
+   "each": 55
+  }
+ },
+ "halloumi": {
+  "category": "dairy",
+  "kcal_per_100g": 321,
+  "protein_g": 22,
+  "carbs_g": 2,
+  "fat_g": 25,
+  "unit": "100g",
+  "usd_per_unit": 1.55,
+  "grams_per_count": {
+   "slice": 30,
+   "block": 225
+  }
+ },
+ "ham": {
+  "category": "meat",
+  "kcal_per_100g": 145,
+  "protein_g": 21,
+  "carbs_g": 2,
+  "fat_g": 6,
+  "unit": "100g",
+  "usd_per_unit": 1.0,
+  "grams_per_count": {
+   "slice": 28
+  }
+ },
+ "harissa paste": {
+  "category": "condiment",
+  "kcal_per_100g": 130,
+  "protein_g": 3,
+  "carbs_g": 12,
+  "fat_g": 8,
+  "unit": "tbsp",
+  "usd_per_unit": 0.24,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16,
+   "tsp": 5
+  }
+ },
+ "hazelnuts": {
+  "category": "nut",
+  "kcal_per_100g": 628,
+  "protein_g": 15,
+  "carbs_g": 17,
+  "fat_g": 61,
+  "unit": "100g",
+  "usd_per_unit": 1.7,
+  "grams_per_cup": 135
+ },
+ "heavy cream": {
+  "category": "dairy",
+  "kcal_per_100g": 340,
+  "protein_g": 3,
+  "carbs_g": 3,
+  "fat_g": 36,
+  "unit": "cup",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 238,
+  "grams_per_ml": 0.99,
+  "grams_per_count": {
+   "cup": 238,
+   "tbsp": 15
+  },
+  "aliases": [
+   "double cream",
+   "whipping cream"
+  ]
+ },
+ "hemp seeds": {
+  "category": "seed",
+  "kcal_per_100g": 553,
+  "protein_g": 32,
+  "carbs_g": 9,
+  "fat_g": 49,
+  "unit": "tbsp",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "tbsp": 10
+  }
+ },
+ "hoisin sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 220,
+  "protein_g": 4,
+  "carbs_g": 44,
+  "fat_g": 3,
+  "unit": "tbsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 17,
+  "grams_per_count": {
+   "tbsp": 17
+  }
+ },
+ "honey": {
+  "category": "sweetener",
+  "kcal_per_100g": 304,
+  "protein_g": 0,
+  "carbs_g": 82,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 21,
+  "grams_per_cup": 340,
+  "grams_per_ml": 1.42,
+  "grams_per_count": {
+   "tbsp": 21,
+   "tsp": 7,
+   "cup": 340
+  }
+ },
+ "hot sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 11,
+  "protein_g": 1,
+  "carbs_g": 2,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.05,
+  "grams_per_unit": 5,
+  "grams_per_count": {
+   "tsp": 5,
+   "tbsp": 15
+  }
+ },
+ "italian seasoning": {
+  "category": "spice",
+  "kcal_per_100g": 280,
+  "protein_g": 12,
+  "carbs_g": 50,
+  "fat_g": 7,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 1.5,
+  "grams_per_count": {
+   "tsp": 1.5
+  }
+ },
+ "jicama": {
+  "category": "produce",
+  "kcal_per_100g": 38,
+  "protein_g": 1,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.35
+ },
+ "kale": {
+  "category": "produce",
+  "kcal_per_100g": 49,
+  "protein_g": 4,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.42,
+  "grams_per_unit": 200,
+  "grams_per_cup": 67,
+  "grams_per_count": {
+   "bunch": 200
+  },
+  "aliases": [
+   "curly kale"
+  ]
+ },
+ "kefir": {
+  "category": "dairy",
+  "kcal_per_100g": 55,
+  "protein_g": 3,
+  "carbs_g": 4,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 244,
+  "grams_per_ml": 1.03
+ },
+ "ketchup": {
+  "category": "condiment",
+  "kcal_per_100g": 101,
+  "protein_g": 1,
+  "carbs_g": 25,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 17,
+  "grams_per_count": {
+   "tbsp": 17
+  }
+ },
+ "kidney beans": {
+  "category": "legume",
+  "kcal_per_100g": 127,
+  "protein_g": 9,
+  "carbs_g": 23,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 177,
+  "grams_per_count": {
+   "can": 240
+  },
+  "aliases": [
+   "red kidney beans"
+  ]
+ },
+ "kimchi": {
+  "category": "canned",
+  "kcal_per_100g": 15,
+  "protein_g": 1,
+  "carbs_g": 2,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.7,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "cup": 150,
+   "jar": 400
+  }
+ },
+ "lamb shoulder": {
+  "category": "meat",
+  "kcal_per_100g": 234,
+  "protein_g": 17,
+  "carbs_g": 0,
+  "fat_g": 18,
+  "unit": "100g",
+  "usd_per_unit": 1.3
+ },
+ "lard": {
+  "category": "fat",
+  "kcal_per_100g": 902,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 13,
+  "grams_per_count": {
+   "tbsp": 13
+  }
+ },
+ "large shrimp": {
+  "category": "meat",
+  "kcal_per_100g": 99,
+  "protein_g": 24,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 1.65,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "each": 15
+  },
+  "aliases": [
+   "shrimp",
+   "prawns",
+   "large prawns"
+  ]
+ },
+ "lasagna sheets": {
+  "category": "pasta",
+  "kcal_per_100g": 357,
+  "protein_g": 13,
+  "carbs_g": 73,
+  "fat_g": 2,
+  "unit": "each",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "each": 20,
+   "sheet": 20
+  }
+ },
+ "leek": {
+  "category": "produce",
+  "kcal_per_100g": 61,
+  "protein_g": 2,
+  "carbs_g": 14,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.1,
+  "grams_per_unit": 90,
+  "grams_per_count": {
+   "each": 90
+  }
+ },
+ "lemon": {
+  "category": "produce",
+  "kcal_per_100g": 29,
+  "protein_g": 1,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.5,
+  "grams_per_unit": 100,
+  "grams_per_count": {
+   "each": 100,
+   "slice": 10
+  },
+  "aliases": [
+   "lemons"
+  ]
+ },
+ "lemon juice": {
+  "category": "condiment",
+  "kcal_per_100g": 22,
+  "protein_g": 0,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 15,
+  "grams_per_cup": 244,
+  "grams_per_ml": 1.02,
+  "grams_per_count": {
+   "tbsp": 15,
+   "tsp": 5,
+   "cup": 244
+  }
+ },
+ "lemon zest": {
+  "category": "produce",
+  "kcal_per_100g": 47,
+  "protein_g": 2,
+  "carbs_g": 16,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2,
+  "aliases": [
+   "lime zest",
+   "orange zest"
+  ]
+ },
+ "lentils": {
+  "category": "legume",
+  "kcal_per_100g": 116,
+  "protein_g": 9,
+  "carbs_g": 20,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 198,
+  "aliases": [
+   "brown lentils",
+   "dried lentils"
+  ]
+ },
+ "lime": {
+  "category": "produce",
+  "kcal_per_100g": 30,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 67,
+  "grams_per_count": {
+   "each": 67,
+   "slice": 8
+  },
+  "aliases": [
+   "limes"
+  ]
+ },
+ "lime juice": {
+  "category": "condiment",
+  "kcal_per_100g": 25,
+  "protein_g": 0,
+  "carbs_g": 8,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 15,
+  "grams_per_cup": 246,
+  "grams_per_ml": 1.02,
+  "grams_per_count": {
+   "tbsp": 15,
+   "tsp": 5
+  }
+ },
+ "liver": {
+  "category": "meat",
+  "kcal_per_100g": 135,
+  "protein_g": 20,
+  "carbs_g": 4,
+  "fat_g": 5,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "aliases": [
+   "chicken liver",
+   "calves liver"
+  ]
+ },
+ "long-grain rice": {
+  "category": "grain",
+  "kcal_per_100g": 365,
+  "protein_g": 7,
+  "carbs_g": 80,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 185,
+  "aliases": [
+   "rice",
+   "basmati rice",
+   "jasmine rice",
+   "white rice",
+   "long grain rice"
+  ]
+ },
+ "lotus root": {
+  "category": "produce",
+  "kcal_per_100g": 74,
+  "protein_g": 2,
+  "carbs_g": 17,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 1.2
+ },
+ "macadamia nuts": {
+  "category": "nut",
+  "kcal_per_100g": 718,
+  "protein_g": 8,
+  "carbs_g": 14,
+  "fat_g": 76,
+  "unit": "100g",
+  "usd_per_unit": 3.0,
+  "grams_per_cup": 132
+ },
+ "mango": {
+  "category": "produce",
+  "kcal_per_100g": 60,
+  "protein_g": 1,
+  "carbs_g": 15,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.2,
+  "grams_per_unit": 300,
+  "grams_per_cup": 165,
+  "grams_per_count": {
+   "each": 300
+  }
+ },
+ "maple syrup": {
+  "category": "sweetener",
+  "kcal_per_100g": 260,
+  "protein_g": 0,
+  "carbs_g": 67,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 20,
+  "grams_per_cup": 320,
+  "grams_per_ml": 1.33,
+  "grams_per_count": {
+   "tbsp": 20,
+   "tsp": 7,
+   "cup": 320
+  }
+ },
+ "marinara sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 54,
+  "protein_g": 2,
+  "carbs_g": 9,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 245
+ },
+ "mascarpone": {
+  "category": "dairy",
+  "kcal_per_100g": 429,
+  "protein_g": 4,
+  "carbs_g": 3,
+  "fat_g": 44,
+  "unit": "cup",
+  "usd_per_unit": 1.8,
+  "grams_per_cup": 232,
+  "grams_per_count": {
+   "cup": 232
+  }
+ },
+ "mayonnaise": {
+  "category": "condiment",
+  "kcal_per_100g": 680,
+  "protein_g": 1,
+  "carbs_g": 0,
+  "fat_g": 75,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 14,
+  "grams_per_cup": 220,
+  "grams_per_count": {
+   "tbsp": 14,
+   "cup": 220
+  }
+ },
+ "medjool dates": {
+  "category": "produce",
+  "kcal_per_100g": 277,
+  "protein_g": 2,
+  "carbs_g": 75,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 24,
+  "grams_per_cup": 147,
+  "grams_per_count": {
+   "each": 24
+  },
+  "aliases": [
+   "dates",
+   "date"
+  ]
+ },
+ "millet": {
+  "category": "grain",
+  "kcal_per_100g": 378,
+  "protein_g": 11,
+  "carbs_g": 73,
+  "fat_g": 4,
+  "unit": "cup",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 200
+ },
+ "molasses": {
+  "category": "sweetener",
+  "kcal_per_100g": 290,
+  "protein_g": 0,
+  "carbs_g": 75,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "tbsp": 20
+  }
+ },
+ "mushrooms": {
+  "category": "produce",
+  "kcal_per_100g": 22,
+  "protein_g": 3,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.4,
+  "grams_per_unit": 18,
+  "grams_per_cup": 70,
+  "grams_per_count": {
+   "each": 18,
+   "cup": 70
+  },
+  "aliases": [
+   "button mushrooms",
+   "cremini mushrooms",
+   "white mushrooms"
+  ]
+ },
+ "mussels": {
+  "category": "meat",
+  "kcal_per_100g": 86,
+  "protein_g": 12,
+  "carbs_g": 4,
+  "fat_g": 2,
+  "unit": "100g",
+  "usd_per_unit": 0.7
+ },
+ "mustard greens": {
+  "category": "produce",
+  "kcal_per_100g": 27,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 56
+ },
+ "nectarine": {
+  "category": "produce",
+  "kcal_per_100g": 44,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.7,
+  "grams_per_unit": 142,
+  "grams_per_count": {
+   "each": 142
+  }
+ },
+ "nutritional yeast": {
+  "category": "condiment",
+  "kcal_per_100g": 400,
+  "protein_g": 50,
+  "carbs_g": 40,
+  "fat_g": 10,
+  "unit": "tbsp",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 5,
+  "grams_per_count": {
+   "tbsp": 5
+  }
+ },
+ "oat milk": {
+  "category": "dairy",
+  "kcal_per_100g": 45,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 240,
+  "grams_per_ml": 1.0
+ },
+ "octopus": {
+  "category": "meat",
+  "kcal_per_100g": 82,
+  "protein_g": 15,
+  "carbs_g": 2,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 2.5
+ },
+ "okra": {
+  "category": "produce",
+  "kcal_per_100g": 33,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_unit": 12,
+  "grams_per_cup": 100,
+  "grams_per_count": {
+   "each": 12
+  }
+ },
+ "olive oil": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 13.5,
+  "grams_per_cup": 216,
+  "grams_per_count": {
+   "tbsp": 13.5,
+   "tsp": 4.5,
+   "cup": 216
+  },
+  "aliases": [
+   "extra virgin olive oil",
+   "evoo"
+  ]
+ },
+ "olive tapenade": {
+  "category": "condiment",
+  "kcal_per_100g": 250,
+  "protein_g": 2,
+  "carbs_g": 6,
+  "fat_g": 25,
+  "unit": "tbsp",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15
+  }
+ },
+ "orange": {
+  "category": "produce",
+  "kcal_per_100g": 47,
+  "protein_g": 1,
+  "carbs_g": 12,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.6,
+  "grams_per_unit": 180,
+  "grams_per_count": {
+   "each": 180
+  },
+  "aliases": [
+   "oranges"
+  ]
+ },
+ "orzo": {
+  "category": "pasta",
+  "kcal_per_100g": 371,
+  "protein_g": 13,
+  "carbs_g": 74,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 140
+ },
+ "oyster sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 51,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 18,
+  "grams_per_count": {
+   "tbsp": 18
+  }
+ },
+ "palm hearts": {
+  "category": "canned",
+  "kcal_per_100g": 115,
+  "protein_g": 3,
+  "carbs_g": 26,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 1.1
+ },
+ "paneer": {
+  "category": "dairy",
+  "kcal_per_100g": 296,
+  "protein_g": 18,
+  "carbs_g": 4,
+  "fat_g": 23,
+  "unit": "100g",
+  "usd_per_unit": 1.2,
+  "grams_per_cup": 210
+ },
+ "paneer tikka": {
+  "category": "dairy",
+  "kcal_per_100g": 270,
+  "protein_g": 17,
+  "carbs_g": 6,
+  "fat_g": 20,
+  "unit": "100g",
+  "usd_per_unit": 1.45
+ },
+ "papaya": {
+  "category": "produce",
+  "kcal_per_100g": 43,
+  "protein_g": 0,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 145
+ },
+ "parmesan": {
+  "category": "dairy",
+  "kcal_per_100g": 392,
+  "protein_g": 36,
+  "carbs_g": 3,
+  "fat_g": 26,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 5,
+  "grams_per_cup": 80,
+  "grams_per_count": {
+   "tbsp": 5,
+   "cup": 80
+  },
+  "aliases": [
+   "parmigiano reggiano",
+   "parmesan cheese"
+  ]
+ },
+ "parsnips": {
+  "category": "produce",
+  "kcal_per_100g": 75,
+  "protein_g": 1,
+  "carbs_g": 18,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 130,
+  "grams_per_cup": 133
+ },
+ "pastrami": {
+  "category": "meat",
+  "kcal_per_100g": 147,
+  "protein_g": 22,
+  "carbs_g": 1,
+  "fat_g": 6,
+  "unit": "100g",
+  "usd_per_unit": 1.9,
+  "grams_per_count": {
+   "slice": 25
+  }
+ },
+ "peach": {
+  "category": "produce",
+  "kcal_per_100g": 39,
+  "protein_g": 1,
+  "carbs_g": 10,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.6,
+  "grams_per_unit": 150,
+  "grams_per_cup": 154,
+  "grams_per_count": {
+   "each": 150
+  },
+  "aliases": [
+   "peaches"
+  ]
+ },
+ "peanut butter": {
+  "category": "condiment",
+  "kcal_per_100g": 588,
+  "protein_g": 25,
+  "carbs_g": 20,
+  "fat_g": 50,
+  "unit": "tbsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 16,
+  "grams_per_cup": 256,
+  "grams_per_count": {
+   "tbsp": 16,
+   "cup": 256
+  }
+ },
+ "peanuts": {
+  "category": "nut",
+  "kcal_per_100g": 567,
+  "protein_g": 26,
+  "carbs_g": 16,
+  "fat_g": 49,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 146
+ },
+ "pear": {
+  "category": "produce",
+  "kcal_per_100g": 57,
+  "protein_g": 0,
+  "carbs_g": 15,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.65,
+  "grams_per_unit": 178,
+  "grams_per_cup": 163,
+  "grams_per_count": {
+   "each": 178
+  }
+ },
+ "pecans": {
+  "category": "nut",
+  "kcal_per_100g": 691,
+  "protein_g": 9,
+  "carbs_g": 14,
+  "fat_g": 72,
+  "unit": "100g",
+  "usd_per_unit": 2.2,
+  "grams_per_cup": 99
+ },
+ "pepperoni": {
+  "category": "meat",
+  "kcal_per_100g": 494,
+  "protein_g": 23,
+  "carbs_g": 2,
+  "fat_g": 44,
+  "unit": "100g",
+  "usd_per_unit": 1.6,
+  "grams_per_count": {
+   "slice": 5
+  }
+ },
+ "persimmon": {
+  "category": "produce",
+  "kcal_per_100g": 70,
+  "protein_g": 1,
+  "carbs_g": 19,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.2,
+  "grams_per_unit": 168,
+  "grams_per_count": {
+   "each": 168
+  }
+ },
+ "pesto": {
+  "category": "condiment",
+  "kcal_per_100g": 322,
+  "protein_g": 5,
+  "carbs_g": 6,
+  "fat_g": 30,
+  "unit": "tbsp",
+  "usd_per_unit": 0.28,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15,
+   "cup": 240
+  }
+ },
+ "pine nuts": {
+  "category": "nut",
+  "kcal_per_100g": 673,
+  "protein_g": 14,
+  "carbs_g": 13,
+  "fat_g": 68,
+  "unit": "100g",
+  "usd_per_unit": 3.5,
+  "grams_per_count": {
+   "tbsp": 9
+  }
+ },
+ "pineapple": {
+  "category": "produce",
+  "kcal_per_100g": 50,
+  "protein_g": 1,
+  "carbs_g": 13,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.28,
+  "grams_per_cup": 165
+ },
+ "pinto beans": {
+  "category": "legume",
+  "kcal_per_100g": 143,
+  "protein_g": 9,
+  "carbs_g": 26,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 171,
+  "grams_per_count": {
+   "can": 240
+  }
+ },
+ "pistachios": {
+  "category": "nut",
+  "kcal_per_100g": 560,
+  "protein_g": 20,
+  "carbs_g": 28,
+  "fat_g": 45,
+  "unit": "100g",
+  "usd_per_unit": 2.4,
+  "grams_per_cup": 123
+ },
+ "pita bread": {
+  "category": "bakery",
+  "kcal_per_100g": 275,
+  "protein_g": 9,
+  "carbs_g": 56,
+  "fat_g": 2,
+  "unit": "each",
+  "usd_per_unit": 0.4,
+  "grams_per_unit": 60,
+  "grams_per_count": {
+   "each": 60,
+   "pita": 60
+  },
+  "aliases": [
+   "pita",
+   "pitta"
+  ]
+ },
+ "plain yogurt": {
+  "category": "dairy",
+  "kcal_per_100g": 61,
+  "protein_g": 4,
+  "carbs_g": 5,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03,
+  "grams_per_count": {
+   "cup": 245,
+   "tbsp": 15
+  },
+  "aliases": [
+   "yogurt",
+   "natural yogurt"
+  ]
+ },
+ "plantain": {
+  "category": "produce",
+  "kcal_per_100g": 122,
+  "protein_g": 1,
+  "carbs_g": 32,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.75,
+  "grams_per_unit": 200,
+  "grams_per_count": {
+   "each": 200
+  },
+  "aliases": [
+   "plantains"
+  ]
+ },
+ "plum": {
+  "category": "produce",
+  "kcal_per_100g": 46,
+  "protein_g": 1,
+  "carbs_g": 11,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 66,
+  "grams_per_count": {
+   "each": 66
+  }
+ },
+ "polenta": {
+  "category": "grain",
+  "kcal_per_100g": 358,
+  "protein_g": 8,
+  "carbs_g": 76,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 140,
+  "aliases": [
+   "cornmeal"
+  ]
+ },
+ "pomegranate": {
+  "category": "produce",
+  "kcal_per_100g": 83,
+  "protein_g": 2,
+  "carbs_g": 19,
+  "fat_g": 1,
+  "unit": "each",
+  "usd_per_unit": 2.0,
+  "grams_per_unit": 280,
+  "grams_per_count": {
+   "each": 280
+  }
+ },
+ "pork belly": {
+  "category": "meat",
+  "kcal_per_100g": 518,
+  "protein_g": 9,
+  "carbs_g": 0,
+  "fat_g": 53,
+  "unit": "100g",
+  "usd_per_unit": 1.1
+ },
+ "pork chops": {
+  "category": "meat",
+  "kcal_per_100g": 231,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 14,
+  "unit": "100g",
+  "usd_per_unit": 1.0,
+  "grams_per_unit": 180,
+  "grams_per_count": {
+   "each": 180
+  }
+ },
+ "pork tenderloin": {
+  "category": "meat",
+  "kcal_per_100g": 143,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 4,
+  "unit": "100g",
+  "usd_per_unit": 1.05,
+  "grams_per_cup": 200
+ },
+ "portobello mushrooms": {
+  "category": "produce",
+  "kcal_per_100g": 22,
+  "protein_g": 2,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.1,
+  "grams_per_unit": 84,
+  "grams_per_count": {
+   "each": 84
+  }
+ },
+ "potatoes": {
+  "category": "produce",
+  "kcal_per_100g": 77,
+  "protein_g": 2,
+  "carbs_g": 17,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 170,
+  "grams_per_cup": 150,
+  "grams_per_count": {
+   "each": 170
+  },
+  "aliases": [
+   "potato",
+   "russet potato",
+   "white potatoes"
+  ]
+ },
+ "powdered sugar": {
+  "category": "sweetener",
+  "kcal_per_100g": 389,
+  "protein_g": 0,
+  "carbs_g": 100,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 120,
+  "aliases": [
+   "icing sugar",
+   "confectioners sugar"
+  ]
+ },
+ "prosciutto": {
+  "category": "meat",
+  "kcal_per_100g": 195,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 10,
+  "unit": "100g",
+  "usd_per_unit": 2.8,
+  "grams_per_count": {
+   "slice": 14
+  }
+ },
+ "prunes": {
+  "category": "produce",
+  "kcal_per_100g": 240,
+  "protein_g": 2,
+  "carbs_g": 64,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 160
+ },
+ "psyllium husk": {
+  "category": "baking",
+  "kcal_per_100g": 200,
+  "protein_g": 2,
+  "carbs_g": 88,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.18,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "tbsp": 10
+  }
+ },
+ "pumpkin": {
+  "category": "produce",
+  "kcal_per_100g": 26,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.22,
+  "grams_per_cup": 116
+ },
+ "pumpkin seeds": {
+  "category": "seed",
+  "kcal_per_100g": 559,
+  "protein_g": 30,
+  "carbs_g": 11,
+  "fat_g": 49,
+  "unit": "100g",
+  "usd_per_unit": 1.7,
+  "grams_per_cup": 129,
+  "grams_per_count": {
+   "cup": 129
+  },
+  "aliases": [
+   "pepitas"
+  ]
+ },
+ "queso fresco": {
+  "category": "dairy",
+  "kcal_per_100g": 299,
+  "protein_g": 19,
+  "carbs_g": 4,
+  "fat_g": 24,
+  "unit": "100g",
+  "usd_per_unit": 1.2
+ },
+ "quinoa": {
+  "category": "grain",
+  "kcal_per_100g": 368,
+  "protein_g": 14,
+  "carbs_g": 64,
+  "fat_g": 6,
+  "unit": "cup",
+  "usd_per_unit": 0.8,
+  "grams_per_cup": 170
+ },
+ "radicchio": {
+  "category": "produce",
+  "kcal_per_100g": 23,
+  "protein_g": 1,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.6,
+  "grams_per_cup": 40
+ },
+ "radishes": {
+  "category": "produce",
+  "kcal_per_100g": 16,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "each": 10
+  },
+  "aliases": [
+   "radish"
+  ]
+ },
+ "raisins": {
+  "category": "produce",
+  "kcal_per_100g": 299,
+  "protein_g": 3,
+  "carbs_g": 79,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 145
+ },
+ "ramen noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 436,
+  "protein_g": 10,
+  "carbs_g": 63,
+  "fat_g": 16,
+  "unit": "each",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 85,
+  "grams_per_count": {
+   "each": 85,
+   "pack": 85
+  }
+ },
+ "ranch dressing": {
+  "category": "condiment",
+  "kcal_per_100g": 433,
+  "protein_g": 2,
+  "carbs_g": 6,
+  "fat_g": 45,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15
+  }
+ },
+ "raspberries": {
+  "category": "produce",
+  "kcal_per_100g": 52,
+  "protein_g": 1,
+  "carbs_g": 12,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 123
+ },
+ "red cabbage": {
+  "category": "produce",
+  "kcal_per_100g": 31,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 850,
+  "grams_per_cup": 89,
+  "grams_per_count": {
+   "head": 850
+  }
+ },
+ "red lentils": {
+  "category": "legume",
+  "kcal_per_100g": 116,
+  "protein_g": 9,
+  "carbs_g": 20,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 192
+ },
+ "red onion": {
+  "category": "produce",
+  "kcal_per_100g": 40,
+  "protein_g": 1,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.55,
+  "grams_per_unit": 110,
+  "grams_per_count": {
+   "each": 110,
+   "slice": 15
+  }
+ },
+ "red pepper flakes": {
+  "category": "spice",
+  "kcal_per_100g": 318,
+  "protein_g": 12,
+  "carbs_g": 57,
+  "fat_g": 17,
+  "unit": "tsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 1.8,
+  "grams_per_count": {
+   "tsp": 1.8,
+   "tbsp": 5
+  },
+  "aliases": [
+   "chili flakes",
+   "crushed red pepper"
+  ]
+ },
+ "red wine": {
+  "category": "condiment",
+  "kcal_per_100g": 85,
+  "protein_g": 0,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 1.0,
+  "grams_per_cup": 235,
+  "grams_per_ml": 0.99,
+  "grams_per_count": {
+   "cup": 235,
+   "tbsp": 15
+  }
+ },
+ "red wine vinegar": {
+  "category": "condiment",
+  "kcal_per_100g": 19,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15
+  }
+ },
+ "rice": {
+  "category": "grain",
+  "kcal_per_100g": 365,
+  "protein_g": 7,
+  "carbs_g": 80,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 185
+ },
+ "rice cakes": {
+  "category": "bakery",
+  "kcal_per_100g": 387,
+  "protein_g": 8,
+  "carbs_g": 82,
+  "fat_g": 3,
+  "unit": "each",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 9,
+  "grams_per_count": {
+   "each": 9
+  }
+ },
+ "rice flour": {
+  "category": "baking",
+  "kcal_per_100g": 366,
+  "protein_g": 6,
+  "carbs_g": 80,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 158
+ },
+ "rice noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 364,
+  "protein_g": 6,
+  "carbs_g": 82,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.65,
+  "grams_per_cup": 140,
+  "aliases": [
+   "vermicelli noodles",
+   "rice vermicelli"
+  ]
+ },
+ "rice vinegar": {
+  "category": "condiment",
+  "kcal_per_100g": 18,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 15,
+  "grams_per_ml": 1.01,
+  "grams_per_count": {
+   "tbsp": 15,
+   "cup": 240
+  },
+  "aliases": [
+   "rice wine vinegar"
+  ]
+ },
+ "ricotta": {
+  "category": "dairy",
+  "kcal_per_100g": 174,
+  "protein_g": 11,
+  "carbs_g": 3,
+  "fat_g": 13,
+  "unit": "cup",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 246,
+  "grams_per_ml": 1.02
+ },
+ "roasted peanuts": {
+  "category": "nut",
+  "kcal_per_100g": 587,
+  "protein_g": 24,
+  "carbs_g": 21,
+  "fat_g": 50,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 146
+ },
+ "rolled fondant": {
+  "category": "baking",
+  "kcal_per_100g": 373,
+  "protein_g": 2,
+  "carbs_g": 90,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.9
+ },
+ "rolled oats": {
+  "category": "grain",
+  "kcal_per_100g": 389,
+  "protein_g": 17,
+  "carbs_g": 66,
+  "fat_g": 7,
+  "unit": "cup",
+  "usd_per_unit": 0.4,
+  "grams_per_cup": 80,
+  "aliases": [
+   "oats",
+   "oatmeal"
+  ]
+ },
+ "romaine lettuce": {
+  "category": "produce",
+  "kcal_per_100g": 17,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 600,
+  "grams_per_cup": 47,
+  "grams_per_count": {
+   "head": 600
+  },
+  "aliases": [
+   "lettuce",
+   "cos lettuce"
+  ]
+ },
+ "rotisserie chicken": {
+  "category": "meat",
+  "kcal_per_100g": 190,
+  "protein_g": 29,
+  "carbs_g": 0,
+  "fat_g": 8,
+  "unit": "100g",
+  "usd_per_unit": 1.1
+ },
+ "rye bread": {
+  "category": "bakery",
+  "kcal_per_100g": 259,
+  "protein_g": 9,
+  "carbs_g": 48,
+  "fat_g": 3,
+  "unit": "slice",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 45,
+  "grams_per_count": {
+   "slice": 45
+  }
+ },
+ "salami": {
+  "category": "meat",
+  "kcal_per_100g": 425,
+  "protein_g": 22,
+  "carbs_g": 2,
+  "fat_g": 37,
+  "unit": "100g",
+  "usd_per_unit": 1.3
+ },
+ "salmon fillets": {
+  "category": "meat",
+  "kcal_per_100g": 208,
+  "protein_g": 20,
+  "carbs_g": 0,
+  "fat_g": 13,
+  "unit": "100g",
+  "usd_per_unit": 2.1,
+  "grams_per_unit": 170,
+  "grams_per_count": {
+   "each": 170
+  },
+  "aliases": [
+   "salmon fillet",
+   "salmon"
+  ]
+ },
+ "salsa": {
+  "category": "condiment",
+  "kcal_per_100g": 36,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16,
+   "cup": 260
+  }
+ },
+ "salt": {
+  "category": "spice",
+  "kcal_per_100g": 0,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.01,
+  "grams_per_unit": 6,
+  "grams_per_cup": 273,
+  "grams_per_count": {
+   "tsp": 6,
+   "tbsp": 18,
+   "cup": 273,
+   "pinch": 0.4
+  },
+  "aliases": [
+   "sea salt",
+   "kosher salt",
+   "fine salt"
+  ]
+ },
+ "sardines": {
+  "category": "meat",
+  "kcal_per_100g": 208,
+  "protein_g": 25,
+  "carbs_g": 0,
+  "fat_g": 11,
+  "unit": "100g",
+  "usd_per_unit": 0.95,
+  "grams_per_count": {
+   "can": 90
+  }
+ },
+ "sausages": {
+  "category": "meat",
+  "kcal_per_100g": 301,
+  "protein_g": 12,
+  "carbs_g": 4,
+  "fat_g": 27,
+  "unit": "100g",
+  "usd_per_unit": 0.9,
+  "grams_per_unit": 85,
+  "grams_per_count": {
+   "each": 85
+  },
+  "aliases": [
+   "sausage"
+  ]
+ },
+ "scallops": {
+  "category": "meat",
+  "kcal_per_100g": 111,
+  "protein_g": 20,
+  "carbs_g": 3,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 3.2,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "each": 20
+  }
+ },
+ "seitan": {
+  "category": "plant-protein",
+  "kcal_per_100g": 141,
+  "protein_g": 25,
+  "carbs_g": 14,
+  "fat_g": 2,
+  "unit": "100g",
+  "usd_per_unit": 0.8
+ },
+ "sesame seeds": {
+  "category": "seed",
+  "kcal_per_100g": 573,
+  "protein_g": 18,
+  "carbs_g": 23,
+  "fat_g": 50,
+  "unit": "tbsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 9,
+  "grams_per_cup": 144,
+  "grams_per_count": {
+   "tbsp": 9,
+   "tsp": 3,
+   "cup": 144
+  },
+  "aliases": [
+   "sesame"
+  ]
+ },
+ "shallots": {
+  "category": "produce",
+  "kcal_per_100g": 72,
+  "protein_g": 3,
+  "carbs_g": 17,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 25,
+  "grams_per_count": {
+   "each": 25
+  }
+ },
+ "shiitake mushrooms": {
+  "category": "produce",
+  "kcal_per_100g": 34,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 1.1,
+  "grams_per_count": {
+   "each": 19
+  }
+ },
+ "short pasta": {
+  "category": "pasta",
+  "kcal_per_100g": 371,
+  "protein_g": 13,
+  "carbs_g": 74,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 140,
+  "aliases": [
+   "penne",
+   "fusilli",
+   "rigatoni",
+   "macaroni",
+   "bowtie pasta"
+  ]
+ },
+ "short-grain rice": {
+  "category": "grain",
+  "kcal_per_100g": 358,
+  "protein_g": 6,
+  "carbs_g": 79,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 200,
+  "aliases": [
+   "sushi rice",
+   "arborio rice"
+  ]
+ },
+ "shortening": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 12.8,
+  "grams_per_count": {
+   "tbsp": 12.8
+  }
+ },
+ "shredded coconut": {
+  "category": "nut",
+  "kcal_per_100g": 660,
+  "protein_g": 7,
+  "carbs_g": 24,
+  "fat_g": 64,
+  "unit": "cup",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 80,
+  "grams_per_count": {
+   "cup": 80
+  }
+ },
+ "silken tofu": {
+  "category": "plant-protein",
+  "kcal_per_100g": 62,
+  "protein_g": 7,
+  "carbs_g": 2,
+  "fat_g": 3,
+  "unit": "100g",
+  "usd_per_unit": 0.4
+ },
+ "skim milk": {
+  "category": "dairy",
+  "kcal_per_100g": 34,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.45,
+  "grams_per_cup": 244,
+  "grams_per_ml": 1.03
+ },
+ "smoked paprika": {
+  "category": "spice",
+  "kcal_per_100g": 282,
+  "protein_g": 14,
+  "carbs_g": 54,
+  "fat_g": 13,
+  "unit": "tsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 2.3,
+  "grams_per_cup": 108,
+  "grams_per_count": {
+   "tsp": 2.3,
+   "tbsp": 7
+  },
+  "aliases": [
+   "paprika"
+  ]
+ },
+ "smoked salmon": {
+  "category": "meat",
+  "kcal_per_100g": 117,
+  "protein_g": 18,
+  "carbs_g": 0,
+  "fat_g": 4,
+  "unit": "100g",
+  "usd_per_unit": 3.6,
+  "grams_per_count": {
+   "slice": 20
+  }
+ },
+ "snap peas": {
+  "category": "produce",
+  "kcal_per_100g": 42,
+  "protein_g": 3,
+  "carbs_g": 8,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 63,
+  "aliases": [
+   "sugar snap peas"
+  ]
+ },
+ "soba noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 336,
+  "protein_g": 14,
+  "carbs_g": 74,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.9,
+  "grams_per_cup": 114
+ },
+ "sour cream": {
+  "category": "dairy",
+  "kcal_per_100g": 198,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 19,
+  "unit": "cup",
+  "usd_per_unit": 0.75,
+  "grams_per_cup": 230,
+  "grams_per_ml": 0.96,
+  "grams_per_count": {
+   "cup": 230,
+   "tbsp": 14
+  },
+  "aliases": [
+   "creme fraiche",
+   "crème fraîche"
+  ]
+ },
+ "sourdough bread": {
+  "category": "bakery",
+  "kcal_per_100g": 260,
+  "protein_g": 11,
+  "carbs_g": 52,
+  "fat_g": 2,
+  "unit": "slice",
+  "usd_per_unit": 0.35,
+  "grams_per_unit": 55,
+  "grams_per_cup": 60,
+  "grams_per_count": {
+   "slice": 55,
+   "each": 55,
+   "loaf": 800
+  },
+  "aliases": [
+   "sourdough"
+  ]
+ },
+ "soy milk": {
+  "category": "dairy",
+  "kcal_per_100g": 54,
+  "protein_g": 3,
+  "carbs_g": 3,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 243,
+  "grams_per_ml": 1.01
+ },
+ "soy sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 53,
+  "protein_g": 8,
+  "carbs_g": 5,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.08,
+  "grams_per_unit": 16,
+  "grams_per_cup": 255,
+  "grams_per_ml": 1.15,
+  "grams_per_count": {
+   "tbsp": 16,
+   "tsp": 5,
+   "cup": 255
+  },
+  "aliases": [
+   "tamari",
+   "light soy sauce"
+  ]
+ },
+ "spaghetti": {
+  "category": "pasta",
+  "kcal_per_100g": 371,
+  "protein_g": 13,
+  "carbs_g": 74,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.42,
+  "grams_per_cup": 140,
+  "aliases": [
+   "pasta"
+  ]
+ },
+ "split peas": {
+  "category": "legume",
+  "kcal_per_100g": 118,
+  "protein_g": 8,
+  "carbs_g": 21,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 196
+ },
+ "spring onions": {
+  "category": "produce",
+  "kcal_per_100g": 32,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.15,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "each": 15,
+   "bunch": 75
+  },
+  "aliases": [
+   "scallions",
+   "green onions",
+   "spring onion"
+  ]
+ },
+ "sprinkles": {
+  "category": "sweetener",
+  "kcal_per_100g": 429,
+  "protein_g": 0,
+  "carbs_g": 95,
+  "fat_g": 5,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 10,
+  "grams_per_count": {
+   "tbsp": 10
+  }
+ },
+ "squid": {
+  "category": "meat",
+  "kcal_per_100g": 92,
+  "protein_g": 16,
+  "carbs_g": 3,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 1.8
+ },
+ "sriracha": {
+  "category": "condiment",
+  "kcal_per_100g": 93,
+  "protein_g": 2,
+  "carbs_g": 19,
+  "fat_g": 1,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 17,
+  "grams_per_count": {
+   "tbsp": 17
+  }
+ },
+ "star fruit": {
+  "category": "produce",
+  "kcal_per_100g": 31,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 1.5,
+  "grams_per_unit": 90,
+  "grams_per_count": {
+   "each": 90
+  }
+ },
+ "steel-cut oats": {
+  "category": "grain",
+  "kcal_per_100g": 375,
+  "protein_g": 13,
+  "carbs_g": 68,
+  "fat_g": 6,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 160
+ },
+ "strawberries": {
+  "category": "produce",
+  "kcal_per_100g": 32,
+  "protein_g": 1,
+  "carbs_g": 8,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_unit": 12,
+  "grams_per_cup": 152,
+  "grams_per_count": {
+   "each": 12,
+   "cup": 152
+  },
+  "aliases": [
+   "strawberry"
+  ]
+ },
+ "sugar": {
+  "category": "sweetener",
+  "kcal_per_100g": 387,
+  "protein_g": 0,
+  "carbs_g": 100,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.03,
+  "grams_per_unit": 12.5,
+  "grams_per_cup": 200,
+  "grams_per_count": {
+   "tbsp": 12.5,
+   "tsp": 4,
+   "cup": 200
+  },
+  "aliases": [
+   "white sugar",
+   "granulated sugar"
+  ]
+ },
+ "sugar substitute": {
+  "category": "sweetener",
+  "kcal_per_100g": 0,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.03,
+  "grams_per_unit": 1,
+  "grams_per_count": {
+   "tsp": 1
+  }
+ },
+ "sumac": {
+  "category": "spice",
+  "kcal_per_100g": 265,
+  "protein_g": 5,
+  "carbs_g": 56,
+  "fat_g": 9,
+  "unit": "tsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 2,
+  "grams_per_count": {
+   "tsp": 2,
+   "tbsp": 6
+  }
+ },
+ "summer squash": {
+  "category": "produce",
+  "kcal_per_100g": 16,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.3
+ },
+ "sun-dried tomatoes": {
+  "category": "canned",
+  "kcal_per_100g": 258,
+  "protein_g": 14,
+  "carbs_g": 56,
+  "fat_g": 3,
+  "unit": "100g",
+  "usd_per_unit": 2.2,
+  "grams_per_count": {
+   "cup": 54
+  }
+ },
+ "sunflower seeds": {
+  "category": "seed",
+  "kcal_per_100g": 584,
+  "protein_g": 21,
+  "carbs_g": 20,
+  "fat_g": 51,
+  "unit": "100g",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 140
+ },
+ "sushi rice": {
+  "category": "grain",
+  "kcal_per_100g": 358,
+  "protein_g": 6,
+  "carbs_g": 79,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 200
+ },
+ "sweet chili sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 190,
+  "protein_g": 0,
+  "carbs_g": 47,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 18,
+  "grams_per_count": {
+   "tbsp": 18
+  }
+ },
+ "sweet potato": {
+  "category": "produce",
+  "kcal_per_100g": 86,
+  "protein_g": 2,
+  "carbs_g": 20,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 200,
+  "grams_per_cup": 133,
+  "grams_per_count": {
+   "each": 200
+  },
+  "aliases": [
+   "sweet potatoes",
+   "kumara"
+  ]
+ },
+ "swiss chard": {
+  "category": "produce",
+  "kcal_per_100g": 19,
+  "protein_g": 2,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.48,
+  "grams_per_cup": 36,
+  "aliases": [
+   "chard"
+  ]
+ },
+ "tahini": {
+  "category": "condiment",
+  "kcal_per_100g": 595,
+  "protein_g": 17,
+  "carbs_g": 21,
+  "fat_g": 54,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 15,
+  "grams_per_cup": 240,
+  "grams_per_count": {
+   "tbsp": 15,
+   "cup": 240
+  }
+ },
+ "tamari": {
+  "category": "condiment",
+  "kcal_per_100g": 60,
+  "protein_g": 10,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16
+  }
+ },
+ "tamarind paste": {
+  "category": "condiment",
+  "kcal_per_100g": 239,
+  "protein_g": 3,
+  "carbs_g": 63,
+  "fat_g": 1,
+  "unit": "tbsp",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 20,
+  "grams_per_count": {
+   "tbsp": 20
+  }
+ },
+ "tapioca pearls": {
+  "category": "grain",
+  "kcal_per_100g": 358,
+  "protein_g": 0,
+  "carbs_g": 89,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 1.1,
+  "grams_per_cup": 152
+ },
+ "tempeh": {
+  "category": "plant-protein",
+  "kcal_per_100g": 193,
+  "protein_g": 20,
+  "carbs_g": 8,
+  "fat_g": 11,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_cup": 166
+ },
+ "teriyaki sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 180,
+  "protein_g": 4,
+  "carbs_g": 36,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 18,
+  "grams_per_count": {
+   "tbsp": 18
+  }
+ },
+ "textured vegetable protein": {
+  "category": "plant-protein",
+  "kcal_per_100g": 327,
+  "protein_g": 50,
+  "carbs_g": 30,
+  "fat_g": 2,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "aliases": [
+   "tvp"
+  ]
+ },
+ "tilapia": {
+  "category": "meat",
+  "kcal_per_100g": 96,
+  "protein_g": 20,
+  "carbs_g": 0,
+  "fat_g": 2,
+  "unit": "100g",
+  "usd_per_unit": 0.9,
+  "grams_per_unit": 130,
+  "grams_per_count": {
+   "each": 130
+  }
+ },
+ "toasted sesame oil": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 13.5,
+  "grams_per_cup": 216,
+  "grams_per_count": {
+   "tbsp": 13.5,
+   "tsp": 4.5
+  },
+  "aliases": [
+   "sesame oil"
+  ]
+ },
+ "tomatillos": {
+  "category": "produce",
+  "kcal_per_100g": 32,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 34,
+  "grams_per_cup": 132,
+  "grams_per_count": {
+   "each": 34
+  }
+ },
+ "tomato passata": {
+  "category": "canned",
+  "kcal_per_100g": 32,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03
+ },
+ "tomato paste": {
+  "category": "canned",
+  "kcal_per_100g": 82,
+  "protein_g": 4,
+  "carbs_g": 19,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 16,
+  "grams_per_count": {
+   "tbsp": 16,
+   "can": 170
+  }
+ },
+ "tomato sauce": {
+  "category": "canned",
+  "kcal_per_100g": 29,
+  "protein_g": 1,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 245,
+  "grams_per_ml": 1.03
+ },
+ "tomatoes": {
+  "category": "produce",
+  "kcal_per_100g": 18,
+  "protein_g": 1,
+  "carbs_g": 4,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.25,
+  "grams_per_unit": 123,
+  "grams_per_cup": 180,
+  "grams_per_count": {
+   "each": 123
+  },
+  "aliases": [
+   "tomato"
+  ]
+ },
+ "trout": {
+  "category": "meat",
+  "kcal_per_100g": 148,
+  "protein_g": 21,
+  "carbs_g": 0,
+  "fat_g": 6,
+  "unit": "100g",
+  "usd_per_unit": 1.5
+ },
+ "truffle oil": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tsp",
+  "usd_per_unit": 0.6,
+  "grams_per_unit": 4.5,
+  "grams_per_count": {
+   "tsp": 4.5
+  }
+ },
+ "tuna": {
+  "category": "meat",
+  "kcal_per_100g": 132,
+  "protein_g": 28,
+  "carbs_g": 0,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 1.35,
+  "grams_per_count": {
+   "can": 142
+  },
+  "aliases": [
+   "canned tuna",
+   "tuna steak"
+  ]
+ },
+ "turkey breast": {
+  "category": "meat",
+  "kcal_per_100g": 135,
+  "protein_g": 30,
+  "carbs_g": 0,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 1.3
+ },
+ "turnip greens": {
+  "category": "produce",
+  "kcal_per_100g": 32,
+  "protein_g": 2,
+  "carbs_g": 7,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 55
+ },
+ "turnips": {
+  "category": "produce",
+  "kcal_per_100g": 28,
+  "protein_g": 1,
+  "carbs_g": 6,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.14,
+  "grams_per_unit": 120
+ },
+ "udon noodles": {
+  "category": "pasta",
+  "kcal_per_100g": 127,
+  "protein_g": 4,
+  "carbs_g": 27,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.5,
+  "grams_per_cup": 200
+ },
+ "vanilla extract": {
+  "category": "baking",
+  "kcal_per_100g": 288,
+  "protein_g": 0,
+  "carbs_g": 13,
+  "fat_g": 0,
+  "unit": "tsp",
+  "usd_per_unit": 0.12,
+  "grams_per_unit": 4.2,
+  "grams_per_ml": 0.88,
+  "grams_per_count": {
+   "tsp": 4.2,
+   "tbsp": 13
+  }
+ },
+ "veal": {
+  "category": "meat",
+  "kcal_per_100g": 172,
+  "protein_g": 21,
+  "carbs_g": 0,
+  "fat_g": 9,
+  "unit": "100g",
+  "usd_per_unit": 2.0
+ },
+ "vegan butter": {
+  "category": "dairy",
+  "kcal_per_100g": 717,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 81,
+  "unit": "tbsp",
+  "usd_per_unit": 0.22,
+  "grams_per_unit": 14,
+  "grams_per_cup": 227,
+  "grams_per_count": {
+   "tbsp": 14,
+   "stick": 113
+  }
+ },
+ "vegan cheese": {
+  "category": "dairy",
+  "kcal_per_100g": 300,
+  "protein_g": 2,
+  "carbs_g": 25,
+  "fat_g": 22,
+  "unit": "100g",
+  "usd_per_unit": 1.5,
+  "grams_per_cup": 110
+ },
+ "vegetable oil": {
+  "category": "fat",
+  "kcal_per_100g": 884,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 100,
+  "unit": "tbsp",
+  "usd_per_unit": 0.05,
+  "grams_per_unit": 13.5,
+  "grams_per_cup": 218,
+  "grams_per_count": {
+   "tbsp": 13.5,
+   "tsp": 4.5,
+   "cup": 218
+  },
+  "aliases": [
+   "canola oil",
+   "sunflower oil",
+   "neutral oil",
+   "cooking oil"
+  ]
+ },
+ "vegetable stock": {
+  "category": "canned",
+  "kcal_per_100g": 4,
+  "protein_g": 0,
+  "carbs_g": 1,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.35,
+  "grams_per_cup": 240,
+  "grams_per_ml": 1.0,
+  "grams_per_count": {
+   "can": 400,
+   "cup": 240
+  },
+  "aliases": [
+   "vegetable broth",
+   "stock",
+   "broth"
+  ]
+ },
+ "venison": {
+  "category": "meat",
+  "kcal_per_100g": 158,
+  "protein_g": 26,
+  "carbs_g": 0,
+  "fat_g": 5,
+  "unit": "100g",
+  "usd_per_unit": 1.8
+ },
+ "walnuts": {
+  "category": "nut",
+  "kcal_per_100g": 654,
+  "protein_g": 15,
+  "carbs_g": 14,
+  "fat_g": 65,
+  "unit": "100g",
+  "usd_per_unit": 1.8,
+  "grams_per_cup": 117,
+  "grams_per_count": {
+   "cup": 117
+  }
+ },
+ "water chestnuts": {
+  "category": "canned",
+  "kcal_per_100g": 97,
+  "protein_g": 1,
+  "carbs_g": 24,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.85,
+  "grams_per_count": {
+   "can": 225
+  }
+ },
+ "watercress": {
+  "category": "produce",
+  "kcal_per_100g": 11,
+  "protein_g": 2,
+  "carbs_g": 1,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.9,
+  "grams_per_cup": 34
+ },
+ "watermelon": {
+  "category": "produce",
+  "kcal_per_100g": 30,
+  "protein_g": 1,
+  "carbs_g": 8,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.12,
+  "grams_per_cup": 152
+ },
+ "white beans": {
+  "category": "legume",
+  "kcal_per_100g": 114,
+  "protein_g": 8,
+  "carbs_g": 21,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 180,
+  "grams_per_count": {
+   "can": 240
+  },
+  "aliases": [
+   "cannellini beans",
+   "navy beans"
+  ]
+ },
+ "white fish fillets": {
+  "category": "meat",
+  "kcal_per_100g": 82,
+  "protein_g": 18,
+  "carbs_g": 0,
+  "fat_g": 1,
+  "unit": "100g",
+  "usd_per_unit": 1.2,
+  "grams_per_unit": 150,
+  "grams_per_count": {
+   "each": 150
+  },
+  "aliases": [
+   "cod fillet",
+   "cod",
+   "haddock",
+   "white fish"
+  ]
+ },
+ "white miso": {
+  "category": "condiment",
+  "kcal_per_100g": 198,
+  "protein_g": 12,
+  "carbs_g": 26,
+  "fat_g": 6,
+  "unit": "tbsp",
+  "usd_per_unit": 0.2,
+  "grams_per_unit": 17,
+  "grams_per_cup": 240,
+  "grams_per_count": {
+   "tbsp": 17,
+   "cup": 240
+  },
+  "aliases": [
+   "miso",
+   "miso paste"
+  ]
+ },
+ "white pepper": {
+  "category": "spice",
+  "kcal_per_100g": 296,
+  "protein_g": 10,
+  "carbs_g": 69,
+  "fat_g": 2,
+  "unit": "tsp",
+  "usd_per_unit": 0.09,
+  "grams_per_unit": 2.3,
+  "grams_per_count": {
+   "tsp": 2.3
+  }
+ },
+ "white vinegar": {
+  "category": "condiment",
+  "kcal_per_100g": 18,
+  "protein_g": 0,
+  "carbs_g": 0,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.03,
+  "grams_per_unit": 15,
+  "grams_per_count": {
+   "tbsp": 15
+  }
+ },
+ "white wine": {
+  "category": "condiment",
+  "kcal_per_100g": 82,
+  "protein_g": 0,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "cup",
+  "usd_per_unit": 0.9,
+  "grams_per_cup": 234,
+  "grams_per_ml": 0.99,
+  "grams_per_count": {
+   "cup": 234,
+   "tbsp": 15
+  }
+ },
+ "whole milk": {
+  "category": "dairy",
+  "kcal_per_100g": 61,
+  "protein_g": 3,
+  "carbs_g": 5,
+  "fat_g": 3,
+  "unit": "cup",
+  "usd_per_unit": 0.55,
+  "grams_per_cup": 244,
+  "grams_per_ml": 1.03,
+  "aliases": [
+   "milk"
+  ]
+ },
+ "whole wheat flour": {
+  "category": "baking",
+  "kcal_per_100g": 340,
+  "protein_g": 13,
+  "carbs_g": 72,
+  "fat_g": 2,
+  "unit": "cup",
+  "usd_per_unit": 0.32,
+  "grams_per_cup": 120,
+  "aliases": [
+   "wholemeal flour"
+  ]
+ },
+ "wild rice": {
+  "category": "grain",
+  "kcal_per_100g": 357,
+  "protein_g": 15,
+  "carbs_g": 75,
+  "fat_g": 1,
+  "unit": "cup",
+  "usd_per_unit": 0.9,
+  "grams_per_cup": 160
+ },
+ "wonton wrappers": {
+  "category": "pasta",
+  "kcal_per_100g": 291,
+  "protein_g": 8,
+  "carbs_g": 57,
+  "fat_g": 2,
+  "unit": "each",
+  "usd_per_unit": 0.06,
+  "grams_per_unit": 8,
+  "grams_per_count": {
+   "each": 8
+  }
+ },
+ "worcestershire sauce": {
+  "category": "condiment",
+  "kcal_per_100g": 78,
+  "protein_g": 0,
+  "carbs_g": 19,
+  "fat_g": 0,
+  "unit": "tbsp",
+  "usd_per_unit": 0.1,
+  "grams_per_unit": 17,
+  "grams_per_count": {
+   "tbsp": 17
+  }
+ },
+ "yellow onion": {
+  "category": "produce",
+  "kcal_per_100g": 40,
+  "protein_g": 1,
+  "carbs_g": 9,
+  "fat_g": 0,
+  "unit": "each",
+  "usd_per_unit": 0.45,
+  "grams_per_unit": 110,
+  "grams_per_count": {
+   "each": 110,
+   "slice": 15
+  },
+  "aliases": [
+   "onion",
+   "brown onion",
+   "white onion"
+  ]
+ },
+ "za'atar": {
+  "category": "spice",
+  "kcal_per_100g": 290,
+  "protein_g": 9,
+  "carbs_g": 46,
+  "fat_g": 10,
+  "unit": "tsp",
+  "usd_per_unit": 0.16,
+  "grams_per_unit": 2,
+  "grams_per_count": {
+   "tsp": 2,
+   "tbsp": 6
+  }
+ },
+ "zucchini": {
+  "category": "produce",
+  "kcal_per_100g": 17,
+  "protein_g": 1,
+  "carbs_g": 3,
+  "fat_g": 0,
+  "unit": "100g",
+  "usd_per_unit": 0.3,
+  "grams_per_unit": 196,
+  "grams_per_cup": 113,
+  "grams_per_count": {
+   "each": 196
+  },
+  "aliases": [
+   "courgette",
+   "courgettes",
+   "zucchinis"
+  ]
+ }
+}
