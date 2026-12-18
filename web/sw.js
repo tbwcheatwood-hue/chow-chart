@@ -1,6 +1,6 @@
 /* Cache the chart shell. The kitchen record stays on GET /api/state. */
 
-const CACHE = "chow-chart-shell-v5";
+const CACHE = "chow-chart-shell-v6";
 const SHELL = [
   "/",
   "/index.html",
@@ -55,12 +55,19 @@ function isShellAsset(url) {
   return /\.(?:html|css|js|woff2|png|jpe?g|gif|webp|avif|svg|ico)$/i.test(url.pathname);
 }
 
+// Routes that must always hit the network and never be stored in Cache Storage.
+function bypassesCache(url) {
+  if (url.searchParams.has("pair")) return true;
+  if (url.pathname.startsWith("/api/")) return true;
+  return false;
+}
+
 async function cacheFirst(request) {
   const cache = await caches.open(CACHE);
   const cached = await cache.match(request);
   if (cached) return cached;
   const response = await fetch(request);
-  if (response && response.ok && response.type === "basic") {
+  if (response && response.status === 200 && response.type === "basic") {
     await cache.put(request, response.clone());
   }
   return response;
@@ -70,7 +77,7 @@ async function networkFirst(request) {
   const cache = await caches.open(CACHE);
   try {
     const response = await fetch(request);
-    if (response && response.ok && response.type === "basic") {
+    if (response && response.status === 200 && response.type === "basic") {
       await cache.put(request, response.clone());
     }
     return response;
@@ -90,15 +97,14 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirst(request));
     return;
   }
-  // Pairing exchanges always go straight to the server; the token is never cached.
-  if (url.searchParams.has("pair")) return;
-  // SSE streams, phone QR payloads, mutation endpoints, and media backfill never go through the cache.
-  if (url.pathname === "/api/events" || url.pathname === "/api/phone-qr" || url.pathname.startsWith("/api/media/")) return;
-  if (url.pathname.startsWith("/api/")) return;
+  // SSE, phone QR payloads, media backfill/status, local AI, pairing exchanges,
+  // and all other API routes bypass Cache Storage completely.
+  if (bypassesCache(url)) return;
   if (request.mode === "navigate") {
     event.respondWith(networkFirst(request));
     return;
   }
+  // Shell assets and /media/recipes/* are cached after a successful 200 response.
   if (isShellAsset(url)) {
     event.respondWith(cacheFirst(request));
   }
