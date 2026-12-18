@@ -7,6 +7,8 @@ stays a can unless that package's weight was recorded on purpose.
 
 from __future__ import annotations
 
+import math
+
 WEIGHT_TO_G = {
     "g": 1.0,
     "kg": 1000.0,
@@ -46,52 +48,72 @@ def _packages(ingredient: dict | None) -> dict:
     return dict(ingredient.get("packages") or {})
 
 
+def _finite_qty(value, label: str = "quantity") -> float:
+    try:
+        number = float(value)
+    except (TypeError, ValueError) as exc:
+        raise ConversionError(f"The {label} is not a number.") from exc
+    if not math.isfinite(number):
+        raise ConversionError(f"The {label} must be a finite number.")
+    return number
+
+
+def _positive_fact(value, label: str) -> float:
+    number = _finite_qty(value, label)
+    if number <= 0:
+        raise ConversionError(f"The {label} must be greater than zero.")
+    return number
+
+
 def to_grams(qty: float, unit: str, ingredient: dict | None) -> float:
     """Convert a quantity into grams when a reviewed path exists."""
-    u = unit.strip().lower()
+    amount = _finite_qty(qty)
+    u = (unit or "").strip().lower()
     if u in WEIGHT_TO_G:
-        return float(qty) * WEIGHT_TO_G[u]
+        return amount * WEIGHT_TO_G[u]
     if u in VOLUME_TO_ML:
         density = ingredient.get("grams_per_ml") if ingredient else None
         if not density:
             raise ConversionError(
                 "No reviewed grams-per-millilitre for this ingredient, so cups and millilitres stay off the scale."
             )
-        return float(qty) * VOLUME_TO_ML[u] * float(density)
+        return amount * VOLUME_TO_ML[u] * _positive_fact(density, "density")
     if u == "each":
         each = ingredient.get("grams_per_each") if ingredient else None
         if not each:
             raise ConversionError("No reviewed weight for one of these, so a count stays a count.")
-        return float(qty) * float(each)
+        return amount * _positive_fact(each, "weight per item")
     packages = _packages(ingredient)
-    if u in packages:
-        return float(qty) * float(packages[u])
+    if u in packages and packages[u] is not None:
+        return amount * _positive_fact(packages[u], "package weight")
     raise ConversionError(f"No reviewed conversion for “{u}”.")
 
 
 def from_grams(grams: float, unit: str, ingredient: dict | None) -> float:
-    u = unit.strip().lower()
+    amount = _finite_qty(grams, "weight")
+    u = (unit or "").strip().lower()
     if u in WEIGHT_TO_G:
-        return float(grams) / WEIGHT_TO_G[u]
+        return amount / WEIGHT_TO_G[u]
     if u in VOLUME_TO_ML:
         density = ingredient.get("grams_per_ml") if ingredient else None
         if not density:
             raise ConversionError(
                 "No reviewed grams-per-millilitre for this ingredient, so cups and millilitres stay off the scale."
             )
-        return float(grams) / (VOLUME_TO_ML[u] * float(density))
+        return amount / (VOLUME_TO_ML[u] * _positive_fact(density, "density"))
     if u == "each":
         each = ingredient.get("grams_per_each") if ingredient else None
         if not each:
             raise ConversionError("No reviewed weight for one of these, so a count stays a count.")
-        return float(grams) / float(each)
+        return amount / _positive_fact(each, "weight per item")
     packages = _packages(ingredient)
-    if u in packages:
-        return float(grams) / float(packages[u])
+    if u in packages and packages[u] is not None:
+        return amount / _positive_fact(packages[u], "package weight")
     raise ConversionError(f"No reviewed conversion for “{u}”.")
 
 
 def convert(qty: float, src: str, dst: str, ingredient: dict | None = None) -> float:
+    amount = _finite_qty(qty)
     s = (src or "").strip().lower()
     d = (dst or "").strip().lower()
     if s not in KNOWN_UNITS:
@@ -99,15 +121,15 @@ def convert(qty: float, src: str, dst: str, ingredient: dict | None = None) -> f
     if d not in KNOWN_UNITS:
         raise ConversionError(f"Unknown unit “{d}”.")
     if s == d:
-        return float(qty)
+        return amount
     # Same family, no ingredient facts required.
     if s in WEIGHT_TO_G and d in WEIGHT_TO_G:
-        return float(qty) * WEIGHT_TO_G[s] / WEIGHT_TO_G[d]
+        return amount * WEIGHT_TO_G[s] / WEIGHT_TO_G[d]
     if s in VOLUME_TO_ML and d in VOLUME_TO_ML:
-        return float(qty) * VOLUME_TO_ML[s] / VOLUME_TO_ML[d]
+        return amount * VOLUME_TO_ML[s] / VOLUME_TO_ML[d]
     if s == "each" and d == "each":
-        return float(qty)
-    return from_grams(to_grams(qty, s, ingredient), d, ingredient)
+        return amount
+    return from_grams(to_grams(amount, s, ingredient), d, ingredient)
 
 
 def _sum_unit(units: list[str], kind: str) -> str:
@@ -151,7 +173,7 @@ def sum_compatible(pairs) -> tuple[float, str]:
         kind = dimension(name)
         if kind is None:
             raise ConversionError(f"Unknown unit “{name}”.")
-        normalized.append((float(qty), name, kind))
+        normalized.append((_finite_qty(qty), name, kind))
     kinds = {kind for _qty, _name, kind in normalized}
     if len(kinds) != 1:
         raise ConversionError(
@@ -177,7 +199,13 @@ def sum_compatible(pairs) -> tuple[float, str]:
 def tidy(qty: float | None) -> float | None:
     if qty is None:
         return None
-    q = round(float(qty), 4)
+    try:
+        number = float(qty)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(number):
+        return None
+    q = round(number, 4)
     if abs(q - round(q)) < 1e-6:
         return float(int(round(q)))
     return q

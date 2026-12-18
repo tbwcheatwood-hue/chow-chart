@@ -41,21 +41,26 @@ class FeatureMixin:
         if not isinstance(data, dict):
             raise HearthError("bad_request", "Settings must be an object.")
         allowed = {"theme", "comfy_url", "comfy_checkpoint", "ai_url", "ai_model"}
+        cleaned: dict[str, str] = {}
+        # Validate every key before writing any of them, so a rejected request
+        # cannot leave a half-applied settings change in an open transaction.
+        for key, value in data.items():
+            if key not in allowed:
+                continue
+            if value is None:
+                value = ""
+            if not isinstance(value, str):
+                raise HearthError("bad_request", f"{key} must be text.")
+            value = value.strip()
+            if key == "theme" and value not in {"light", "dark"}:
+                raise HearthError("bad_request", "Theme must be light or dark.")
+            if key == "ai_url" and value:
+                value = local_ai.validate_local_url(value)
+            if key == "comfy_url" and value and not (value.startswith("http://") or value.startswith("https://")):
+                raise HearthError("bad_request", "Use an http:// or https:// address for ComfyUI.")
+            cleaned[key] = value
         with self.lock:
-            for key, value in data.items():
-                if key not in allowed:
-                    continue
-                if value is None:
-                    value = ""
-                if not isinstance(value, str):
-                    raise HearthError("bad_request", f"{key} must be text.")
-                value = value.strip()
-                if key == "theme" and value not in {"light", "dark"}:
-                    raise HearthError("bad_request", "Theme must be light or dark.")
-                if key == "ai_url" and value:
-                    value = local_ai.validate_local_url(value)
-                if key == "comfy_url" and value and not (value.startswith("http://") or value.startswith("https://")):
-                    raise HearthError("bad_request", "Use an http:// or https:// address for ComfyUI.")
+            for key, value in cleaned.items():
                 self.conn.execute(
                     "INSERT INTO app_settings (key, value) VALUES (?, ?) "
                     "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
@@ -139,7 +144,10 @@ class FeatureMixin:
 
     def prep_alerts_today(self, day_iso: str | None = None) -> list[dict]:
         with self.lock:
-            day = day_iso or date.today().isoformat()
+            try:
+                day = date.fromisoformat(str(day_iso)[:10]).isoformat() if day_iso else date.today().isoformat()
+            except ValueError as exc:
+                raise HearthError("bad_day", "day must be a date in YYYY-MM-DD form.") from exc
             start = date.fromisoformat(day)
             end = start + timedelta(days=6)
             meals = [
@@ -198,17 +206,18 @@ class FeatureMixin:
                 missing = engine.missing_count()
             except Exception:  # noqa: BLE001
                 missing = 0
-            status["missing"] = missing
-            status["comfy_url"] = comfy_url
-            status["checkpoint"] = checkpoint or ""
-            status["comfy_reachable"] = False
-            try:
-                from ..media_pipeline import comfyui_healthy
+        status["missing"] = missing
+        status["comfy_url"] = comfy_url
+        status["checkpoint"] = checkpoint or ""
+        status["comfy_reachable"] = False
+        # Never hold the kitchen lock across a network health check.
+        try:
+            from ..media_pipeline import comfyui_healthy
 
-                status["comfy_reachable"] = comfyui_healthy(comfy_url, timeout=0.4)
-            except Exception:  # noqa: BLE001
-                pass
-            return status
+            status["comfy_reachable"] = comfyui_healthy(comfy_url, timeout=0.4)
+        except Exception:  # noqa: BLE001
+            pass
+        return status
 
     def media_backfill(self, data: dict | None = None) -> dict:
         data = data if isinstance(data, dict) else {}
@@ -239,18 +248,20 @@ class FeatureMixin:
             return self.media_engine().cancel()
 
     def media_recipe_photo(self, recipe_id: str, kind: str) -> dict:
-        if not self.conn.execute("SELECT 1 FROM recipes WHERE id = ?", (recipe_id,)).fetchone():
-            raise HearthError("missing_recipe", "That recipe is not in the library.")
-        provider = "comfyui" if kind == "generate" else "open"
         with self.lock:
+            if not self.conn.execute("SELECT 1 FROM recipes WHERE id = ?", (recipe_id,)).fetchone():
+                raise HearthError("missing_recipe", "That recipe is not in the library.")
             comfy_url, checkpoint = self._comfy_config()
             engine = self.media_engine()
-            result = engine.process_recipe(
-                recipe_id,
-                provider=provider,
-                comfy_url=comfy_url,
-                checkpoint=checkpoint,
-            )
+        # Network image generation/fetch happens outside the kitchen lock and
+        # without an open write transaction on the shared connection.
+        result = engine.process_recipe(
+            recipe_id,
+            provider="comfyui" if kind == "generate" else "open",
+            comfy_url=comfy_url,
+            checkpoint=checkpoint,
+        )
+        with self.lock:
             self.conn.commit()
             return {**result, "state": self._state()}
 
@@ -366,14 +377,38 @@ class FeatureMixin:
             raise HearthError("bad_request", "missing_ingredient is required.")
         url, model = self._ai_config(data)
         with self.lock:
-            return local_ai.suggest_substitutions(
-                self.conn,
-                recipe_id,
-                missing,
-                pantry=data.get("pantry") if isinstance(data.get("pantry"), list) else None,
-                url=url,
-                model=model,
-            )
+            row = self.conn.execute("SELECT title FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
+            lines = [
+                {"name": r["name"]}
+                for r in self.conn.execute(
+                    """SELECT COALESCE(i.name, ri.raw_text) AS name
+                       FROM recipe_ingredients ri
+                       LEFT JOIN ingredients i ON i.id = ri.ingredient_id
+                       WHERE ri.recipe_id = ? ORDER BY ri.sort_index""",
+                    (recipe_id,),
+                )
+            ]
+            recipe_snapshot = {"title": row["title"] if row else "this recipe", "lines": lines}
+            if isinstance(data.get("pantry"), list):
+                pantry_snapshot = data["pantry"]
+            else:
+                pantry_snapshot = [
+                    r["name"]
+                    for r in self.conn.execute(
+                        """SELECT DISTINCT i.name AS name
+                           FROM lots l JOIN ingredients i ON i.id = l.ingredient_id
+                           WHERE l.active = 1 ORDER BY i.name"""
+                    )
+                ]
+        # The model call can take seconds. Release the kitchen lock first.
+        return local_ai.suggest_substitutions(
+            recipe_snapshot,
+            None,
+            missing,
+            pantry=pantry_snapshot,
+            url=url,
+            model=model,
+        )
 
     def ai_remix(self, data: dict) -> dict:
         if not isinstance(data, dict):
@@ -381,9 +416,7 @@ class FeatureMixin:
         url, model = self._ai_config(data)
         items = data.get("pantry_items")
         if not isinstance(items, list):
-            items = None
-        with self.lock:
-            if items is None:
+            with self.lock:
                 items = [
                     dict(row)["name"]
                     for row in self.conn.execute(
@@ -391,13 +424,13 @@ class FeatureMixin:
                            WHERE l.active = 1"""
                     )
                 ]
-            return local_ai.remix_from_pantry(
-                self.conn,
-                items,
-                constraints=data.get("constraints"),
-                url=url,
-                model=model,
-            )
+        # The model call can take seconds. Release the kitchen lock first.
+        return local_ai.remix_from_pantry(
+            items,
+            constraints=data.get("constraints"),
+            url=url,
+            model=model,
+        )
 
     def ai_cleanup(self, data: dict) -> dict:
         if not isinstance(data, dict):

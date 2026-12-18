@@ -204,8 +204,28 @@ def _fts_ids(conn: sqlite3.Connection, q: str) -> list[str] | None:
         return None
 
 
+_MAX_FTS_TOKENS = 32
+_MAX_FTS_TOKEN_LEN = 64
+
+
 def _fts_expr(q: str) -> str:
-    tokens = _TOKEN.findall(q)
+    """Build a safe FTS5 MATCH expression from user text.
+
+    Only word tokens are kept, each wrapped in double quotes, so FTS5 operators
+    (NEAR, *, -, parentheses, quotes) never reach the query parser. Token count
+    and length are capped so a hostile query cannot build a huge expression.
+    """
+    tokens: list[str] = []
+    seen: set[str] = set()
+    for raw in _TOKEN.findall(str(q or "")):
+        token = raw[:_MAX_FTS_TOKEN_LEN]
+        key = token.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        tokens.append(token)
+        if len(tokens) >= _MAX_FTS_TOKENS:
+            break
     if not tokens:
         return ""
     return " AND ".join('"' + token.replace('"', "") + '"' for token in tokens)

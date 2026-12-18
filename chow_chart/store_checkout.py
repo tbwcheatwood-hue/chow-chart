@@ -43,6 +43,7 @@ Wire-up hooks for the HTTP layer::
 from __future__ import annotations
 
 import json
+import math
 import uuid
 from datetime import date, datetime, timedelta, timezone
 
@@ -340,7 +341,7 @@ def upsert_staple(conn, data: dict) -> dict:
     if isinstance(min_qty, bool) or not isinstance(min_qty, (int, float)):
         raise HearthError("bad_quantity", "Minimum quantity must be a number.")
     min_qty = float(min_qty)
-    if min_qty < 0:
+    if not math.isfinite(min_qty) or min_qty < 0:
         raise HearthError("bad_quantity", "Minimum quantity cannot be negative.")
     unit = data.get("unit", "each")
     if not isinstance(unit, str) or unit.strip().lower() not in KNOWN_UNITS:
@@ -388,7 +389,17 @@ def _on_hand(conn, ingredient_id: str, target_unit: str, facts: dict) -> tuple[f
     ).fetchall()
     if not lots:
         return 0.0, target_unit
-    pairs = [(float(row["quantity"]), str(row["unit"]).lower()) for row in lots]
+    pairs = []
+    for row in lots:
+        try:
+            qty = float(row["quantity"])
+        except (TypeError, ValueError):
+            continue
+        if not math.isfinite(qty) or qty < 0:
+            continue
+        pairs.append((qty, str(row["unit"] or "").strip().lower()))
+    if not pairs:
+        return 0.0, target_unit
     total, unit = 0.0, target_unit
     try:
         total, unit = sum_compatible(pairs)
@@ -396,7 +407,12 @@ def _on_hand(conn, ingredient_id: str, target_unit: str, facts: dict) -> tuple[f
         direct = [(qty, u) for qty, u in pairs if u == target_unit]
         if not direct:
             direct = [(qty, u) for qty, u in pairs if u == pairs[0][1]]
-        total, unit = sum_compatible(direct)
+        if not direct:
+            return 0.0, target_unit
+        try:
+            total, unit = sum_compatible(direct)
+        except ConversionError:
+            return 0.0, target_unit
     if unit != target_unit:
         try:
             total = tidy(convert(total, unit, target_unit, facts)) or 0.0
@@ -412,8 +428,14 @@ def detect_low_staples(conn) -> list[dict]:
     low: list[dict] = []
     for staple in list_staples(conn):
         facts = _ingredient_facts(conn, staple["ingredient_id"])
+        try:
+            min_qty = float(staple["min_qty"])
+        except (TypeError, ValueError):
+            continue
+        if not math.isfinite(min_qty) or min_qty < 0:
+            continue
         on_hand, on_hand_unit = _on_hand(conn, staple["ingredient_id"], staple["unit"], facts)
-        shortfall = tidy(max(0.0, float(staple["min_qty"]) - on_hand)) or 0.0
+        shortfall = tidy(max(0.0, min_qty - on_hand)) or 0.0
         if shortfall <= 0:
             continue
         low.append(
@@ -538,19 +560,25 @@ def _merge_into_lot(conn, ingredient_id: str, location: str, quantity: float, un
         (ingredient_id, location),
     ).fetchall()
     for lot in lots:
-        lot_unit = (lot["unit"] or "").lower()
-        if lot_unit == unit:
-            merged = tidy(float(lot["quantity"]) + float(quantity)) or 0.0
-            conn.execute(
-                "UPDATE lots SET quantity = ?, updated_at = ? WHERE id = ?",
-                (merged, now, lot["id"]),
-            )
-            return lot["id"]
         try:
-            extra = convert(quantity, unit, lot_unit, facts)
-        except ConversionError:
+            existing = float(lot["quantity"])
+        except (TypeError, ValueError):
             continue
-        merged = tidy(float(lot["quantity"]) + extra) or 0.0
+        if not math.isfinite(existing) or existing < 0:
+            continue
+        lot_unit = str(lot["unit"] or "").lower()
+        if lot_unit == unit:
+            extra = float(quantity)
+        else:
+            try:
+                extra = convert(quantity, unit, lot_unit, facts)
+            except ConversionError:
+                continue
+            if not math.isfinite(extra):
+                continue
+        merged = tidy(existing + extra)
+        if merged is None or merged < 0:
+            continue
         conn.execute(
             "UPDATE lots SET quantity = ?, updated_at = ? WHERE id = ?",
             (merged, now, lot["id"]),
@@ -570,80 +598,114 @@ def checkout_checked_items(
     ``location=None`` picks a sensible place per aisle (frozen goes to the
     freezer, dry goods to the cupboard, fresh food to the fridge). An explicit
     location wins, except that frozen aisles still go to the freezer.
+
+    Replay-safe: each shop item is claimed with a conditional DELETE inside an
+    immediate transaction before any stock is written, so a double tap or two
+    concurrent requests can never add the same purchase twice.
     """
     ensure_tables(conn)
-    now = _now(now)
-    acquired = date.fromisoformat(now[:10]) if len(now) >= 10 and now[4] == "-" else date.today()
-    rows = conn.execute(
-        "SELECT * FROM shop_items WHERE checked = 1 ORDER BY aisle, label"
-    ).fetchall()
+    now_text = _now(now)
+    try:
+        acquired = date.fromisoformat(now_text[:10])
+    except ValueError:
+        acquired = date.today()
+    started = False
+    if not conn.in_transaction:
+        try:
+            conn.execute("BEGIN IMMEDIATE")
+        except Exception:  # noqa: BLE001 — a driver without explicit BEGIN still gets atomic claims
+            started = False
+        else:
+            started = True
     moved = []
     skipped = []
-    for row in rows:
-        item = dict(row)
-        aisle = item.get("aisle") or "Other"
-        days, aisle_location = shelf_life_for(aisle)
-        category = _category_for_aisle(aisle)
-        if category == "Frozen":
-            place = "freezer"
-        elif location in ("fridge", "freezer", "cupboard"):
-            place = location
-        else:
-            place = aisle_location
-        ingredient_id = _resolve_checkout_ingredient(conn, item)
-        if ingredient_id is None:
-            skipped.append({"shop_item_id": item["id"], "label": item["label"], "reason": "unmatched_ingredient"})
-            continue
-        quantity = item.get("amount_needed")
-        unit = (item.get("unit") or "").strip().lower()
-        if quantity is None or unit not in KNOWN_UNITS or float(quantity) <= 0:
-            skipped.append({"shop_item_id": item["id"], "label": item["label"], "reason": "no_known_amount"})
-            continue
-        quantity = tidy(float(quantity)) or 0.0
-        expires_on = (acquired + timedelta(days=days)).isoformat()
-        note = f"Use by {expires_on}"
-        lot_id = _merge_into_lot(conn, ingredient_id, place, quantity, unit, now)
-        if lot_id is None:
-            lot_id = _nid("lot")
-            conn.execute(
-                """INSERT INTO lots (
-                    id, ingredient_id, location, quantity, unit, certainty, use_first,
-                    label, acquired_on, pack_date, note, sample, active, created_at, updated_at
-                ) VALUES (?, ?, ?, ?, ?, 'known', 0, ?, ?, NULL, ?, 0, 1, ?, ?)""",
-                (
-                    lot_id,
-                    ingredient_id,
-                    place,
-                    quantity,
-                    unit,
-                    "Bought at checkout",
-                    acquired.isoformat(),
-                    note,
-                    now,
-                    now,
-                ),
+    try:
+        rows = conn.execute(
+            "SELECT * FROM shop_items WHERE checked = 1 ORDER BY aisle, label"
+        ).fetchall()
+        for row in rows:
+            item = dict(row)
+            aisle = item.get("aisle") or "Other"
+            days, aisle_location = shelf_life_for(aisle)
+            category = _category_for_aisle(aisle)
+            if category == "Frozen":
+                place = "freezer"
+            elif location in ("fridge", "freezer", "cupboard"):
+                place = location
+            else:
+                place = aisle_location
+            ingredient_id = _resolve_checkout_ingredient(conn, item)
+            if ingredient_id is None:
+                skipped.append({"shop_item_id": item["id"], "label": item["label"], "reason": "unmatched_ingredient"})
+                continue
+            raw_quantity = item.get("amount_needed")
+            unit = str(item.get("unit") or "").strip().lower()
+            try:
+                qty_num = float(raw_quantity) if raw_quantity is not None else None
+            except (TypeError, ValueError):
+                qty_num = None
+            if qty_num is None or not math.isfinite(qty_num) or qty_num <= 0 or unit not in KNOWN_UNITS:
+                skipped.append({"shop_item_id": item["id"], "label": item["label"], "reason": "no_known_amount"})
+                continue
+            quantity = tidy(qty_num)
+            if quantity is None or quantity <= 0:
+                skipped.append({"shop_item_id": item["id"], "label": item["label"], "reason": "no_known_amount"})
+                continue
+            # Claim this row atomically. A replay or concurrent request that
+            # already consumed it sees rowcount 0 and skips without restocking.
+            claimed = conn.execute(
+                "DELETE FROM shop_items WHERE id = ? AND checked = 1",
+                (item["id"],),
             )
-        else:
-            conn.execute(
-                "UPDATE lots SET note = COALESCE(NULLIF(note, ''), ?) WHERE id = ?",
-                (note, lot_id),
+            if claimed.rowcount != 1:
+                continue
+            conn.execute("DELETE FROM item_store WHERE shop_item_id = ?", (item["id"],))
+            expires_on = (acquired + timedelta(days=days)).isoformat()
+            note = f"Use by {expires_on}"
+            lot_id = _merge_into_lot(conn, ingredient_id, place, quantity, unit, now_text)
+            if lot_id is None:
+                lot_id = _nid("lot")
+                conn.execute(
+                    """INSERT INTO lots (
+                        id, ingredient_id, location, quantity, unit, certainty, use_first,
+                        label, acquired_on, pack_date, note, sample, active, created_at, updated_at
+                    ) VALUES (?, ?, ?, ?, ?, 'known', 0, ?, ?, NULL, ?, 0, 1, ?, ?)""",
+                    (
+                        lot_id,
+                        ingredient_id,
+                        place,
+                        quantity,
+                        unit,
+                        "Bought at checkout",
+                        acquired.isoformat(),
+                        note,
+                        now_text,
+                        now_text,
+                    ),
+                )
+            else:
+                conn.execute(
+                    "UPDATE lots SET note = COALESCE(NULLIF(note, ''), ?) WHERE id = ?",
+                    (note, lot_id),
+                )
+            moved.append(
+                {
+                    "shop_item_id": item["id"],
+                    "lot_id": lot_id,
+                    "ingredient_id": ingredient_id,
+                    "name": item["label"],
+                    "quantity": quantity,
+                    "unit": unit,
+                    "location": place,
+                    "expires_on": expires_on,
+                }
             )
-        conn.execute("DELETE FROM shop_items WHERE id = ?", (item["id"],))
-        conn.execute("DELETE FROM item_store WHERE shop_item_id = ?", (item["id"],))
-        moved.append(
-            {
-                "shop_item_id": item["id"],
-                "lot_id": lot_id,
-                "ingredient_id": ingredient_id,
-                "name": item["label"],
-                "quantity": quantity,
-                "unit": unit,
-                "location": place,
-                "expires_on": expires_on,
-            }
-        )
-    if moved:
-        conn.commit()
+        if moved or started:
+            conn.commit()
+    except Exception:
+        if conn.in_transaction:
+            conn.rollback()
+        raise
     return {"moved": moved, "skipped": skipped, "count": len(moved)}
 
 
