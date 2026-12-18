@@ -1,0 +1,233 @@
+/* Print styles for C.H.O.W. Chart.
+ * Crisp black-and-white sheets for the Weekly Menu, Sunday Prep Sheet,
+ * Shopping List, and individual Recipe Cards. Loaded after styles.css.
+ */
+
+.print-only { display: none; }
+
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+
+  body {
+    background-image: none !important;
+    min-height: 0;
+  }
+
+  /* Strip all navigation, controls, and interactive chrome. */
+  .no-print,
+  .topbar,
+  .mast,
+  .tabs,
+  .mast-actions,
+  .skip,
+  #sample-banner,
+  #app-notice,
+  #sync-panel,
+  #sync-status,
+  #lan-panel,
+  #lan-pair-panel,
+  .week-nav,
+  .day-pager,
+  .quick,
+  .search,
+  .search-card,
+  .recipe-filters,
+  .diet-toggles,
+  .chip-row,
+  .recipe-more-wrap,
+  .import-drawer,
+  .move,
+  .move-toggle,
+  .drawer,
+  .lan-card,
+  button,
+  input[type="checkbox"],
+  input[type="file"],
+  select {
+    display: none !important;
+  }
+
+  /* Hide the Cook Mode overlay completely when printing. */
+  #cook-mode-overlay,
+  [data-cook-mode],
+  .cm-timers,
+  .cm-timer-chips,
+  .cm-nav,
+  .cm-head-actions,
+  .cm-drawer-toggle {
+    display: none !important;
+  }
+
+  /* When a print mode class is set, print only that sheet. */
+  body.print-week [data-screen]:not([data-screen="week"]),
+  body.print-shop [data-screen]:not([data-screen="shop"]),
+  body.print-recipe [data-screen]:not([data-screen="recipes"]),
+  body.print-prep [data-screen]:not([data-screen="today"]) {
+    display: none !important;
+  }
+  body.print-week #view-week,
+  body.print-shop #view-shop,
+  body.print-recipe #view-recipes,
+  body.print-prep #view-today {
+    display: block !important;
+  }
+
+  /* Only show the screen that is actually visible (plus hidden attributes
+   * stay hidden so printing the Week view never leaks the Recipe drawer). */
+  [hidden] { display: none !important; }
+
+  main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+
+  .section-head {
+    border: 0 !important;
+    padding: 0 0 6pt !important;
+    margin: 0 0 8pt !important;
+    border-bottom: 1.5pt solid #000 !important;
+  }
+  .section-head .kicker,
+  .section-head .lede { color: #000 !important; }
+
+  h1, h2, h3, h4 {
+    color: #000 !important;
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  h1 { font-size: 20pt; }
+  h2 { font-size: 15pt; }
+  h3 { font-size: 12pt; }
+  h4 { font-size: 11pt; }
+
+  a { color: #000 !important; text-decoration: none; }
+  img, picture, svg {
+    max-width: 100% !important;
+    filter: grayscale(1) contrast(1.05);
+    box-shadow: none !important;
+  }
+  figure { margin: 0; }
+
+  /* Cards lose their shadows and pastel fills. */
+  body * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  .card, .recipe, .meal, .shop-aisle, .shop-item, .chip, .hero,
+  .week-rail-card, .week-board, .day, .day-col, .recipe-drawer,
+  #recipe-detail, #week-rail, #prep-sheet {
+    background: #fff !important;
+    color: #000 !important;
+    border: 1pt solid #000 !important;
+    border-radius: 0 !important;
+  }
+
+  /* Weekly Menu: one column per day, keep days from splitting awkwardly. */
+  .week-layout { display: block !important; }
+  .week-board { padding: 0 !important; border: 0 !important; }
+  .days {
+    display: block !important;
+    columns: 2;
+    column-gap: 8mm;
+  }
+  .day, .day-col, .day-column {
+    display: block !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 4mm !important;
+    padding: 3mm !important;
+  }
+  .day .meal, .day-column .meal {
+    border: 0 !important;
+    border-left: 2pt solid #000 !important;
+    padding: 1mm 0 1mm 2mm !important;
+    margin: 0 0 2mm !important;
+    break-inside: avoid;
+  }
+  .meal img, .meal picture, .meal svg { display: none !important; }
+  .meal input { border: 0 !important; background: transparent !important; }
+  #links { display: none !important; }
+
+  /* Prep-Ahead Sheet */
+  #prep-sheet, .prep-sheet {
+    display: block !important;
+    break-inside: avoid;
+  }
+  #prep-sheet ol, .prep-sheet ol,
+  #prep-sheet ul, .prep-sheet ul { padding-left: 5mm; }
+  #prep-sheet li, .prep-sheet li { margin: 0 0 1.5mm; }
+
+  /* Shopping List */
+  .shop-list { display: block !important; }
+  .shop-aisle {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 4mm !important;
+    padding: 2mm !important;
+    border: 0 !important;
+    border-bottom: 1pt solid #000 !important;
+  }
+  .shop-item {
+    display: flex !important;
+    justify-content: space-between;
+    gap: 4mm;
+    border: 0 !important;
+    border-bottom: 0.5pt dotted #555 !important;
+    padding: 1mm 0 !important;
+  }
+  .shop-item .note, .shop-item .meta { color: #000 !important; }
+
+  /* Recipe Cards / detail drawer */
+  .recipe-grid { display: block !important; }
+  .recipe-drawer-root {
+    position: static !important;
+    display: block !important;
+    background: none !important;
+  }
+  .recipe-drawer-root[hidden] { display: none !important; }
+  .recipe-drawer-scrim { display: none !important; }
+  .recipe-drawer, #recipe-detail {
+    position: static !important;
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+    inset: auto !important;
+    break-inside: avoid;
+    padding: 0 !important;
+  }
+  #recipe-detail .recipe-drawer-bar { display: none !important; }
+  #recipe-detail .detail-hero, #recipe-detail figure { break-inside: avoid; }
+  #recipe-detail .detail-cols, .detail-cols {
+    display: block !important;
+  }
+  #recipe-detail .detail-copy, .detail-copy {
+    border: 0 !important;
+    background: #fff !important;
+    padding: 2mm 0 !important;
+  }
+  #recipe-detail li { break-inside: avoid; }
+
+  /* Print-only helpers appear only on paper. */
+  .print-only { display: block !important; }
+  .print-meta { font-size: 9pt; color: #000 !important; }
+
+  /* Page break helpers */
+  .page-break { break-before: page; page-break-before: always; }
+  .avoid-break, tr, li, .meal, .recipe, .shop-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  thead { display: table-header-group; }
+  tfoot { display: table-footer-group; }
+}
