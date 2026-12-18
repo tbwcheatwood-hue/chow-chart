@@ -100,6 +100,7 @@ export function render() {
   renderShop();
   if (ctx.view === "cook" && ctx.cookMealId) renderCook();
   setView(ctx.view);
+  document.dispatchEvent(new CustomEvent("chow:rendered"));
 }
 
 function renderBanner() {

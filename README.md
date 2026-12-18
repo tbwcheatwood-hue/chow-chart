@@ -136,6 +136,37 @@ The page can be installed: `web/manifest.json` and `web/sw.js` cache the shell, 
 
 The server still binds to 127.0.0.1 unless you pass `--host`. With `--host 0.0.0.0` the terminal prints a QR code for the address, and the page can show the same code. `--pin` requires that PIN on `/api/` requests. The page itself stays open so the phone can pair. No PIN is required for the normal desktop launch. Tailscale is just another address you can pass to `--host`.
 
+## Cooking tools
+
+- **Cook Mode** opens from any recipe card, week meal, or Today suggestion. It is a full-screen, high-contrast step view with swipe and arrow-key navigation, a serving-size multiplier, a checkable ingredient drawer, and inline timers parsed from step text (`15 min`, `1 hr 30 min`, `20–25 minutes`, `45 sec`). It keeps the screen awake with the Screen Wake Lock API when the browser supports it.
+- **Prep alerts and the Prep-Ahead Sheet** scan the next seven days for thawing, overnight marinades, bean soaking, brining, and dough chilling. Alerts appear on Today; shared chopped produce and batch-cook tasks appear in the Week rail and print with `Print prep sheet`.
+- **Print view** gives clean black-and-white pages for the weekly menu, prep sheet, shopping list, and recipe detail.
+- **Live LAN sync** uses Server-Sent Events on `/api/events`. Changes made on a phone or another desktop refresh open pages; the browser retries with backoff and pauses when offline. Self-originated updates are suppressed to avoid flicker.
+- **Store profiles, staples, and checkout.** Tag aisles or items to a store, filter the Shop view by the store you are in, keep par-level "always stocked" staples that offer a one-tap refill when low, and use **Move checked items → Pantry** to turn purchased items into pantry lots with resolved units and estimated use-by dates from aisle shelf life.
+- **Nutrition and budget.** Per-serving calories, protein, carbs, fat, estimated cost, and coverage confidence come from an offline reference table of 390+ ingredients plus your kitchen's own densities. Override any local price under Settings · local grocery prices. The Week view shows a weekly budget and macro summary.
+- **Optional local AI sous-chef.** If Ollama (`http://127.0.0.1:11434`) or LM Studio (`http://127.0.0.1:1234/v1`) is running locally, the app can suggest pantry-aware substitutions, remix expiring items into a recipe, and clean up pasted recipe notes. Only loopback and private-network URLs are accepted. When no local server is running, all AI controls stay hidden.
+
+## Recipe photos
+
+Bundled photos in `web/photos/` stay as they are. Bulk generated or fetched photos are stored as WebP under `<profile>/media/recipes/` (`<slug>-full.webp` at 1200 px and `<slug>-thumb.webp` at 600 px) and served at `/media/recipes/<file>`; the cache path is ignored by git.
+
+```bash
+# Check what is missing and what would run, without network or writes
+python3 -m chow_chart.media_pipeline --dry-run --limit 10
+
+# Fill missing photos: local ComfyUI first, open-license sources as fallback
+python3 -m chow_chart.media_pipeline --provider auto
+
+# Use only local ComfyUI (default http://127.0.0.1:8188) or only open-license sources
+python3 -m chow_chart.media_pipeline --provider comfyui --comfy-url http://127.0.0.1:8188 --checkpoint model.safetensors
+python3 -m chow_chart.media_pipeline --provider open
+
+# Export attribution metadata for the fetched photos
+python3 -m chow_chart.media_pipeline --export-attribution docs/ASSETS.md
+```
+
+The same controls are in **Recipes → Fill missing recipe photos**, with live progress, cancel, and per-recipe Generate Photo / Fetch Photo / Upload Photo buttons. Runs are resumable: finished recipes are recorded in `media/recipes/.progress.json` and skipped next time unless `--force` is given.
+
 ## Layout
 
 ```
@@ -161,4 +192,4 @@ Photographs and fonts ship with the app. See [docs/ASSETS.md](docs/ASSETS.md). R
 
 ## Not in this version
 
-Barcode entry and an optional local model. Pasting a recipe link does not fetch that page. No account, no household sync, and no grocery ordering. There is no one-click “draft my week.” A suggestion never changes the pantry by itself, and it never places a shopping order.
+Barcode entry. Pasting a recipe link does not fetch that page. No account, no cloud sync, and no grocery ordering. There is no one-click “draft my week.” The local AI features need a model server you run on your own machine. A suggestion never changes the pantry by itself, and it never places a shopping order.

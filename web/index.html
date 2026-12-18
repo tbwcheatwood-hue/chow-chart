@@ -9,6 +9,7 @@
   <meta name="theme-color" content="#fbf6ee">
   <meta name="chow-lan" content="0">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="print.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -25,6 +26,8 @@
       <button type="button" data-view="shop"><span class="tab-icon" aria-hidden="true">▢</span><span>Grocery List</span></button>
     </nav>
     <div class="mast-actions">
+      <button type="button" id="theme-toggle" class="no-print" aria-pressed="false">Dark kitchen</button>
+      <span id="sync-live" class="sync-live note no-print" hidden>Live sync</span>
       <button type="button" id="print-week">Print week</button>
       <button type="button" id="print-shop">Print list</button>
       <a class="button" href="/api/export" download="chow-chart-export.json">Export</a>
@@ -86,6 +89,14 @@
           <label class="search card search-card">Search the pantry
             <input id="pantry-search" type="search" placeholder="spinach, freezer, unknown">
           </label>
+          <details class="import-drawer no-print">
+            <summary>Expiring items remix (local AI)</summary>
+            <div id="pantry-remix"></div>
+          </details>
+          <details class="import-drawer no-print">
+            <summary>Settings · local grocery prices</summary>
+            <div id="price-overrides" data-price-overrides></div>
+          </details>
           <div id="pantry-groups"></div>
         </div>
         <aside class="pantry-side">
@@ -104,8 +115,10 @@
         <div class="week-nav no-print">
           <button type="button" id="week-prev">← Previous week</button>
           <button type="button" id="week-next">Next week →</button>
+          <button type="button" id="print-prep">Print prep sheet</button>
         </div>
       </header>
+      <div id="week-nutrition" class="week-nutrition no-print" data-week-nutrition></div>
       <div class="week-layout">
         <div class="week-main">
           <div id="day-pager" class="day-pager no-print"></div>
@@ -133,9 +146,13 @@
           <p class="lede">Search hundreds of recipes, filter by meal, cuisine, or pantry, and keep your own kitchen copy.</p>
         </div>
       </header>
-      <label class="search card search-card recipe-search-card">Search recipes
+      <label class="search card search-card recipe-search-card">Search recipes <span class="note shortcut-hint">Press /</span>
         <input id="recipe-search" type="search" placeholder="Try chicken, tofu, pasta, curry, soup…">
       </label>
+      <details class="import-drawer no-print">
+        <summary>Fill missing recipe photos</summary>
+        <div id="media-panel" data-media-panel></div>
+      </details>
       <details class="import-drawer no-print">
         <summary>Import your own recipe</summary>
         <form id="recipe-import" class="quick">
@@ -165,6 +182,7 @@
         <h1>Only what the week is short</h1>
         <p class="lede">Groceries appear here when the plan needs more than the pantry has.</p>
       </header>
+      <div id="shop-tools" class="shop-tools no-print"></div>
       <form id="manual-add" class="quick card no-print">
         <label for="manual-label">Add a note of your own</label>
         <div class="inline-row">

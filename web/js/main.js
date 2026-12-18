@@ -6,6 +6,11 @@ import { cookLines, ensureLibrary, openRecipe, renderCook } from "./recipes.js";
 import { ctx, render, setView, showError, takeState } from "./store.js";
 import { drawLinks, renderDrawer, renderWeek } from "./week.js";
 import { renderPantry } from "./pantry.js";
+import { initMediaUi } from "./media_ui.js";
+import { initCookMode } from "./cook_mode.js";
+import { initSync } from "./sync.js";
+import { renderPriceOverrides, renderWeekNutritionBar } from "./nutrition_ui.js";
+import { initAiSouschef, renderCleanupButton, renderRemixTrigger } from "./ai_souschef.js";
 
 function isoShift(iso, days) {
   const [year, month, day] = iso.split("-").map(Number);
@@ -155,6 +160,39 @@ document.addEventListener("click", async (event) => {
     document.body.classList.add("print-shop");
     document.body.classList.remove("print-week");
     window.print();
+    return;
+  }
+  if (event.target.id === "print-prep") {
+    setView("week");
+    document.body.classList.add("print-week");
+    document.body.classList.remove("print-shop");
+    window.print();
+    return;
+  }
+  if (event.target.id === "theme-toggle") {
+    const dark = document.documentElement.dataset.theme === "dark";
+    setTheme(dark ? "light" : "dark", true);
+    return;
+  }
+  if (event.target.id === "shop-checkout") {
+    event.target.disabled = true;
+    try {
+      const result = await api("/api/shop/checkout", { location: "fridge" });
+      takeState(result);
+    } catch (error) {
+      showError(error);
+      event.target.disabled = false;
+    }
+    return;
+  }
+  if (event.target.id === "add-low-staples") {
+    event.target.disabled = true;
+    try {
+      takeState(await api("/api/staples/add-low", {}));
+    } catch (error) {
+      showError(error);
+      event.target.disabled = false;
+    }
     return;
   }
   if (event.target.id === "close-cook") {
@@ -413,6 +451,130 @@ if (lanPair) {
   });
 }
 
+function setTheme(theme, persist) {
+  const value = theme === "dark" ? "dark" : "light";
+  document.documentElement.dataset.theme = value;
+  const button = $("#theme-toggle");
+  if (button) {
+    button.setAttribute("aria-pressed", value === "dark" ? "true" : "false");
+    button.textContent = value === "dark" ? "Light kitchen" : "Dark kitchen";
+  }
+  if (persist) {
+    try { localStorage.setItem("chow-theme", value); } catch (error) { /* private mode */ }
+    api("/api/settings", undefined, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ theme: value }),
+    }).catch(() => {});
+  }
+}
+
+try {
+  const savedTheme = localStorage.getItem("chow-theme");
+  if (savedTheme) setTheme(savedTheme, false);
+} catch (error) { /* ignore */ }
+
+function scheduleStateRefresh() {
+  window.clearTimeout(scheduleStateRefresh.timer);
+  scheduleStateRefresh.timer = window.setTimeout(async () => {
+    try {
+      const data = await api("/api/state");
+      ctx.state = data;
+      render();
+    } catch (error) { /* stay with the current view */ }
+  }, 220);
+}
+
+let extrasTimer = null;
+let extrasToken = 0;
+let pricesLoaded = false;
+
+async function refreshExtras() {
+  const token = ++extrasToken;
+  const weekHost = $("#week-nutrition");
+  if (weekHost && weekHost.dataset.loading !== "1") {
+    weekHost.dataset.loading = "1";
+    try {
+      const data = await api("/api/week/nutrition");
+      if (token === extrasToken) renderWeekNutritionBar(weekHost, data);
+    } catch (error) { /* nutrition is optional */ }
+    weekHost.dataset.loading = "";
+  }
+  const priceHost = $("#price-overrides");
+  if (priceHost && !pricesLoaded) {
+    pricesLoaded = true;
+    try {
+      const data = await api("/api/nutrition/prices");
+      renderPriceOverrides(priceHost, data.overrides || data, null, { apiBase: "/api", onChange: () => scheduleStateRefresh() });
+    } catch (error) {
+      pricesLoaded = false;
+    }
+  }
+  const remixHost = $("#pantry-remix");
+  if (remixHost && ctx.state) {
+    const expiring = ((ctx.state.today_view && ctx.state.today_view.use_first) || []).map((item) => item.name);
+    renderRemixTrigger(remixHost, expiring, async (recipe) => {
+      try {
+        const result = await api("/api/recipes", {
+          title: recipe.title,
+          servings: recipe.servings || 2,
+          minutes: recipe.minutes || 30,
+          lines: (recipe.lines || []).map((line) => ({ name: line.name, quantity: line.quantity, unit: line.unit, raw: line.raw || line.name })),
+          steps: recipe.steps || [],
+          summary: recipe.summary,
+        });
+        takeState(result);
+        setView("recipes");
+        ensureLibrary();
+      } catch (error) { showError(error); }
+    });
+  }
+}
+
+document.addEventListener("chow:rendered", () => {
+  window.clearTimeout(extrasTimer);
+  extrasTimer = window.setTimeout(refreshExtras, 120);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+  const target = event.target;
+  const tag = (target && target.tagName ? target.tagName : "").toLowerCase();
+  if (tag === "input" || tag === "textarea" || tag === "select" || (target && target.isContentEditable)) return;
+  event.preventDefault();
+  setView("recipes");
+  ensureLibrary();
+  const input = $("#recipe-search");
+  if (input) input.focus();
+});
+
+initCookMode();
+initMediaUi();
+initAiSouschef();
+initSync({
+  handlers: {
+    shopping_updated: scheduleStateRefresh,
+    week_updated: scheduleStateRefresh,
+    pantry_updated: scheduleStateRefresh,
+    recipe_updated: scheduleStateRefresh,
+    media_progress: () => {},
+  },
+  onStatus: (status) => {
+    const live = $("#sync-live");
+    if (!live) return;
+    live.hidden = status !== "connected";
+    live.textContent = status === "connected" ? "Live sync" : "";
+  },
+});
+
+api("/api/settings").then((settings) => {
+  if (settings && settings.theme) {
+    let local = null;
+    try { local = localStorage.getItem("chow-theme"); } catch (error) { local = null; }
+    if (!local) setTheme(settings.theme, false);
+  }
+}).catch(() => {});
+
 try {
   startOffline();
 } catch (error) {
@@ -422,6 +584,17 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/sw.js").catch(() => {
     /* The chart still works when the worker cannot register. */
   });
+}
+
+const cleanHost = $("#import-body");
+if (cleanHost) {
+  renderCleanupButton(cleanHost, (recipe) => {
+    const lines = (recipe.lines || []).map((line) => [line.quantity, line.unit, line.name].filter((part) => part !== null && part !== undefined && part !== "").join(" "));
+    const steps = (recipe.steps || []).map((step) => (typeof step === "string" ? step : step.text || "")).filter(Boolean);
+    cleanHost.value = [recipe.title || "", "", ...lines, "", ...steps].join("\n");
+    const note = $("#import-note");
+    if (note) note.textContent = "Cleaned by local AI. Choose Preview import to review it.";
+  }).catch(() => {});
 }
 
 refreshLan();

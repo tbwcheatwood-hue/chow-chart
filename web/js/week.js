@@ -68,6 +68,7 @@ function mealCard(meal) {
         </div>
         <button type="button" data-pin="${esc(meal.id)}">${meal.pinned ? "Unpin" : "Pin"}</button>
         ${meal.status === "planned" ? `<button type="button" data-cook="${esc(meal.id)}">Cook</button>` : ""}
+        ${meal.recipe_id ? `<button type="button" data-cook-mode="${esc(meal.recipe_id)}">Cook Mode</button>` : ""}
         ${meal.cook_event_id ? `<button type="button" data-reverse="${esc(meal.cook_event_id)}">Reverse cook</button>` : ""}
       </form>
     </article>`;
@@ -111,6 +112,16 @@ function renderWeekRail() {
         return `<li>${esc(meal.title)} <span class="note">(${esc(detail)})</span></li>`;
       }).join("")
     : `<li>Plan a meal with <strong>Save one portion</strong> to build your prep list.</li>`;
+  const prepSheet = (ctx.state.prep && ctx.state.prep.sheet) || { shared_prep: [], batch_cook: [] };
+  const shared = prepSheet.shared_prep || [];
+  const batch = prepSheet.batch_cook || [];
+  const prepSheetHtml = shared.length || batch.length
+    ? `<section class="week-rail-card prep-sheet">
+        <h2>Sunday Prep-Ahead Sheet</h2>
+        ${shared.length ? `<h3>Chop once</h3><ul>${shared.map((item) => `<li>${esc(item.name)} <span class="note">${esc(item.total_label || "")} · used in ${esc(item.count)} meals</span></li>`).join("")}</ul>` : ""}
+        ${batch.length ? `<h3>Batch-cook</h3><ul>${batch.map((item) => `<li>${esc(item.task)} <span class="note">${esc(item.total_label || "")} · ${esc(item.count)} meals</span></li>`).join("")}</ul>` : ""}
+      </section>`
+    : "";
   const shop = ctx.state.shop || {};
   const aisles = shop.aisles || [];
   const total = aisles.reduce((sum, aisle) => sum + aisle.items.length, 0);
@@ -126,6 +137,7 @@ function renderWeekRail() {
       <h2>Sunday Batch-Prep Plan</h2>
       <ul>${prepList}</ul>
     </section>
+    ${prepSheetHtml}
     <section class="week-rail-card grocery">
       <h2>Grocery List <span class="rail-count">${esc(total)} item${total === 1 ? "" : "s"}</span></h2>
       ${shopHtml}

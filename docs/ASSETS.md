@@ -36,3 +36,13 @@ is also shown in the interface. Recipe wording is original and not taken from
 those pages.
 
 `web/favicon.svg` is original.
+
+## Generated and fetched recipe media
+
+Bulk recipe photos are not stored in git. They live in the running profile under
+`<profile>/media/recipes/` as `<slug>-full.webp` (1200 px) and `<slug>-thumb.webp`
+(600 px), produced by `python -m chow_chart.media_pipeline`. Each recipe's
+`photo_credit` column shows the credit line. Open-license hits record source URL,
+author, and license; run
+`python -m chow_chart.media_pipeline --export-attribution docs/local-media-attributions.md`
+to export the full table for the photos currently in a profile.

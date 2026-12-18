@@ -3,3 +3,9 @@ __pycache__/
 *.db
 *.sqlite
 .venv/
+
+# Bulk generated / fetched recipe media lives in the profile data dir, not in git.
+media/recipes/
+data/media/
+chow_chart/media/
+*.webp.tmp

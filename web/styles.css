@@ -949,6 +949,78 @@ details.causes summary { cursor: pointer; color: var(--olive-deep); font-weight:
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* Dark / high-contrast kitchen mode */
+[data-theme="dark"] {
+  --oat: #15130f;
+  --paper: #211d18;
+  --paper-deep: #2a251e;
+  --ink: #f3ece0;
+  --muted: #bdb2a2;
+  --line: #3a332a;
+  --olive: #a8bd86;
+  --olive-deep: #d7e6bd;
+  --olive-soft: #2d3926;
+  --citrus: #e08a75;
+  --burgundy: #e6a2a2;
+  --burgundy-soft: #3a2424;
+  --peach: #3a2d24;
+  --peach-deep: #4a382b;
+  --citrus-soft: #3a2a22;
+  --lavender: #322c40;
+  --lavender-soft: #2a2535;
+  --lavender-ink: #d9d0ee;
+  --sage: #98a986;
+  --shadow: 0 2px 0 rgba(0, 0, 0, 0.2), 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-soft: 0 1px 0 rgba(0, 0, 0, 0.3);
+  color-scheme: dark;
+}
+[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at 8% 6%, rgba(80, 70, 110, 0.35), transparent 28rem),
+    radial-gradient(circle at 96% 16%, rgba(120, 70, 50, 0.28), transparent 30rem),
+    var(--oat);
+}
+[data-theme="dark"] .card, [data-theme="dark"] .topbar, [data-theme="dark"] .day, [data-theme="dark"] .meal,
+[data-theme="dark"] .recipe, [data-theme="dark"] .shop-item, [data-theme="dark"] .week-rail-card,
+[data-theme="dark"] .detail-card, [data-theme="dark"] .drawer, [data-theme="dark"] .index,
+[data-theme="dark"] .hero, [data-theme="dark"] .recipe-detail {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+[data-theme="dark"] input, [data-theme="dark"] select, [data-theme="dark"] textarea {
+  background: #1a1713;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+/* New feature panels */
+.shop-tools { margin: 1rem 0; display: grid; gap: 0.8rem; }
+.shop-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem; padding: 0.8rem 1rem; }
+.shop-toolbar label { flex-direction: row; align-items: center; gap: 0.4rem; }
+.low-staples { padding: 0.8rem 1rem; }
+.low-staples ul { margin: 0.4rem 0; padding-left: 1.1rem; }
+.prep-alerts { margin: 1rem 0; padding: 1rem 1.2rem; border-left: 4px solid var(--burgundy); }
+.prep-alerts ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+.week-nutrition { margin: 0.6rem 0 1rem; }
+.nutri-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
+.nutri-badge { display: inline-flex; gap: 0.3rem; align-items: baseline; padding: 0.2rem 0.55rem; border-radius: 999px; background: var(--olive-soft); color: var(--ink); font-size: 0.85rem; }
+.nutri-bar, .week-nutrition .nutri-badges { padding: 0.6rem 0.9rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); }
+.price-override-form { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; margin-bottom: 0.6rem; }
+.price-override-list { list-style: none; padding: 0; margin: 0.4rem 0 0; }
+.price-override-item { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.25rem 0; }
+.media-panel { margin-top: 0.6rem; }
+.media-fields { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); margin: 0.6rem 0; }
+.media-buttons { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.media-progress { height: 0.6rem; border-radius: 999px; background: var(--paper-deep); overflow: hidden; margin: 0.5rem 0; }
+.media-progress-bar { height: 100%; background: var(--olive); transition: width 0.3s ease; }
+.ai-sub { margin: 0.5rem 0; }
+.ai-button { border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.8rem; background: var(--lavender-soft); color: var(--lavender-ink); cursor: pointer; }
+.ai-result { margin: 0.4rem 0; font-size: 0.9rem; }
+.ai-swap { margin: 0.3rem 0; }
+.ai-ratio { color: var(--muted); }
+.shortcut-hint { font-weight: 400; font-size: 0.75rem; }
+.sync-live { color: var(--olive); font-weight: 600; }
 @media print {
   .no-print, .tabs, .move, .drawer, .quick, .search, .recipe-filters, .recipe-drawer-root, .week-side { display: none !important; }
   body { background: white; }

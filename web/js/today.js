@@ -25,6 +25,7 @@ export function renderToday() {
           <div class="hero-actions">
             <button type="button" class="primary" id="plan-today">Plan for ${esc(todayDay.label)}</button>
             ${monday ? `<button type="button" id="plan-monday">Put it on Monday</button>` : ""}
+            <button type="button" data-cook-mode="${esc(rec.recipe_id)}">Cook Mode</button>
           </div>
           <p class="rule note">${esc(rec.rule)}</p>
           <p class="credit">${esc(rec.photo_credit || "")}</p>
@@ -43,8 +44,17 @@ export function renderToday() {
   const list = (items, empty) => items.length
     ? `<ul>${items.map((item) => `<li><button type="button" class="quiet" data-open-recipe="${esc(item.recipe_id)}">${esc(item.title)}</button> <span class="note">${esc(item.reason)}</span></li>`).join("")}</ul>`
     : `<p class="note">${empty}</p>`;
+  const alerts = today.prep_alerts || [];
+  const alertHtml = alerts.length
+    ? `<section class="prep-alerts card no-print">
+        <p class="kicker">Start now for later</p>
+        <h2>Advance prep alerts</h2>
+        <ul>${alerts.map((alert) => `<li><strong>${esc(alert.action)}</strong> · ${esc(alert.title)} <span class="note">(${esc(alert.meal_day)} ${esc(alert.slot)})</span>${alert.overdue ? ` <span class="status status-short">Overdue</span>` : ""}<p class="note">${esc(alert.message)}</p></li>`).join("")}</ul>
+      </section>`
+    : "";
   root.innerHTML = `
     ${hero}
+    ${alertHtml}
     <section class="rail">
       <h2>Use these first</h2>
       <div class="chips">${chips || `<p class="note">Nothing is flagged. Mark an ingredient “use first” in the pantry.</p>`}</div>

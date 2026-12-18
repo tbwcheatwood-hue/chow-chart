@@ -176,8 +176,9 @@ CREATE TABLE IF NOT EXISTS idempotency (
 
 
 # Version 1 is the schema above. Version 2 adds catalog columns and the FTS index.
+# Version 3 adds recipe photo metadata, store/staples tables, price overrides and settings.
 # Later versions append steps. Nothing here drops a table or deletes a kitchen row.
-LATEST_VERSION = 2
+LATEST_VERSION = 3
 
 # Columns added in version 2. Each is nullable or has a default so version 1 rows survive.
 _RECIPE_V2_COLUMNS = (
@@ -385,6 +386,9 @@ def _migrate(conn: sqlite3.Connection) -> None:
         version = 1
     if version < 2:
         _migrate_v2(conn)
+        version = 2
+    if version < 3:
+        _migrate_v3(conn)
 
 
 def _migrate_v2(conn: sqlite3.Connection) -> None:
@@ -411,6 +415,59 @@ def _migrate_v2(conn: sqlite3.Connection) -> None:
     _install_fts_triggers(conn)
     rebuild_recipe_fts(conn)
     conn.execute("PRAGMA user_version = 2")
+    conn.commit()
+
+
+_RECIPE_V3_COLUMNS = (
+    ("photo_source", "TEXT"),
+    ("photo_attribution", "TEXT"),
+    ("photo_license", "TEXT"),
+    ("photo_updated_at", "TEXT"),
+)
+
+
+def _migrate_v3(conn: sqlite3.Connection) -> None:
+    present = {row[1] for row in conn.execute("PRAGMA table_info(recipes)")}
+    for name, declaration in _RECIPE_V3_COLUMNS:
+        if name not in present:
+            conn.execute(f"ALTER TABLE recipes ADD COLUMN {name} {declaration}")
+    conn.executescript(
+        """
+        CREATE TABLE IF NOT EXISTS store_profiles (
+          id TEXT PRIMARY KEY,
+          name TEXT NOT NULL,
+          kind TEXT NOT NULL DEFAULT 'Supermarket',
+          aisle_tags TEXT NOT NULL DEFAULT '[]',
+          created_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS aisle_store (
+          aisle TEXT PRIMARY KEY,
+          store_id TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS item_store (
+          shop_item_id TEXT PRIMARY KEY,
+          store_id TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS pantry_staples (
+          ingredient_id TEXT PRIMARY KEY,
+          min_qty REAL NOT NULL DEFAULT 0,
+          unit TEXT NOT NULL DEFAULT 'each',
+          store_id TEXT,
+          created_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS ingredient_price_overrides (
+          ingredient TEXT PRIMARY KEY,
+          usd_per_unit REAL NOT NULL,
+          unit TEXT,
+          updated_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS app_settings (
+          key TEXT PRIMARY KEY,
+          value TEXT NOT NULL
+        );
+        """
+    )
+    conn.execute("PRAGMA user_version = 3")
     conn.commit()
 
 

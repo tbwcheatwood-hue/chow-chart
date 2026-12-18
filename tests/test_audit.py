@@ -108,7 +108,7 @@ class DatabaseTests(unittest.TestCase):
 
             conn = connect(root / "chow-chart.db")
             try:
-                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 2)
+                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 3)
                 self.assertEqual(conn.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()[0], "kept")
                 self.assertEqual(conn.execute("PRAGMA foreign_keys").fetchone()[0], 1)
                 self.assertEqual(conn.execute("PRAGMA journal_mode").fetchone()[0].lower(), "wal")

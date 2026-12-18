@@ -27,6 +27,7 @@ from .services.pantry import PantryMixin
 from .services.planner import PlannerMixin
 from .services.recipes import RecipeMixin
 from .services.shopping import ShoppingMixin
+from .services.features import FeatureMixin
 from .units import KNOWN_UNITS, fmt_qty, tidy
 
 __all__ = ["Hearth", "HearthError"]
@@ -67,7 +68,7 @@ def _catalog_fields(recipe: dict) -> dict:
     }
 
 
-class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
+class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin, FeatureMixin):
 
     def __init__(self, home: str | Path, *, seed_demo: bool = True):
         self.home = Path(home)
@@ -407,6 +408,9 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "photo": recipe.get("photo"),
                 "photo_credit": recipe.get("photo_credit"),
                 "photo_alt": recipe.get("photo_alt"),
+                "photo_source": recipe.get("photo_source"),
+                "photo_license": recipe.get("photo_license"),
+                "photo_updated_at": recipe.get("photo_updated_at"),
                 "tags": recipe.get("tags") or "",
                 "created_by": recipe["created_by"],
                 "steps": steps,
@@ -418,6 +422,22 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             recipe_cards.append(card)
 
         shop_items = self._rows("SELECT * FROM shop_items ORDER BY aisle, origin, label")
+        from . import store_checkout as _sc
+
+        try:
+            _sc.ensure_tables(self.conn)
+            _item_stores = {
+                row["shop_item_id"]: row["store_id"]
+                for row in self.conn.execute("SELECT shop_item_id, store_id FROM item_store")
+            }
+            _aisle_stores = {
+                row["aisle"]: row["store_id"]
+                for row in self.conn.execute("SELECT aisle, store_id FROM aisle_store")
+            }
+            _stores = _sc.list_stores(self.conn)
+            _staples = _sc.low_staples_summary(self.conn)
+        except Exception:  # noqa: BLE001 — a legacy kitchen still renders the list
+            _item_stores, _aisle_stores, _stores, _staples = {}, {}, [], {"staples": [], "low": [], "stores": []}
         aisles: dict[str, list] = {}
         for item in shop_items:
             try:
@@ -438,6 +458,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "checked": bool(item["checked"]),
                 "package_note": item.get("package_note") or "",
                 "estimate": bool(item["estimate"]),
+                "store_id": _item_stores.get(item["id"]) or _aisle_stores.get(item["aisle"] or "Other"),
                 "causes": [
                     {
                         "meal_id": cause.get("meal_id"),
@@ -466,6 +487,11 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "This is not an allergy check, and it does not mean a recipe is safe."
             )
 
+        prepared = {"alerts": [], "today_alerts": [], "sheet": {"shared_prep": [], "batch_cook": []}}
+        try:
+            prepared = self.prep_week(today)
+        except Exception:  # noqa: BLE001 — prep is an aid, not the record
+            pass
         sample = self._meta("sample") == "1" and any(lot["sample"] for lot in self._lots(active_only=True))
         return {
             "version": __version__,
@@ -486,11 +512,15 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "can_cook_now": can_cook,
                 "missing": missing,
                 "planned": planned,
+                "prep_alerts": prepared["today_alerts"],
                 "excluded_note": excluded_note,
             },
             "pantry": pantry,
             "week": {"days": days, "links": proj["links"]},
             "recipes": recipe_cards,
+            "prep": {"alerts": prepared["alerts"], "sheet": prepared["sheet"]},
+            "stores": _stores,
+            "staples": _staples,
             "shop": {
                 "aisles": ordered_aisles,
                 "unresolved": proj["unresolved"],
@@ -542,6 +572,9 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "photo": recipe.get("photo"),
                 "photo_credit": recipe.get("photo_credit"),
                 "photo_alt": recipe.get("photo_alt"),
+                "photo_source": recipe.get("photo_source"),
+                "photo_license": recipe.get("photo_license"),
+                "photo_updated_at": recipe.get("photo_updated_at"),
                 "tags": recipe.get("tags") or "",
                 "created_by": recipe["created_by"],
                 "steps": steps,

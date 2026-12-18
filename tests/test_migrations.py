@@ -29,7 +29,7 @@ class MigrationTests(unittest.TestCase):
             finally:
                 conn.close()
 
-            self.assertEqual(version, 2)
+            self.assertEqual(version, 3)
             self.assertEqual(kept, "kept")
             self.assertTrue(list(Path(tmp).glob("chow-chart.db.pre-migrate-0*")))
 
@@ -71,7 +71,7 @@ class MigrationTests(unittest.TestCase):
             finally:
                 conn.close()
 
-            self.assertEqual(version, 2)
+            self.assertEqual(version, 3)
             self.assertEqual(row["title"], "Lemon chickpea skillet")
             self.assertEqual(row["slug"], "recipe-skillet")
             self.assertEqual(row["description"], "A single pan")
@@ -95,7 +95,7 @@ class MigrationTests(unittest.TestCase):
             before = list(Path(tmp).glob("chow-chart.db.pre-migrate-*"))
             conn = connect(path)
             try:
-                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 2)
+                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 3)
                 row = conn.execute("SELECT name FROM ingredients WHERE id = 'audit-salt'").fetchone()
                 self.assertEqual(row["name"], "audit salt")
             finally:

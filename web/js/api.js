@@ -1,5 +1,7 @@
 /* Fetch helper and HTML escaping shared by every screen. */
 
+import { markLocalMutation } from "./sync.js";
+
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
@@ -14,6 +16,7 @@ export async function api(path, body, extra) {
     ? { method: "GET" }
     : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
   if (extra) Object.assign(options, extra);
+  if (options.method && options.method !== "GET") markLocalMutation("any");
   let response;
   try {
     response = await fetch(path, options);
@@ -68,6 +71,11 @@ export function photoPicture(src, alt, kind = "detail") {
   if (url.startsWith("/api/")) {
     // A photo uploaded to this kitchen has no bundled webp/thumb variant.
     return `<img src="${esc(url)}" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy">`;
+  }
+  if (url.startsWith("/media/")) {
+    // Generated or fetched recipe photos live in the profile media folder.
+    const shown = kind === "thumb" ? url.replace("-full.webp", "-thumb.webp") : url;
+    return `<img src="${esc(shown)}" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy">`;
   }
   const stem = url.replace(/\.[^.]+$/, "");
   const webp = kind === "thumb" ? `${stem}-thumb.webp` : `${stem}.webp`;

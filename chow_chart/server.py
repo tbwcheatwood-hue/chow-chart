@@ -110,7 +110,7 @@ class HearthHandler(BaseHTTPRequestHandler):
         self._dispatch()
 
     def do_PUT(self) -> None:  # noqa: N802
-        self._method_not_allowed()
+        self._dispatch()
 
     def do_PATCH(self) -> None:  # noqa: N802
         self._method_not_allowed()
@@ -133,9 +133,15 @@ class HearthHandler(BaseHTTPRequestHandler):
                     raise HearthError("bad_path", "That action does not exist.")
                 self._send(404, {"error": {"code": "missing", "message": "Not found."}})
                 return
-            if path.startswith("/api/") or path == "/api":
+            if self.command == "GET" and path.startswith("/media/recipes/"):
+                self._serve_media(path)
+            elif path.startswith("/api/") or path == "/api":
                 self._api(path)
+                if self.command in ("POST", "PUT"):
+                    self._publish(path)
             else:
+                if self.command != "GET":
+                    raise HearthError("bad_method", "That method is not allowed.")
                 self._static(path)
         except HearthError as exc:
             self.hearth.conn.rollback()
@@ -207,6 +213,75 @@ class HearthHandler(BaseHTTPRequestHandler):
             return _multipart_image(raw, ctype)
         return self._body(MAX_PHOTO)
 
+    def _serve_media(self, path: str) -> None:
+        name = path[len("/media/recipes/"):]
+        if "/" in name or "\\" in name or not safe_name(name):
+            self._send(404, {"error": {"code": "missing", "message": "Not found."}})
+            return
+        root = (self.hearth.home / "media" / "recipes").resolve()
+        target = (root / name).resolve()
+        try:
+            target.relative_to(root)
+        except ValueError:
+            self._send(404, {"error": {"code": "missing", "message": "Not found."}})
+            return
+        if not target.is_file():
+            self._send(404, {"error": {"code": "missing", "message": "Not found."}})
+            return
+        data = target.read_bytes()
+        mime = "image/webp" if target.suffix.lower() == ".webp" else (mimetypes.guess_type(target.name)[0] or "application/octet-stream")
+        stat = target.stat()
+        etag = f'"{stat.st_size:x}-{stat.st_mtime_ns:x}"'
+        cache = "public, max-age=86400"
+        if _etag_matches(self.headers.get("If-None-Match"), etag):
+            self._send(304, b"", mime, cache_control=cache, etag=etag)
+            return
+        self._send(200, data, mime, cache_control=cache, etag=etag)
+
+    def _serve_events(self) -> None:
+        from .events import BUS
+
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+        self.send_header("Cache-Control", "no-cache, no-transform")
+        self.send_header("X-Accel-Buffering", "no")
+        self.send_header("Connection", "close")
+        self.end_headers()
+        try:
+            for chunk in BUS.stream(heartbeat_seconds=15.0):
+                self.wfile.write(chunk.encode("utf-8"))
+                self.wfile.flush()
+        except (BrokenPipeError, ConnectionResetError, OSError):
+            pass
+        self.close_connection = True
+
+    def _publish(self, path: str) -> None:
+        from .events import emit
+
+        if path.startswith("/api/ai") or path.startswith("/api/settings") or path.startswith("/api/auth"):
+            return
+        if path.startswith("/api/media") or "/photo/" in path:
+            emit("media_progress", {"path": path})
+        if path.startswith("/api/shop") or path.startswith("/api/staples") or path.startswith("/api/stores"):
+            emit("shopping_updated", {"path": path})
+        if path == "/api/shop/checkout" or path.startswith("/api/cook"):
+            emit("pantry_updated", {"path": path})
+        elif path.startswith("/api/pantry") and not path.startswith("/api/pantry/quick"):
+            emit("pantry_updated", {"path": path})
+        if path.startswith("/api/recipes"):
+            emit("recipe_updated", {"path": path})
+        if (
+            path.startswith("/api/plan")
+            or path.startswith("/api/week")
+            or path.startswith("/api/meals")
+            or path.startswith("/api/cook")
+            or path.startswith("/api/undo")
+            or path.startswith("/api/portions")
+            or path.startswith("/api/events/")
+            or path.startswith("/api/exclusions")
+        ):
+            emit("week_updated", {"path": path})
+
     def _serve_upload(self, name: str) -> None:
         if not safe_name(name):
             raise HearthError("bad_path", "That action does not exist.")
@@ -252,8 +327,51 @@ class HearthHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(data)
             return
+        if self.command == "GET" and tail == ["events"]:
+            self._serve_events()
+            return
         if self.command == "GET" and tail == ["recipes", "facets"]:
             self._send(200, hearth.recipe_facets())
+            return
+        if self.command == "GET" and tail == ["media", "status"]:
+            self._send(200, hearth.media_status())
+            return
+        if self.command == "GET" and tail == ["prep", "week"]:
+            from urllib.parse import parse_qs
+
+            query = parse_qs(urlparse(self.path).query)
+            day = (query.get("day") or [""])[0] or None
+            self._send(200, hearth.prep_week(day))
+            return
+        if self.command == "GET" and tail == ["staples"]:
+            self._send(200, hearth.stores_payload())
+            return
+        if self.command == "GET" and tail == ["stores"]:
+            self._send(200, hearth.stores_payload())
+            return
+        if self.command == "GET" and tail == ["nutrition", "prices"]:
+            self._send(200, hearth.price_overrides())
+            return
+        if self.command == "GET" and tail == ["week", "nutrition"]:
+            from urllib.parse import parse_qs
+
+            query = parse_qs(urlparse(self.path).query)
+            start = (query.get("start") or [""])[0] or None
+            end = (query.get("end") or [""])[0] or None
+            self._send(200, hearth.week_nutrition_payload(start, end))
+            return
+        if self.command == "GET" and tail == ["settings"]:
+            self._send(200, hearth.settings())
+            return
+        if self.command == "GET" and tail == ["ai", "status"]:
+            from urllib.parse import parse_qs
+
+            query = parse_qs(urlparse(self.path).query)
+            data = {k: (query.get(k) or [""])[0] for k in ("url", "model")}
+            self._send(200, hearth.ai_status(data))
+            return
+        if self.command == "GET" and len(tail) == 3 and tail[0] == "recipes" and tail[2] == "nutrition":
+            self._send(200, hearth.recipe_nutrition(tail[1]))
             return
         if self.command == "GET" and tail == ["recipes"]:
             from urllib.parse import parse_qs
@@ -302,13 +420,19 @@ class HearthHandler(BaseHTTPRequestHandler):
                 recipe = {**recipe, "scaled": hearth.scaled_recipe(tail[1], servings)}
             self._send(200, recipe)
             return
-        if self.command != "POST":
+        if self.command not in ("POST", "PUT"):
             raise HearthError("bad_method", "That action does not exist.")
         if tail == ["restore"]:
             raw = self._body(MAX_BACKUP)
             if self.headers.get("X-CHOW-Restore") != "replace":
                 raise HearthError("confirm", "Restoring replaces this profile. Send the confirm header from the restore button.")
             self._send(200, hearth.restore_bytes(raw))
+            return
+        if len(tail) == 4 and tail[0] == "recipes" and tail[2] == "photo" and tail[3] in {"generate", "fetch"}:
+            if self.command != "POST":
+                raise HearthError("bad_method", "That action does not exist.")
+            data = self._json()
+            self._send(200, hearth.media_recipe_photo(tail[1], tail[3]))
             return
         if len(tail) == 3 and tail[0] == "recipes" and tail[2] == "photo":
             self._send(200, hearth.set_recipe_photo(tail[1], self._image_bytes()))
@@ -321,6 +445,60 @@ class HearthHandler(BaseHTTPRequestHandler):
                 raise HearthError("bad_request", f"{name} is required.")
             return value
 
+        if self.command == "PUT" or tail in (
+            ["media", "backfill"],
+            ["media", "cancel"],
+            ["staples"],
+            ["staples", "add-low"],
+            ["stores"],
+            ["nutrition", "prices"],
+            ["settings"],
+            ["shop", "checkout"],
+            ["ai", "substitute"],
+            ["ai", "remix"],
+            ["ai", "cleanup"],
+        ):
+            if tail == ["media", "backfill"]:
+                self._send(200, hearth.media_backfill(data))
+            elif tail == ["media", "cancel"]:
+                self._send(200, hearth.media_cancel())
+            elif tail == ["staples", "add-low"]:
+                self._send(200, hearth.add_low_staples(data.get("store_id") if isinstance(data.get("store_id"), str) else None))
+            elif tail == ["staples"]:
+                if data.get("add_low"):
+                    self._send(200, hearth.add_low_staples(data.get("store_id") if isinstance(data.get("store_id"), str) else None))
+                elif data.get("remove") or data.get("delete"):
+                    ingredient_id = data.get("ingredient_id") or data.get("delete") or data.get("ingredient")
+                    if not isinstance(ingredient_id, str) or not ingredient_id.strip():
+                        raise HearthError("bad_request", "ingredient_id is required.")
+                    self._send(200, hearth.delete_staple(ingredient_id.strip()))
+                else:
+                    self._send(200, hearth.save_staple(data))
+            elif tail == ["stores"]:
+                if data.get("delete"):
+                    self._send(200, hearth.delete_store(required("delete")))
+                elif data.get("store_id") is not None and data.get("aisle") and not data.get("name"):
+                    store_id = data.get("store_id")
+                    self._send(200, hearth.tag_aisle_store(required("aisle"), store_id if isinstance(store_id, str) and store_id.strip() else None))
+                else:
+                    self._send(200, hearth.save_store(data))
+            elif tail == ["nutrition", "prices"]:
+                self._send(200, hearth.save_price_override(data))
+            elif tail == ["settings"]:
+                self._send(200, hearth.update_settings(data))
+            elif tail == ["shop", "checkout"]:
+                location = data.get("location") if isinstance(data.get("location"), str) and data.get("location").strip() else None
+                now = data.get("now") if isinstance(data.get("now"), str) else None
+                self._send(200, hearth.shop_checkout(location, now))
+            elif tail == ["ai", "substitute"]:
+                self._send(200, hearth.ai_substitute(data))
+            elif tail == ["ai", "remix"]:
+                self._send(200, hearth.ai_remix(data))
+            elif tail == ["ai", "cleanup"]:
+                self._send(200, hearth.ai_cleanup(data))
+            else:
+                raise HearthError("bad_method", "That action does not exist.")
+            return
         if tail == ["pantry", "quick"]:
             self._send(200, hearth.quick_add(data.get("line", "")))
         elif tail == ["pantry", "lots"] and len(tail) == 2:

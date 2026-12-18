@@ -1,6 +1,9 @@
 import { $, $$, api, esc, photoPicture } from "./api.js";
 import { recipeArt } from "./recipe_art.js";
 import { ctx, showError, takeState } from "./store.js";
+import { recipeMediaControls } from "./media_ui.js";
+import { renderRecipeNutrition } from "./nutrition_ui.js";
+import { renderSubstitutionButtons } from "./ai_souschef.js";
 
 const PAGE_SIZE = 40;
 const SEARCH_MS = 200;
@@ -52,7 +55,11 @@ function recipePhoto(recipe, kind) {
   const src = typeof recipe.photo === "string" ? recipe.photo.trim() : "";
   if (!src) return recipeArt(recipe);
   if (src.startsWith("/api/")) {
-    return `<img src="${esc(src)}" alt="${esc(recipe.photo_alt || recipe.title || "")}" width="1200" height="900" loading="lazy">`;
+    return `<img data-recipe-photo src="${esc(src)}" alt="${esc(recipe.photo_alt || recipe.title || "")}" width="1200" height="900" loading="lazy">`;
+  }
+  if (src.startsWith("/media/")) {
+    const shown = kind === "thumb" ? src.replace("-full.webp", "-thumb.webp") : src;
+    return `<img data-recipe-photo src="${esc(shown)}" alt="${esc(recipe.photo_alt || recipe.title || "")}" width="1200" height="900" loading="lazy">`;
   }
   return photoPicture(src, recipe.photo_alt || recipe.title || "", kind);
 }
@@ -554,14 +561,17 @@ function drawDetail(recipe, servings) {
         <p class="detail-summary">${esc(recipe.description || recipe.summary || "")}</p>
         <div class="detail-tags">${pills}</div>
         <p class="note">${esc(metaLine)}</p>
+        <div id="recipe-nutrition" class="detail-nutrition" data-recipe-nutrition></div>
         <p class="note">${esc(recipe.source_note || "")}</p>
         <div class="hero-actions">
           <label>Add to day <select id="plan-day">${(ctx.state.week.days || []).map((day) => `<option value="${esc(day.date)}">${esc(day.label)}</option>`).join("")}</select></label>
           <button type="button" class="primary" data-plan-recipe="${esc(recipe.id)}">Add to week</button>
+          <button type="button" data-cook-mode="${esc(recipe.id)}">Start Cook Mode</button>
           ${missing.length ? `<button type="button" id="add-missing">Add missing to shop</button>` : ""}
           <label class="button file-button">Photo
             <input id="recipe-photo" type="file" accept="image/jpeg,image/png,image/webp" data-recipe="${esc(recipe.id)}">
           </label>
+          <div id="recipe-media" class="recipe-media-host"></div>
         </div>
       </div>
     </div>
@@ -579,11 +589,24 @@ function drawDetail(recipe, servings) {
         <span class="card-tab olive">Kitchen copy</span>
         <h3>Ingredients</h3>
         <ul class="recipe-lines">${lines}</ul>
+        <div id="recipe-ai" class="ai-sub"></div>
         ${steps ? `<h3>Directions</h3><ol class="recipe-steps">${steps}</ol>` : ""}
       </section>
     </div>`;
   const close = $("#recipe-drawer-close");
   if (close) close.focus();
+  const mediaHost = $("#recipe-media");
+  if (mediaHost && recipe.id) recipeMediaControls(recipe.id, mediaHost, () => {});
+  const nutritionHost = $("#recipe-nutrition");
+  if (nutritionHost && recipe.id) {
+    api(`/api/recipes/${encodeURIComponent(recipe.id)}/nutrition`)
+      .then((data) => renderRecipeNutrition(nutritionHost, data))
+      .catch(() => { /* nutrition is optional */ });
+  }
+  const aiHost = $("#recipe-ai");
+  if (aiHost && recipe.id && missing.length) {
+    renderSubstitutionButtons(aiHost, recipe.id, missing).catch(() => {});
+  }
 }
 
 export async function openRecipe(id, servings) {
