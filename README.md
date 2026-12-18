@@ -30,6 +30,14 @@ The menu name is **C.H.O.W. Chart**. The description is **Cooking Healthy Option
 
 If port 8766 is already taken, the launcher uses the next free port and prints the address.
 
+To also run it in the background for your user account:
+
+```bash
+./packaging/install-linux.sh --user-service
+```
+
+That enables a systemd user service. It restarts if the process stops, and its log is the user journal (`journalctl --user -u chow-chart`). The ordinary install does not enable that service.
+
 Linux is the path that was installed and tested. Android, Windows, and macOS have not been tried.
 
 ## Run from a checkout
@@ -45,6 +53,7 @@ Opens http://127.0.0.1:8766, or the next free port. Useful flags:
 ./Launch-CHOW-Chart.sh --port 8777
 ./Launch-CHOW-Chart.sh --home ~/some-other-profile
 ./Launch-CHOW-Chart.sh --restore ~/chow-chart-backup.sqlite
+./Launch-CHOW-Chart.sh --host 0.0.0.0 --pin 2468 --no-browser
 ```
 
 `CHOW_HOME` and `CHOW_PORT` override the profile directory and the starting port.
@@ -63,9 +72,9 @@ python3 -m unittest discover -s tests -v
 
 **Week.** Meals with a photograph, servings, and a prep marker when you set one. A leftover says which meal it comes from. Drag a card, or use **Move to…**, which is the same action for a keyboard or a phone. Before the move is kept, **What changed?** explains new shortages, leftover conflicts, and list changes. You can undo the last plan edit. A meal you pin stays where you put it.
 
-**Recipes.** Search the library. Each ingredient is on hand, missing, or an unknown amount. Scale servings, check the list, and open a large-type cook view with a timer on a step.
+**Recipes.** Search the library. Each ingredient is on hand, missing, or an unknown amount. Scale servings, check the list, and open a large-type cook view with a timer on a step. You can paste a Schema.org Recipe (JSON-LD) or a plain ingredient list and review it before it is saved. The paste is not fetched from the web for you, and a guessed unit is not turned into grams. A recipe photo you add is checked, resized, and stored in your profile, not in the app’s web folder.
 
-**Shop.** The list is grouped by aisle. A suggestion such as “Spinach · 100 g needed” opens to the meals that caused it and how much is still on hand. Items you typed yourself stay in their own group. Checking a line off does not add stock. **Put groceries away** asks for the quantity and adds that stock once, even if the same receipt is sent again.
+**Shop.** The list is grouped by aisle, in the order the kitchen uses (Produce, Dairy, Tins, Dry goods, Frozen, Spices, Other, then anything you named). Tablespoons and cups of the same ingredient become one line, and so do ounces and pounds, or grams and kilograms. A can is not added to a gram weight. A suggestion such as “Spinach · 100 g needed” opens to the meals that caused it and how much is still on hand. Items you typed yourself stay in their own group. Checking a line off does not add stock. **Put groceries away** asks for the quantity and adds that stock once, even if the same receipt is sent again.
 
 On a wide screen the week stays up with the change drawer beside it. On a phone the week is one day at a time, and Shop is a large list with a bottom navigation bar.
 
@@ -78,7 +87,7 @@ On a wide screen the week stays up with the change drawer beside it. On a phone 
 The pantry you can open and the pantry the week is counting are kept apart.
 
 - Upcoming meals reserve known stock in calendar order. On the same day the order is prep, breakfast, lunch, then dinner, and then the order you set. An earlier dinner cannot spend Thursday’s leftovers, and it cannot assume a shopping trip already happened.
-- A leftover is a portion with a source. A planned batch only projects that portion. Cooking the batch, and confirming the yield, makes it a real portion. The same portion cannot be assigned twice. If you cancel the source, move it, or cook less than you planned, the later meal is flagged and left on the calendar.
+- A leftover is a portion with a source. Setting a portion aside without naming a day places it at lunch the next day. A planned batch only projects that portion, and that portion is not a second line on the shopping list. Cooking the batch, and confirming the yield, makes it a real portion. The same portion cannot be assigned twice. If you cancel the source, move it, or cook less than you planned, the later meal is flagged and left on the calendar.
 - Cups stay cups, and one can stays one can, unless a conversion was reviewed for that ingredient. An unknown amount is not treated as zero.
 - The shopping list is rebuilt from numeric shortages. A line you added by hand is not deleted when the plan changes, and a line you already checked is not cleared for you. The amount the week needs is separate from the package you might buy.
 - Cook shows the amounts it will deduct and the leftover it will create. You confirm them. Undo puts the last plan edit back. A mistaken cook or restock can be reversed without erasing later history.
@@ -99,16 +108,34 @@ The sample fridge has 250 g of spinach.
 
 Everything for a profile is a SQLite file, `chow-chart.db`, under `~/.local/share/chow-chart`.
 
-- **Export** downloads the pantry and recipes in this profile as JSON.
-- **Backup** downloads the database.
+- **Export** downloads the pantry and recipes in this profile as JSON. **Import** merges a file of that same shape by id and does not wipe the week.
+- **Backup** downloads the database. A database from before the version marker is copied beside itself before it is marked current, and its rows stay.
 - **Restore** replaces the open profile. It asks for the file on purpose, and the request has to confirm that replacement.
 - Close the app and open it again. The plan, the list, and the lots are the same file.
+
+## On a phone
+
+The page can be installed: `web/manifest.json` and `web/sw.js` cache the shell, the fonts, and the pictures. If the network drops, a shopping checkoff, a quantity edit, or a cook confirmation stays in an IndexedDB queue on that device and is sent when the browser is online again. A 409 response stays in the queue and the indicator says it needs a look.
+
+The server still binds to 127.0.0.1 unless you pass `--host`. With `--host 0.0.0.0` the terminal prints a QR code for the address, and the page can show the same code. `--pin` requires that PIN on `/api/` requests. The page itself stays open so the phone can pair. No PIN is required for the normal desktop launch. Tailscale is just another address you can pass to `--host`.
+
+## Layout
+
+```
+chow_chart/            server, units, planner engine, importer, photo files, LAN PIN
+chow_chart/services/   pantry, planner, recipes, shopping
+chow_chart/data/       the sample kitchen, as JSON
+web/                   the page, ES modules, service worker, manifest, pictures
+packaging/             Linux launcher install and the optional user service
+tests/                 unittest modules
+docs/                  photo credits and screenshots
+```
 
 Photographs and fonts ship with the app. See [docs/ASSETS.md](docs/ASSETS.md). Recipe wording is original. The pictures are credited photographs of other dishes, not of these recipes.
 
 ## What was verified
 
-`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, serving changes, an unknown quantity, a conversion that is refused, and backup into a clean profile. A separate test loads the page from the local server and checks that Today opens on the lemon chickpea skillet.
+`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, serving changes, an unknown quantity, a conversion that is refused, and backup into a clean profile. It also covers a leftover that lands at the next lunch, cooking from the preview, adding tablespoons to cups, a pre-version database that keeps its rows, JSON-LD and plain-text recipe previews, photo rejection, static ETag caching, and a PIN that blocks the API until the cookie matches. A separate test loads the page from the local server and checks that Today opens on the lemon chickpea skillet.
 
 In the browser, at desktop width and at phone width:
 
@@ -120,4 +147,4 @@ In the browser, at desktop width and at phone width:
 
 ## Not in this version
 
-Barcode entry, importing a recipe from a link, and an optional local model. No account, no household sync, and no grocery ordering. There is no one-click “draft my week.” A suggestion never changes the pantry by itself, and it never places a shopping order.
+Barcode entry and an optional local model. Pasting a recipe link does not fetch that page. No account, no household sync, and no grocery ordering. There is no one-click “draft my week.” A suggestion never changes the pantry by itself, and it never places a shopping order.
