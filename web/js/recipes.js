@@ -485,12 +485,23 @@ function equipmentText(recipe) {
 function closeDrawer() {
   const root = $("#recipe-drawer-root");
   const detail = $("#recipe-detail");
+  const closedId = drawerRecipe && drawerRecipe.id;
   if (root) root.hidden = true;
   if (detail) detail.hidden = true;
+  document.body.classList.remove("drawer-open");
   drawerRecipe = null;
   const back = returnFocus;
   returnFocus = null;
-  if (back && typeof back.focus === "function") back.focus();
+  const insideDialog = back && detail && detail.contains(back);
+  if (back && back.isConnected && !insideDialog && typeof back.focus === "function") {
+    back.focus();
+    if (document.activeElement === back) return;
+  }
+  if (closedId) {
+    const matches = $$(`[data-open-recipe="${CSS.escape(String(closedId))}"]`);
+    const again = matches.find((item) => item.getClientRects().length > 0) || matches[0];
+    if (again) again.focus();
+  }
 }
 
 function focusableIn(root) {
@@ -520,6 +531,7 @@ function drawDetail(recipe, servings) {
   const root = $("#recipe-drawer-root");
   detail.hidden = false;
   if (root) root.hidden = false;
+  document.body.classList.add("drawer-open");
   detail.dataset.baseServings = String(drawerBaseServings);
   detail.innerHTML = `
     <div class="recipe-drawer-bar">
@@ -553,8 +565,8 @@ function drawDetail(recipe, servings) {
 }
 
 export async function openRecipe(id, servings) {
-  await ensureLibrary();
   returnFocus = document.activeElement;
+  await ensureLibrary();
   let recipe = findRecipe(id);
   try {
     const full = await api(`/api/recipes/${encodeURIComponent(id)}`);

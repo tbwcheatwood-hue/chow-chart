@@ -7,6 +7,7 @@ import os
 import webbrowser
 from pathlib import Path
 
+from .db import rollback_database
 from .lan import http_url, is_loopback, print_qr
 from .server import make_server
 
@@ -45,8 +46,17 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--pin", default=None, help="Require this PIN on /api/ requests. Pages stay open so a phone can pair.")
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--restore", type=Path, default=None, help="Replace the profile database with this backup, then serve.")
+    parser.add_argument("--rollback", action="store_true", help="Put the newest automatic pre-migration backup back before serving.")
+    parser.add_argument("--rollback-backup", type=Path, default=None, help="Put this specific pre-migration backup back before serving.")
     args = parser.parse_args(argv)
     home = args.home or default_home()
+    if args.rollback or args.rollback_backup:
+        try:
+            chosen = rollback_database(home / "chow-chart.db", args.rollback_backup)
+        except (OSError, ValueError) as exc:
+            print(f"Could not roll back the profile: {exc}")
+            raise SystemExit(2) from exc
+        print(f"Restored pre-migration backup: {chosen}")
     server = open_server(home, args.host, args.port)
     if args.pin:
         server.RequestHandlerClass.pin = args.pin

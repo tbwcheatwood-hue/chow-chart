@@ -386,8 +386,39 @@ class PlannerMixin:
             preview = self._preview_cook(meal_id)
             return self.cook(meal_id, preview["lines"])
 
-    def cook(self, meal_id: str, lines: list[dict], leftover_servings: float | None = None) -> dict:
+    def _remember_request(self, key: str | None, kind: str, target: str, event_id: str, now: str) -> None:
+        if not key:
+            return
+        self.conn.execute(
+            "INSERT INTO idempotency (key, kind, target, event_id, created_at) VALUES (?, ?, ?, ?, ?)",
+            (key, kind, target, event_id, now),
+        )
+
+    def _replay_request(self, key: str | None, kind: str, target: str) -> dict | None:
+        if not key:
+            return None
+        row = self.conn.execute("SELECT * FROM idempotency WHERE key = ?", (key,)).fetchone()
+        if not row:
+            return None
+        if row["kind"] != kind or row["target"] != target:
+            raise HearthError("conflict", "That request key was already used for a different action.")
+        return {"event_id": row["event_id"], "state": self._state(), "replayed": True}
+
+    def cook(
+        self,
+        meal_id: str,
+        lines: list[dict],
+        leftover_servings: float | None = None,
+        idempotency_key: str | None = None,
+    ) -> dict:
         with self.lock:
+            if idempotency_key is not None:
+                if not isinstance(idempotency_key, str) or not idempotency_key.strip() or len(idempotency_key) > 200:
+                    raise HearthError("bad_key", "A cook request needs a short idempotency key so a retry cannot deduct twice.")
+                idempotency_key = idempotency_key.strip()
+            cached = self._replay_request(idempotency_key, "cook", meal_id)
+            if cached is not None:
+                return cached
             meal = self._require_meal(meal_id)
             if meal["status"] == "cooked":
                 raise HearthError("already_cooked", "This meal is already cooked.")
@@ -419,6 +450,7 @@ class PlannerMixin:
                     "INSERT INTO events (id, kind, payload_json, created_at) VALUES (?, 'cook', ?, ?)",
                     (event_id, json.dumps(payload), now),
                 )
+                self._remember_request(idempotency_key, "cook", meal_id, event_id, now)
                 self.conn.commit()
                 return {"event_id": event_id, "state": self._state()}
 
@@ -503,6 +535,7 @@ class PlannerMixin:
                 "INSERT INTO events (id, kind, payload_json, created_at) VALUES (?, 'cook', ?, ?)",
                 (event_id, json.dumps(payload), now),
             )
+            self._remember_request(idempotency_key, "cook", meal_id, event_id, now)
             self._reconcile()
             self.conn.commit()
             return {"event_id": event_id, "state": self._state(), "deductions": deductions}

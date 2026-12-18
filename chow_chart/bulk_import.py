@@ -80,9 +80,14 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import recipes into a C.H.O.W. Chart profile.")
     parser.add_argument("file", type=Path, help="JSON, JSONL, JSON-LD, or CSV")
     parser.add_argument("--home", type=Path, required=True, help="Profile directory")
+    parser.add_argument("--progress", action="store_true", help="Print a count after each committed chunk")
     args = parser.parse_args(argv)
+
+    def report(imported_count: int, skipped_count: int, _errors: list[str]) -> None:
+        print(f"progress: imported {imported_count}, skipped {skipped_count}", file=sys.stderr)
+
     try:
-        imported, skipped, errors = import_path(args.file, args.home)
+        imported, skipped, errors = import_path(args.file, args.home, progress=report if args.progress else None)
     except (OSError, UnicodeError, ValueError, csv.Error, json.JSONDecodeError) as exc:
         print(exc)
         return 1
@@ -92,17 +97,17 @@ def main(argv: list[str] | None = None) -> int:
     return 1 if errors else 0
 
 
-def import_path(path: Path, home: Path) -> tuple[int, int, list[str]]:
-    records, errors = load_records(Path(path))
+def import_path(path: Path, home: Path, progress=None) -> tuple[int, int, list[str]]:
     conn = connect(Path(home) / "chow-chart.db")
     imported = 0
     skipped = 0
     pending = 0
+    errors: list[str] = []
     try:
         catalog_slugs, all_slugs, ids, keys = _existing_index(conn)
         seen_keys: set[tuple[str, str]] = set()
         now = datetime.now(timezone.utc).isoformat(timespec="microseconds")
-        for record in records:
+        for record in iter_records(Path(path)):
             if record.get("error"):
                 errors.append(record["error"])
                 continue
@@ -122,28 +127,146 @@ def import_path(path: Path, home: Path) -> tuple[int, int, list[str]]:
                 rebuild_recipe_fts(conn)
                 conn.commit()
                 pending = 0
+                if progress:
+                    progress(imported, skipped, list(errors))
         if pending:
             rebuild_recipe_fts(conn)
             conn.commit()
+            if progress:
+                progress(imported, skipped, list(errors))
     finally:
         conn.close()
     return imported, skipped, errors
 
 
-def load_records(path: Path) -> tuple[list[dict], list[str]]:
-    text = path.read_text(encoding="utf-8-sig")
+def iter_records(path: Path):
+    """Yield records one at a time so large JSONL, CSV, and JSON arrays stay bounded."""
+    path = Path(path)
     if path.suffix.lower() == ".csv":
-        return _from_csv(text), []
-    stripped = text.strip()
-    if not stripped:
-        return [], []
-    if stripped[0] in "[{":
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            yield from _iter_csv(stream)
+        return
+    with path.open(encoding="utf-8-sig") as stream:
+        prefix = stream.read(4096)
+        stripped = prefix.lstrip()
+        if not stripped:
+            return
+        first = stripped[0]
+        stream.seek(0)
+        if first == "[":
+            for item in _stream_json_array(stream):
+                yield _coerce(item, "record")
+            return
+        if first != "{":
+            yield from _iter_jsonl(stream)
+            return
+        first_line = stream.readline()
+        looks_like_line = False
+        if first_line.strip():
+            try:
+                parsed_line = json.loads(first_line)
+                looks_like_line = isinstance(parsed_line, dict)
+            except json.JSONDecodeError:
+                looks_like_line = False
+        if looks_like_line:
+            rest = stream.read()
+            if not rest.strip():
+                yield from _from_json_document(parsed_line)
+                return
+            stream.seek(0)
+            yield from _iter_jsonl(stream)
+            return
+        text = prefix + stream.read()
         try:
-            data = json.loads(stripped)
+            data = json.loads(text)
         except json.JSONDecodeError:
-            return _from_jsonl(text)
-        return _from_json_document(data), []
-    return _from_jsonl(text)
+            yield from _iter_jsonl(io.StringIO(text))
+            return
+        yield from _from_json_document(data)
+
+
+def _stream_json_array(stream):
+    decoder = json.JSONDecoder()
+    buf = ""
+    index = 0
+    eof = False
+
+    def more() -> bool:
+        nonlocal buf, index, eof
+        chunk = stream.read(65536)
+        if not chunk:
+            eof = True
+            return False
+        buf = buf[index:] + chunk
+        index = 0
+        return True
+
+    def skip_space() -> None:
+        nonlocal index
+        while True:
+            while index < len(buf) and buf[index].isspace():
+                index += 1
+            if index < len(buf) or not more():
+                return
+
+    skip_space()
+    if index >= len(buf) or buf[index] != "[":
+        raise ValueError("Expected a JSON array.")
+    index += 1
+    first = True
+    while True:
+        skip_space()
+        if index < len(buf) and buf[index] == "]":
+            index += 1
+            break
+        if not first:
+            if index >= len(buf) or buf[index] != ",":
+                raise ValueError("Expected a comma between JSON array items.")
+            index += 1
+            skip_space()
+        while True:
+            try:
+                value, end = decoder.raw_decode(buf, index)
+            except json.JSONDecodeError:
+                if more():
+                    continue
+                raise ValueError("The JSON array is not complete or is not valid JSON.") from None
+            index = end
+            break
+        yield value
+        first = False
+    skip_space()
+    if index < len(buf):
+        raise ValueError("Unexpected text after the JSON array.")
+
+
+def _iter_jsonl(stream):
+    for number, line in enumerate(stream, start=1):
+        if not line.strip():
+            continue
+        try:
+            item = json.loads(line)
+        except json.JSONDecodeError:
+            yield {"error": f"line {number}: invalid JSON"}
+            continue
+        if isinstance(item, dict) and isinstance(item.get("@graph"), list):
+            found: list[dict] = []
+            _collect_schema(item, found)
+            for recipe in found:
+                yield _from_schema(recipe)
+            continue
+        yield _coerce(item, f"line {number}")
+
+
+def load_records(path: Path) -> tuple[list[dict], list[str]]:
+    records: list[dict] = []
+    errors: list[str] = []
+    for item in iter_records(Path(path)):
+        if item.get("error"):
+            errors.append(item["error"])
+        else:
+            records.append(item)
+    return records, errors
 
 
 def aisle_for(name: str) -> str:
@@ -193,34 +316,31 @@ def _from_jsonl(text: str) -> tuple[list[dict], list[str]]:
 
 
 def _from_csv(text: str) -> list[dict]:
-    reader = csv.DictReader(io.StringIO(text))
+    return list(_iter_csv(io.StringIO(text)))
+
+
+def _iter_csv(stream):
+    reader = csv.DictReader(stream)
     if not reader.fieldnames:
         raise ValueError("CSV needs a header row with title and ingredients columns.")
     title_key = _column(reader.fieldnames, "title", "name")
     ingredient_key = _column(reader.fieldnames, "ingredients", "ingredient")
     if not title_key or not ingredient_key:
         raise ValueError("CSV needs a header row with title and ingredients columns.")
-    records = []
+    description_key = _column(reader.fieldnames, "description", "summary")
+    steps_key = _column(reader.fieldnames, "steps", "instructions", "directions")
+    servings_key = _column(reader.fieldnames, "servings", "yield")
     for number, row in enumerate(reader, start=2):
         title = (row.get(title_key) or "").strip()
         blob = row.get(ingredient_key) or ""
-        records.append(
-            _plain_record(
-                title,
-                _split_ingredients(blob),
-                description=(row.get(_column(reader.fieldnames, "description", "summary") or "") or "").strip()
-                if _column(reader.fieldnames, "description", "summary")
-                else "",
-                steps=_split_steps(row.get(_column(reader.fieldnames, "steps", "instructions", "directions") or "") or "")
-                if _column(reader.fieldnames, "steps", "instructions", "directions")
-                else [],
-                servings=_servings_value(row.get(_column(reader.fieldnames, "servings", "yield") or ""))
-                if _column(reader.fieldnames, "servings", "yield")
-                else 4,
-                locator=f"row {number}",
-            )
+        yield _plain_record(
+            title,
+            _split_ingredients(blob),
+            description=(row.get(description_key) or "").strip() if description_key else "",
+            steps=_split_steps(row.get(steps_key) or "") if steps_key else [],
+            servings=_servings_value(row.get(servings_key)) if servings_key else 4,
+            locator=f"row {number}",
         )
-    return records
 
 
 def _coerce(item, locator: str) -> dict:

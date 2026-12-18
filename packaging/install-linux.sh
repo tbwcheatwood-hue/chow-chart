@@ -3,9 +3,11 @@
 # Does not install system packages.
 set -eu
 USER_SERVICE=0
+PIP_MODE=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --user-service) USER_SERVICE=1 ;;
+    --pip) PIP_MODE=1 ;;
     *) echo "Unknown option: $1" >&2; exit 2 ;;
   esac
   shift
@@ -17,13 +19,19 @@ ICONS="${HOME}/.local/share/icons/hicolor/scalable/apps"
 DESKTOP="${HOME}/Desktop"
 mkdir -p "$BIN" "$APPS" "$ICONS"
 cp "$ROOT/web/favicon.svg" "$ICONS/chow-chart.svg"
-chmod 755 "$ROOT/Launch-CHOW-Chart.sh"
-
-cat > "$BIN/chow-chart" << EOF
+if [ "$PIP_MODE" -eq 1 ]; then
+  if [ ! -x "$BIN/chow-chart" ] && ! command -v chow-chart >/dev/null 2>&1; then
+    echo "No pip-installed chow-chart command was found. Run: python3 -m pip install --user ." >&2
+    exit 1
+  fi
+else
+  chmod 755 "$ROOT/Launch-CHOW-Chart.sh"
+  cat > "$BIN/chow-chart" << EOF
 #!/bin/sh
 exec "$ROOT/Launch-CHOW-Chart.sh" "\$@"
 EOF
-chmod 755 "$BIN/chow-chart"
+  chmod 755 "$BIN/chow-chart"
+fi
 
 write_desktop() {
   cat > "$1" << EOF

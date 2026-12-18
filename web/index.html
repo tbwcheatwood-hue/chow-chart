@@ -15,7 +15,7 @@
     <div class="brand">
       <p class="kicker">Cooking Healthy Options Weekly</p>
       <p class="brand-line">C.H.O.W. Chart</p>
-      <p id="sync-status" class="sync-status no-print" role="status">On this device</p>
+      <button type="button" id="sync-status" class="sync-status no-print" aria-live="polite" aria-controls="sync-panel" aria-expanded="false">On this device</button>
     </div>
     <div class="mast-actions no-print">
       <button type="button" id="print-week">Print week</button>
@@ -28,6 +28,12 @@
   </header>
   <div id="sample-banner" class="sample no-print" hidden></div>
   <p id="app-notice" class="notice no-print" role="alert" hidden></p>
+  <section id="sync-panel" class="sync-panel no-print" aria-label="Saved on this device" hidden>
+    <h2>Saved on this device</h2>
+    <p id="sync-panel-note" class="note"></p>
+    <ul id="sync-list" class="sync-list"></ul>
+    <button type="button" id="sync-close">Close</button>
+  </section>
   <meta name="chow-lan" content="0">
   <section id="lan-pair-panel" class="sample no-print" hidden>
     <form id="lan-pair" class="quick">

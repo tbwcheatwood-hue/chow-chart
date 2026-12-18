@@ -14,7 +14,12 @@ export async function api(path, body, extra) {
     ? { method: "GET" }
     : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
   if (extra) Object.assign(options, extra);
-  const response = await fetch(path, options);
+  let response;
+  try {
+    response = await fetch(path, options);
+  } catch (error) {
+    throw { code: "network", message: "Failed to fetch" };
+  }
   let data = null;
   try {
     data = await response.json();

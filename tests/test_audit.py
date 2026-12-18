@@ -1,9 +1,13 @@
 """Regression coverage for the audit fixes: data, security, UX, PWA and scale."""
 
+import http.server
 import io
 import json
+import os
 import re
+import socket
 import sqlite3
+import subprocess
 import sys
 import tempfile
 import threading
@@ -15,14 +19,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from chow_chart import importer as importer_module  # noqa: E402
 from chow_chart import seed as seed_module  # noqa: E402
 from chow_chart.bulk_import import import_path, load_records  # noqa: E402
+from chow_chart.db import _backup_database, connect, pre_migration_backups, rollback_database  # noqa: E402
 from chow_chart.importer import _fetch, preview_recipe  # noqa: E402
 from chow_chart.photos import MAX_PHOTO_PIXELS, prepare  # noqa: E402
 from chow_chart.server import make_server  # noqa: E402
 from chow_chart.service import Hearth, HearthError  # noqa: E402
 from chow_chart.units import ConversionError, convert  # noqa: E402
-from chow_chart.validate_catalog import validate_paths  # noqa: E402
+from chow_chart.validate_catalog import validate_paths, validate_sample  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
@@ -652,6 +658,279 @@ class PwaAssetTests(unittest.TestCase):
                 self.assertTrue((WEB / photo).is_file(), photo)
         atmosphere = json.loads((ROOT / "chow_chart" / "data" / "atmosphere.json").read_text(encoding="utf-8"))
         self.assertTrue((WEB / atmosphere["photo"]).is_file())
+
+
+class FollowUpBackendTests(unittest.TestCase):
+    def test_cook_idempotency_key_replays_without_double_deduction(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = kitchen(Path(tmp))
+            planned = home.plan_meal("recipe-skillet", MON, "dinner")
+            other = home.plan_meal("recipe-pasta", TUE, "dinner")
+            preview = home.preview_cook(planned["meal_id"])
+            first = home.cook(planned["meal_id"], preview["lines"], idempotency_key="offline-1")
+            second = home.cook(planned["meal_id"], preview["lines"], idempotency_key="offline-1")
+            self.assertEqual(first["event_id"], second["event_id"])
+            self.assertTrue(second.get("replayed"))
+            self.assertEqual(home.ingredient_quantity("spinach", "g"), 100)
+            with self.assertRaises(HearthError) as again:
+                home.cook(planned["meal_id"], preview["lines"])
+            self.assertEqual(again.exception.code, "already_cooked")
+            other_preview = home.preview_cook(other["meal_id"])
+            with self.assertRaises(HearthError) as conflict:
+                home.cook(other["meal_id"], other_preview["lines"], idempotency_key="offline-1")
+            self.assertEqual(conflict.exception.code, "conflict")
+            with self.assertRaises(HearthError) as bad:
+                home.cook(other["meal_id"], other_preview["lines"], idempotency_key="")
+            self.assertEqual(bad.exception.code, "bad_key")
+            home.close()
+
+    def test_fetch_pins_checked_ip_and_blocks_private_redirect(self):
+        seen = []
+        hosts = []
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *args):
+                return
+
+            def do_GET(self):
+                hosts.append(self.headers.get("Host"))
+                if self.path == "/redirect":
+                    self.send_response(302)
+                    self.send_header("Location", "http://localhost/secret")
+                    self.end_headers()
+                    return
+                body = b"<html>recipe ok</html>"
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        original_gai = socket.getaddrinfo
+        original_connect = socket.create_connection
+
+        def fake_gai(host, port, *args, **kwargs):
+            if host == "rebind.test":
+                return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", port))]
+            return original_gai(host, port, *args, **kwargs)
+
+        def fake_connect(address, timeout=object(), *args, **kwargs):
+            seen.append(address)
+            return original_connect(("127.0.0.1", server.server_address[1]), timeout)
+
+        socket.getaddrinfo = fake_gai
+        socket.create_connection = fake_connect
+        try:
+            self.assertIn("recipe ok", _fetch("http://rebind.test/recipe"))
+            self.assertEqual(seen[0][0], "93.184.216.34")
+            self.assertEqual(hosts[0], "rebind.test")
+            with self.assertRaises(HearthError) as blocked:
+                _fetch("http://rebind.test/redirect")
+            self.assertEqual(blocked.exception.code, "bad_import")
+            self.assertEqual([address[0] for address in seen], ["93.184.216.34", "93.184.216.34"])
+            self.assertEqual(hosts, ["rebind.test", "rebind.test"])
+        finally:
+            socket.getaddrinfo = original_gai
+            socket.create_connection = original_connect
+            server.shutdown()
+            server.server_close()
+
+    def test_sample_dataset_passes_validator(self):
+        self.assertEqual(validate_sample(), [])
+
+    def test_bulk_import_streams_chunks_with_progress(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            jsonl = root / "many.jsonl"
+            with jsonl.open("w", encoding="utf-8") as stream:
+                for number in range(450):
+                    stream.write(
+                        json.dumps(
+                            {
+                                "title": f"Stream soup {number}",
+                                "ingredients": ["1 onion"],
+                                "steps": ["Cook it."],
+                                "servings": 2,
+                                "minutes": 15,
+                            }
+                        )
+                        + "\n"
+                    )
+                stream.write("{not json\n")
+            calls = []
+            imported, skipped, errors = import_path(
+                jsonl, root / "jsonl-home", progress=lambda i, s, e: calls.append((i, s))
+            )
+            self.assertEqual(imported, 450)
+            self.assertEqual(skipped, 0)
+            self.assertEqual(len(errors), 1)
+            self.assertGreaterEqual(len(calls), 3)
+            self.assertEqual(calls[-1][0], 450)
+
+            array = root / "stream.json"
+            array.write_text(
+                "[" + ",".join(
+                    json.dumps(
+                        {
+                            "title": f"Array soup {number}",
+                            "ingredients": ["1 onion"],
+                            "steps": ["Cook it."],
+                            "servings": 2,
+                            "minutes": 15,
+                        }
+                    )
+                    for number in range(230)
+                ) + "]",
+                encoding="utf-8",
+            )
+            array_calls = []
+            imported, skipped, errors = import_path(
+                array, root / "array-home", progress=lambda i, s, e: array_calls.append((i, s))
+            )
+            self.assertEqual((imported, skipped, errors), (230, 0, []))
+            self.assertEqual([call[0] for call in array_calls], [200, 230])
+
+            csv_path = root / "many.csv"
+            lines = ["title,ingredients"] + [f"CSV soup {n},1 onion" for n in range(205)]
+            csv_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+            csv_calls = []
+            imported, skipped, errors = import_path(
+                csv_path, root / "csv-home", progress=lambda i, s, e: csv_calls.append(i)
+            )
+            self.assertEqual((imported, skipped, errors), (205, 0, []))
+            self.assertEqual(csv_calls, [200, 205])
+
+    def test_migration_backup_retention_and_rollback(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "chow-chart.db"
+            raw = sqlite3.connect(path)
+            raw.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+            raw.execute("INSERT INTO meta (key, value) VALUES ('initialized', 'kept')")
+            raw.commit()
+            raw.close()
+            for _ in range(8):
+                _backup_database(path, 1)
+                time.sleep(0.002)
+            backups = pre_migration_backups(path)
+            self.assertEqual(len(backups), 5)
+            self.assertEqual(backups[-1].name, "chow-chart.db.pre-migrate-1-8")
+
+            # Change the live file, then roll back to the newest automatic copy.
+            live = sqlite3.connect(path)
+            live.execute("UPDATE meta SET value = 'changed' WHERE key = 'initialized'")
+            live.commit()
+            live.close()
+            # Newest backup was taken before the change, so it still has the old value.
+            chosen = rollback_database(path)
+            self.assertEqual(chosen.name, backups[-1].name)
+            restored = sqlite3.connect(path)
+            value = restored.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()[0]
+            restored.close()
+            self.assertEqual(value, "kept")
+            junk = root / "not-a-backup.sqlite"
+            junk.write_bytes(b"not sqlite")
+            with self.assertRaises(ValueError):
+                rollback_database(path, junk)
+
+    def test_migration_backup_retention_keeps_latest_snapshot(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "chow-chart.db"
+            raw = sqlite3.connect(path)
+            raw.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+            raw.execute("INSERT INTO meta (key, value) VALUES ('initialized', 'first')")
+            raw.commit()
+            raw.close()
+            for number in range(8):
+                raw = sqlite3.connect(path)
+                raw.execute("UPDATE meta SET value = ? WHERE key = 'initialized'", (f"v{number}",))
+                raw.commit()
+                raw.close()
+                _backup_database(path, 1)
+                time.sleep(0.002)
+            chosen = rollback_database(path)
+            restored = sqlite3.connect(path)
+            value = restored.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()[0]
+            restored.close()
+            self.assertEqual(value, "v7")
+            self.assertEqual(chosen, pre_migration_backups(path)[-1])
+
+    def test_install_pip_mode_keeps_console_script_and_adds_menu_entry(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            binary = home / ".local" / "bin" / "chow-chart"
+            binary.parent.mkdir(parents=True)
+            binary.write_text("#!/bin/sh\necho pip-installed\n", encoding="utf-8")
+            binary.chmod(0o755)
+            env = dict(os.environ, HOME=str(home), XDG_CONFIG_HOME=str(home / ".config"))
+            result = subprocess.run(
+                ["sh", str(ROOT / "packaging" / "install-linux.sh"), "--pip"],
+                env=env,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("echo pip-installed", binary.read_text(encoding="utf-8"))
+            desktop = home / ".local" / "share" / "applications" / "chow-chart.desktop"
+            self.assertTrue(desktop.is_file())
+            self.assertTrue((home / ".local" / "share" / "icons" / "hicolor" / "scalable" / "apps" / "chow-chart.svg").is_file())
+            service = (ROOT / "packaging" / "chow-chart.service").read_text(encoding="utf-8")
+            self.assertIn("CHOW_HOME", service)
+            self.assertIn("CHOW_PORT", service)
+            self.assertNotIn(str(home), service)
+
+
+class ScaleTests(unittest.TestCase):
+    def test_large_catalog_search_and_weekly_plan_budget(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = kitchen(Path(tmp))
+            conn = home.conn
+            now = "2026-01-01T00:00:00"
+            for number in range(1200):
+                recipe_id = f"bulk-{number:04d}"
+                conn.execute(
+                    """INSERT INTO recipes (
+                        id, title, spoken, summary, source_name, source_note, servings, minutes,
+                        steps_json, tags, created_by, created_at, slug, source_type, description, total_minutes
+                    ) VALUES (?, ?, ?, ?, 's', 'n', 2, 20, '[]', 'dinner', 'imported', ?, ?, 'imported', ?, 20)""",
+                    (
+                        recipe_id,
+                        f"Bulk dinner {number}",
+                        f"Bulk {number}",
+                        "A bulk test recipe with spinach and beans.",
+                        now,
+                        recipe_id,
+                        "A bulk test recipe with spinach and beans.",
+                    ),
+                )
+                conn.execute(
+                    """INSERT INTO recipe_ingredients (
+                        id, recipe_id, ingredient_id, raw_text, quantity, unit, match_status, optional, sort_index
+                    ) VALUES (?, ?, 'spinach', '200 g spinach', 200, 'g', 'confirmed', 0, 0)""",
+                    (f"{recipe_id}-l0", recipe_id),
+                )
+            conn.commit()
+            from chow_chart.db import rebuild_recipe_fts
+
+            rebuild_recipe_fts(conn)
+            conn.commit()
+            start = time.perf_counter()
+            result = home.search_recipes(q="spinach", limit=1000)
+            search_ms = (time.perf_counter() - start) * 1000
+            self.assertEqual(len(result["items"]), 100)
+            self.assertGreaterEqual(result["total"], 1200)
+            start = time.perf_counter()
+            state = home.state()
+            plan_ms = (time.perf_counter() - start) * 1000
+            self.assertIn("today", state)
+            self.assertLess(search_ms, 50, f"search took {search_ms:.1f}ms")
+            self.assertLess(plan_ms, 250, f"weekly plan took {plan_ms:.1f}ms")
+            home.close()
 
 
 if __name__ == "__main__":

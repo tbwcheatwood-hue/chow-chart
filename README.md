@@ -30,13 +30,20 @@ The menu name is **C.H.O.W. Chart**. The description is **Cooking Healthy Option
 
 If port 8766 is already taken, the launcher uses the next free port and prints the address.
 
+You can also install the Python package with pip. The wheel includes the web files and the `chow-chart` command:
+
+```bash
+python3 -m pip install --user .
+./packaging/install-linux.sh --pip   # keeps the pip command and adds menu icons
+```
+
 To also run it in the background for your user account:
 
 ```bash
 ./packaging/install-linux.sh --user-service
 ```
 
-That enables a systemd user service. It restarts if the process stops, and its log is the user journal (`journalctl --user -u chow-chart`). The ordinary install does not enable that service.
+That enables a systemd user service. It restarts if the process stops, and its log is the user journal (`journalctl --user -u chow-chart`). The unit sets `CHOW_HOME` and `CHOW_PORT`; edit it with `systemctl --user edit chow-chart` to add `--host`, `--pin`, or another profile. The ordinary install does not enable that service.
 
 Linux is the path that was installed and tested. Android, Windows, and macOS have not been tried.
 
@@ -53,15 +60,24 @@ Opens http://127.0.0.1:8766, or the next free port. Useful flags:
 ./Launch-CHOW-Chart.sh --port 8777
 ./Launch-CHOW-Chart.sh --home ~/some-other-profile   # --data-dir is the same flag
 ./Launch-CHOW-Chart.sh --restore ~/chow-chart-backup.sqlite
+./Launch-CHOW-Chart.sh --rollback              # newest automatic pre-migration backup
+./Launch-CHOW-Chart.sh --rollback-backup ~/.local/share/chow-chart/chow-chart.db.pre-migrate-1
 ./Launch-CHOW-Chart.sh --host 0.0.0.0 --pin 2468 --no-browser
 ```
 
-`CHOW_HOME` and `CHOW_PORT` override the profile directory and the starting port.
+`CHOW_HOME` and `CHOW_PORT` override the profile directory and the starting port. The same flags work with the installed `chow-chart` command.
 
 The first empty profile is a **sample pantry** and twelve original recipes, labeled as a sample. Clear it from the banner when you want an empty kitchen. That sample is not your groceries.
 
 ```bash
 python3 -m unittest discover -s tests -v
+python3 -m chow_chart.validate_catalog   # sample recipes, units, duplicates, and photos
+```
+
+Import many recipes from JSON, JSONL, JSON-LD, or CSV. Chunks commit every 200 records, and `--progress` prints each committed count:
+
+```bash
+python3 -m chow_chart.bulk_import recipes.jsonl --home ~/.local/share/chow-chart --progress
 ```
 
 ## What you do with it
@@ -109,13 +125,14 @@ The sample fridge has 250 g of spinach.
 Everything for a profile is a SQLite file, `chow-chart.db`, under `~/.local/share/chow-chart`.
 
 - **Export** downloads the pantry and recipes in this profile as JSON. **Import** merges a file of that same shape by id and does not wipe the week.
-- **Backup** downloads the database. A database from before the version marker is copied beside itself before it is marked current, and its rows stay.
+- **Backup** downloads the database. A database from before the version marker is copied beside itself before it is marked current, and its rows stay. The five newest automatic `chow-chart.db.pre-migrate-*` backups are kept; older ones are removed.
 - **Restore** replaces the open profile. It asks for the file on purpose, and the request has to confirm that replacement.
+- **Rollback** restores an automatic pre-migration backup. Stop the app first, then run `chow-chart --rollback` (newest backup) or `chow-chart --rollback-backup PATH`. On the next start the app migrates that copy again.
 - Close the app and open it again. The plan, the list, and the lots are the same file.
 
 ## On a phone
 
-The page can be installed: `web/manifest.json` and `web/sw.js` cache the shell, the fonts, and the pictures. If the network drops, a shopping checkoff, a quantity edit, or a cook confirmation stays in an IndexedDB queue on that device and is sent when the browser is online again. A 409 response stays in the queue and the indicator says it needs a look.
+The page can be installed: `web/manifest.json` and `web/sw.js` cache the shell, the fonts, and the pictures. If the network drops, a shopping checkoff, a quantity edit, or a cook confirmation stays in an IndexedDB queue on that device and is sent when the browser is online again. A cook request carries an idempotency key, so a retry after a lost answer cannot deduct the pantry twice. A rejected item stays in the queue; click the status to see it, retry it, or delete it.
 
 The server still binds to 127.0.0.1 unless you pass `--host`. With `--host 0.0.0.0` the terminal prints a QR code for the address, and the page can show the same code. `--pin` requires that PIN on `/api/` requests. The page itself stays open so the phone can pair. No PIN is required for the normal desktop launch. Tailscale is just another address you can pass to `--host`.
 
@@ -135,15 +152,11 @@ Photographs and fonts ship with the app. See [docs/ASSETS.md](docs/ASSETS.md). R
 
 ## What was verified
 
-`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, serving changes, an unknown quantity, a conversion that is refused, and backup into a clean profile. It also covers a leftover that lands at the next lunch, cooking from the preview, adding tablespoons to cups, a pre-version database that keeps its rows, JSON-LD and plain-text recipe previews, photo rejection, static ETag caching, and a PIN that blocks the API until the cookie matches. The HTTP test loads the page from the local server and checks that the state recommendation is the lemon chickpea skillet.
+`python3 -m unittest discover -s tests -v` covers the Sunday loop offline: the shortage shift and undo, cooking and the leftover conflict, a manual shopping item, a receipt that cannot be applied twice, an idempotent cook retry, serving changes, an unknown quantity, a conversion that is refused, backup into a clean profile, migration backup retention and rollback, streamed bulk import, catalog checks, and search/plan budgets against 1,200 recipes. It also covers a leftover that lands at the next lunch, cooking from the preview, adding tablespoons to cups, a pre-version database that keeps its rows, JSON-LD and plain-text recipe previews, pinned-IP URL fetching with redirect checks, photo rejection, static ETag caching, and a PIN that blocks the API until the cookie matches. The HTTP test loads the page from the local server and checks that the state recommendation is the lemon chickpea skillet.
 
-In the browser, at desktop width and at phone width:
+`tests/test_browser.py` drives real headless Firefox through geckodriver when they are installed, and skips otherwise. It checks the service worker shell, friendly error messages, a 360 px viewport with no horizontal overflow, 44 px shopping check targets, the recipe dialog (`Escape`, focus return, scroll lock), and the offline queue: save while offline, sync online, hold a rejected item, show the queue panel, and delete it.
 
-- Today shows that skillet, the flagged spinach and feta, and the three status headings.
-- The week shows pasta moved before the skillet, the 100 g shortage on the skillet, and the leftover lunch still tied to Monday.
-- Shop at phone width shows the spinach suggestion, 100 g needed and 250 g on hand, with the bottom navigation.
-
-**Move to…** is a real form. Drag-and-drop is also in the week. Print, the restore file picker, and the cook confirmation were covered by the unit tests rather than a click in the browser.
+**Move to…** is a real form. Drag-and-drop is also in the week. Print, the restore file picker, and the cook confirmation are covered by unit and HTTP tests rather than a click in the browser.
 
 ## Not in this version
 

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import shutil
 import sqlite3
 from pathlib import Path
@@ -162,6 +163,14 @@ CREATE TABLE IF NOT EXISTS receipts (
   created_at TEXT NOT NULL,
   reversed_at TEXT
 );
+
+CREATE TABLE IF NOT EXISTS idempotency (
+  key TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,
+  target TEXT NOT NULL,
+  event_id TEXT,
+  created_at TEXT NOT NULL
+);
 """
 
 
@@ -253,13 +262,68 @@ def _is_legacy_schema(path: Path) -> bool:
         peek.close()
 
 
+BACKUP_KEEP = 5
+_BACKUP_RE = re.compile(r"^\d+(?:-\d+)?$")
+
+
+def pre_migration_backups(path: Path) -> list[Path]:
+    """Automatic migration backups, oldest first. Sidecar WAL files are ignored."""
+    path = Path(path)
+    prefix = f"{path.name}.pre-migrate-"
+    found = []
+    for item in path.parent.glob(f"{path.name}.pre-migrate-*"):
+        suffix = item.name[len(prefix):]
+        if item.is_file() and _BACKUP_RE.fullmatch(suffix):
+            found.append((tuple(int(part) for part in suffix.split("-")), item))
+    return [item for _order, item in sorted(found, key=lambda pair: pair[0])]
+
+
+def _prune_backups(path: Path, keep: int = BACKUP_KEEP) -> None:
+    backups = pre_migration_backups(path)
+    for old in backups[:-keep] if keep > 0 else backups:
+        old.unlink(missing_ok=True)
+        for suffix in ("-wal", "-shm"):
+            Path(f"{old}{suffix}").unlink(missing_ok=True)
+
+
+def rollback_database(path: Path, backup: Path | None = None) -> Path:
+    """Put a pre-migration backup back as the live database. Stop the app first."""
+    path = Path(path)
+    chosen = Path(backup) if backup is not None else next(iter(pre_migration_backups(path)[-1:]), None)
+    if chosen is None:
+        raise FileNotFoundError("No automatic pre-migration backup was found.")
+    if not chosen.is_file():
+        raise FileNotFoundError(f"Backup not found: {chosen}")
+    if not chosen.read_bytes().startswith(b"SQLite format 3"):
+        raise ValueError("That backup is not a SQLite database.")
+    tmp = path.with_suffix(".rollback")
+    shutil.copy2(chosen, tmp)
+    probe = sqlite3.connect(tmp)
+    try:
+        row = probe.execute("PRAGMA integrity_check").fetchone()
+        if not row or row[0] != "ok":
+            raise ValueError("That backup did not pass an integrity check.")
+    except sqlite3.DatabaseError as exc:
+        raise ValueError("That backup could not be read.") from exc
+    finally:
+        probe.close()
+    for suffix in ("-wal", "-shm"):
+        Path(f"{path}{suffix}").unlink(missing_ok=True)
+    tmp.replace(path)
+    return chosen
+
+
 def _backup_database(path: Path, version: int) -> Path:
     """Copy the database beside itself before a migration changes the header."""
-    dest = path.with_name(f"{path.name}.pre-migrate-{version}")
-    index = 2
-    while dest.exists():
-        dest = path.with_name(f"{path.name}.pre-migrate-{version}-{index}")
-        index += 1
+    existing = [
+        tuple(int(part) for part in item.name[len(f"{path.name}.pre-migrate-"):].split("-"))
+        for item in pre_migration_backups(path)
+    ]
+    matching = [order[1] if len(order) > 1 else 1 for order in existing if order[0] == version]
+    if matching:
+        dest = path.with_name(f"{path.name}.pre-migrate-{version}-{max(matching) + 1}")
+    else:
+        dest = path.with_name(f"{path.name}.pre-migrate-{version}")
     shutil.copy2(path, dest)
     for suffix in ("-wal", "-shm"):
         source = Path(f"{path}{suffix}")
@@ -267,6 +331,7 @@ def _backup_database(path: Path, version: int) -> Path:
             side = Path(f"{dest}{suffix}")
             if not side.exists():
                 shutil.copy2(source, side)
+    _prune_backups(path)
     return dest
 
 
@@ -350,6 +415,14 @@ _INDEX_STATEMENTS = (
     "CREATE INDEX IF NOT EXISTS shop_items_origin_aisle ON shop_items(origin, aisle)",
     "CREATE INDEX IF NOT EXISTS receipts_shop_item ON receipts(shop_item_id)",
     "CREATE INDEX IF NOT EXISTS aliases_ingredient ON aliases(ingredient_id)",
+    """CREATE TABLE IF NOT EXISTS idempotency (
+        key TEXT PRIMARY KEY,
+        kind TEXT NOT NULL,
+        target TEXT NOT NULL,
+        event_id TEXT,
+        created_at TEXT NOT NULL
+    )""",
+    "CREATE INDEX IF NOT EXISTS events_kind ON events(kind, created_at)",
 )
 
 

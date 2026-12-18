@@ -51,7 +51,7 @@ _ASSET_SUFFIXES = {
     ".svg",
 }
 _MISSING = {"missing_lot", "missing_recipe", "missing_meal", "missing_portion", "missing_event", "missing_item", "missing_ingredient", "bad_path", "missing"}
-_CONFLICT = {"portion_taken", "pinned", "already_cooked"}
+_CONFLICT = {"portion_taken", "pinned", "already_cooked", "conflict"}
 
 
 def _status_for(code: str) -> int:
@@ -353,7 +353,12 @@ class HearthHandler(BaseHTTPRequestHandler):
         elif tail == ["cook", "preview"]:
             self._send(200, hearth.preview_cook(required("meal_id")))
         elif tail == ["cook"]:
-            self._send(200, hearth.cook(required("meal_id"), data.get("lines") if data.get("lines") is not None else [], data.get("leftover_servings")))
+            self._send(200, hearth.cook(
+                required("meal_id"),
+                data.get("lines") if data.get("lines") is not None else [],
+                data.get("leftover_servings"),
+                data.get("idempotency_key"),
+            ))
         elif len(tail) == 3 and tail[0] == "events" and tail[2] == "reverse":
             self._send(200, hearth.reverse_event(tail[1]))
         elif tail == ["shop"]:

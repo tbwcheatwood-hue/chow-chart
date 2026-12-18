@@ -4,7 +4,7 @@ import { ctx, takeState } from "./store.js";
 
 const DB_NAME = "chow-chart";
 const STORE = "outbox";
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 const originalFetch = window.fetch.bind(window);
 let replaying = false;
@@ -37,6 +37,20 @@ function readJsonBody(init) {
   const raw = init && init.body;
   if (typeof raw !== "string") return null;
   return JSON.parse(raw);
+}
+
+function newRequestKey() {
+  if (window.crypto && typeof window.crypto.randomUUID === "function") {
+    return window.crypto.randomUUID();
+  }
+  return `q-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+}
+
+function labelFor(path) {
+  if (path === "/api/cook") return "Cook a meal";
+  if (/^\/api\/shop\/[^/]+\/check$/.test(path)) return "Check off a shop item";
+  if (/^\/api\/pantry\/lots\/[^/]+$/.test(path)) return "Edit a pantry item";
+  return "Saved action";
 }
 
 function openDb() {
@@ -100,7 +114,7 @@ async function removeItem(id) {
   }
 }
 
-async function markHeld(id) {
+async function updateItem(id, change) {
   const db = await openDb();
   try {
     await new Promise((resolve, reject) => {
@@ -109,10 +123,9 @@ async function markHeld(id) {
       const getRequest = store.get(id);
       getRequest.onsuccess = () => {
         const row = getRequest.result;
-        if (row) {
-          row.held = true;
-          store.put(row);
-        }
+        if (!row) return;
+        Object.assign(row, change);
+        store.put(row);
       };
       getRequest.onerror = () => reject(getRequest.error);
       tx.oncomplete = () => resolve();
@@ -182,9 +195,20 @@ function applyOptimistic(path, body) {
 }
 
 async function queuedResponse(path, body) {
-  await addItem({ path, body, held: false });
-  applyOptimistic(path, body);
+  const storedBody = path === "/api/cook"
+    ? { ...body, idempotency_key: body.idempotency_key || newRequestKey() }
+    : body;
+  await addItem({
+    path,
+    body: storedBody,
+    held: false,
+    error: "",
+    label: labelFor(path),
+    created_at: Date.now(),
+  });
+  applyOptimistic(path, storedBody);
   await refreshIndicator();
+  await renderPanel();
   const payload = { queued: true };
   if (ctx.state) payload.state = ctx.state;
   return jsonResponse(payload);
@@ -200,19 +224,60 @@ async function refreshIndicator() {
     node.textContent = "On this device";
     return;
   }
-  if (items.some((item) => item.held)) {
-    node.textContent = "needs a look";
+  const held = items.filter((item) => item.held).length;
+  if (held) node.textContent = `${held} need a look`;
+  else if (replaying) node.textContent = "Sending";
+  else if (items.length) node.textContent = `${items.length} saved, not sent`;
+  else node.textContent = "On this device";
+}
+
+async function renderPanel() {
+  const panel = document.getElementById("sync-panel");
+  const list = document.getElementById("sync-list");
+  const note = document.getElementById("sync-panel-note");
+  if (!panel || !list) return;
+  let items = [];
+  try {
+    items = await listItems();
+  } catch (error) {
+    if (note) note.textContent = "This browser could not read the saved queue.";
     return;
   }
-  if (replaying) {
-    node.textContent = "Sending";
-    return;
+  if (note) {
+    note.textContent = items.length
+      ? "These actions were saved on this device. Retry a stuck item or delete it."
+      : "Nothing is waiting to be sent.";
   }
-  if (items.length) {
-    node.textContent = "Saved, not sent";
-    return;
-  }
-  node.textContent = "On this device";
+  const rows = items.map((item) => {
+    const row = document.createElement("li");
+    row.className = item.held ? "sync-item held" : "sync-item";
+    const text = document.createElement("div");
+    const heading = document.createElement("strong");
+    heading.textContent = item.label || labelFor(item.path);
+    const detail = document.createElement("p");
+    detail.className = "note";
+    detail.textContent = item.held
+      ? `Needs a look: ${item.error || "the server did not accept it."}`
+      : "Waiting for the connection.";
+    text.append(heading, detail);
+    const actions = document.createElement("div");
+    actions.className = "sync-item-actions";
+    if (item.held) {
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.dataset.syncRetry = String(item.id);
+      retry.textContent = "Retry";
+      actions.append(retry);
+    }
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.dataset.syncDelete = String(item.id);
+    remove.textContent = "Delete";
+    actions.append(remove);
+    row.append(text, actions);
+    return row;
+  });
+  list.replaceChildren(...rows);
 }
 
 async function refreshState() {
@@ -224,6 +289,16 @@ async function refreshState() {
   } catch (error) {
     /* The queue stays intact; the next reconnect or reload will refresh. */
   }
+}
+
+async function errorMessage(response) {
+  try {
+    const data = await response.json();
+    if (data && data.error && data.error.message) return data.error.message;
+  } catch (error) {
+    /* Fall back to the generic status text below. */
+  }
+  return `The server answered ${response.status}.`;
 }
 
 async function replay() {
@@ -258,7 +333,7 @@ async function replay() {
       if (response.status === 409 || (response.status >= 400 && response.status < 500 && response.status !== 401)) {
         // A conflict or bad request stays for a person to look at, but later
         // independent queued items still get their chance to sync.
-        await markHeld(item.id);
+        await updateItem(item.id, { held: true, error: await errorMessage(response) });
         heldAny = true;
         continue;
       }
@@ -276,7 +351,58 @@ async function replay() {
     replaying = false;
     if (heldAny) await refreshState();
     await refreshIndicator();
+    await renderPanel();
   }
+}
+
+async function retryOne(id) {
+  await updateItem(id, { held: false, error: "" });
+  await refreshIndicator();
+  await renderPanel();
+  await replay();
+}
+
+async function deleteOne(id) {
+  await removeItem(id);
+  await refreshIndicator();
+  await renderPanel();
+}
+
+function installPanel() {
+  const button = document.getElementById("sync-status");
+  const panel = document.getElementById("sync-panel");
+  if (!button || !panel) return;
+  button.setAttribute("aria-controls", "sync-panel");
+  button.setAttribute("aria-expanded", panel.hidden ? "false" : "true");
+  button.addEventListener("click", () => {
+    panel.hidden = !panel.hidden;
+    button.setAttribute("aria-expanded", panel.hidden ? "false" : "true");
+    renderPanel();
+  });
+  const close = document.getElementById("sync-close");
+  if (close) {
+    close.addEventListener("click", () => {
+      panel.hidden = true;
+      button.setAttribute("aria-expanded", "false");
+      button.focus();
+    });
+  }
+  document.addEventListener("click", (event) => {
+    const retry = event.target.closest("[data-sync-retry]");
+    if (retry) {
+      retryOne(Number(retry.dataset.syncRetry));
+      return;
+    }
+    const remove = event.target.closest("[data-sync-delete]");
+    if (remove) deleteOne(Number(remove.dataset.syncDelete));
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !panel.hidden) {
+      panel.hidden = true;
+      button.setAttribute("aria-expanded", "false");
+      button.focus();
+    }
+  });
 }
 
 async function patchedFetch(input, init) {
@@ -302,8 +428,13 @@ export function startOffline() {
   if (started) return;
   started = true;
   window.fetch = patchedFetch;
+  installPanel();
   window.addEventListener("online", () => {
     replay();
+  });
+  window.addEventListener("offline", () => {
+    refreshIndicator();
+    renderPanel();
   });
   replay();
 }

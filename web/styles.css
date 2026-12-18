@@ -56,6 +56,8 @@ body {
 img { max-width: 100%; display: block; }
 picture { display: block; max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
+body.drawer-open { overflow: hidden; }
+body, h1, h2, h3, h4, p, li, strong, .recipe, .shop-item { overflow-wrap: anywhere; }
 button, .button {
   background: transparent;
   border: 1px solid var(--ink);
@@ -95,10 +97,38 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .brand-line { margin: 0; font-family: "Fraunces", Georgia, serif; font-size: 1.35rem; }
 .sync-status {
   margin: 0.2rem 0 0;
+  padding: 0;
+  border: 0;
+  min-height: 1.75rem;
+  background: transparent;
   font-family: "Source Sans 3", "Source Sans Pro", "Liberation Sans", sans-serif;
   font-size: 0.85rem;
   color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
 }
+.sync-panel {
+  width: min(76rem, calc(100% - 2rem));
+  margin: 0.75rem auto 0;
+  padding: 0.9rem 1rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.sync-panel[hidden] { display: none !important; }
+.sync-panel h2 { font-size: 1.5rem; }
+.sync-list { list-style: none; padding: 0; margin: 0 0 0.8rem; }
+.sync-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+.sync-item.held { border-left: 3px solid var(--citrus); padding-left: 0.6rem; }
+.sync-item p { margin: 0.15rem 0 0; }
+.sync-item-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .kicker {
   margin: 0 0 0.25rem;
   font-size: 0.75rem;
@@ -368,11 +398,15 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 0.6rem; }
   right: 0;
   bottom: 0;
   width: min(40rem, 100%);
+  max-width: 100%;
   margin: 0;
   overflow: auto;
   border-width: 0 0 0 1px;
-  padding: 1.1rem 1.2rem 2rem;
+  padding: 1.1rem 1.2rem calc(2rem + env(safe-area-inset-bottom));
 }
+.shop-item > div { min-width: 0; }
+.receive input, .quick input, .quick select, .search input, .lot input, .lot select { max-width: 100%; min-width: 0; }
+.recipe-filters, .recipe-filters label, .recipe-filters select { max-width: 100%; }
 .recipe-drawer .recipe-art { width: min(18rem, 100%); }
 .recipe-drawer-bar { display: flex; justify-content: flex-end; margin-bottom: 0.6rem; }
 .recipe-lines { list-style: none; padding: 0; }
@@ -443,7 +477,16 @@ details.causes { margin-top: 0.25rem; }
   .recipe picture,
   .recipe > img,
   .recipe .recipe-art { width: 6.5rem; }
+  .shop-item { padding-inline: 0.5rem; }
+  .recipe-drawer-bar { position: sticky; top: 0; z-index: 1; background: var(--paper); padding: 0.2rem 0 0.4rem; }
   main { padding-bottom: 6.5rem; }
+}
+@media (max-width: 380px) {
+  .recipe { grid-template-columns: 5rem 1fr; }
+  .recipe picture,
+  .recipe > img,
+  .recipe .recipe-art { width: 5rem; }
+  .mast-actions .button, .mast-actions button { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }

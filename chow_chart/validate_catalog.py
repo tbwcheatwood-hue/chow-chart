@@ -62,11 +62,128 @@ def validate_paths(paths) -> list[str]:
     return errors
 
 
+def validate_sample() -> list[str]:
+    """Validate the shipped sample kitchen with the same duplicate, unit, and photo checks."""
+    data_dir = Path(__file__).resolve().parent / "data"
+    errors: list[str] = []
+    try:
+        ingredients = json.loads((data_dir / "ingredients.json").read_text(encoding="utf-8"))
+        recipes_doc = json.loads((data_dir / "recipes.json").read_text(encoding="utf-8"))
+        atmosphere = json.loads((data_dir / "atmosphere.json").read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        return [f"sample data: could not be read: {exc}"]
+    known_ingredients: set[str] = set()
+    seen_names: dict[str, str] = {}
+    for index, row in enumerate(ingredients, start=1):
+        if not isinstance(row, (list, tuple)) or len(row) < 3 or not all(isinstance(value, str) and value.strip() for value in row[:3]):
+            errors.append(f"sample ingredients row {index}: expected id, name, and aisle")
+            continue
+        ident, name, _aisle = row[:3]
+        if ident in known_ingredients:
+            errors.append(f"sample ingredients: duplicate id {ident}")
+        known_ingredients.add(ident)
+        normalized = normalize_title(name)
+        if normalized in seen_names:
+            errors.append(f"sample ingredients: duplicate name {name!r} (also {seen_names[normalized]})")
+        else:
+            seen_names[normalized] = ident
+    recipes = recipes_doc.get("recipes") if isinstance(recipes_doc, dict) else None
+    if not isinstance(recipes, list) or not recipes:
+        errors.append("sample recipes: expected a non-empty recipes array")
+        recipes = []
+    seen_ids: set[str] = set()
+    seen_titles: dict[str, str] = {}
+    for index, recipe in enumerate(recipes, start=1):
+        if not isinstance(recipe, dict):
+            errors.append(f"sample recipe {index}: must be an object")
+            continue
+        locator = f"sample recipe {recipe.get('id') or index}"
+        ident = recipe.get("id")
+        if not isinstance(ident, str) or not ident.strip():
+            errors.append(f"{locator}: id is required")
+        elif ident in seen_ids:
+            errors.append(f"{locator}: duplicate id")
+        else:
+            seen_ids.add(ident)
+        title = recipe.get("title")
+        if not isinstance(title, str) or not title.strip():
+            errors.append(f"{locator}: title is required")
+        else:
+            normalized = normalize_title(title)
+            if normalized in seen_titles:
+                errors.append(f"{locator}: duplicate title {title!r} (also {seen_titles[normalized]})")
+            else:
+                seen_titles[normalized] = locator
+        for field in ("summary", "spoken", "source_name", "source_note"):
+            if field in recipe and not isinstance(recipe.get(field), str):
+                errors.append(f"{locator}: {field} must be text")
+        if not _positive_number(recipe.get("servings")):
+            errors.append(f"{locator}: servings must be a positive number")
+        if not _positive_number(recipe.get("minutes")):
+            errors.append(f"{locator}: minutes must be a positive number")
+        steps = recipe.get("steps")
+        if not isinstance(steps, list) or not steps:
+            errors.append(f"{locator}: steps must be a non-empty list")
+        else:
+            for step_index, step in enumerate(steps, start=1):
+                if not isinstance(step, dict) or not isinstance(step.get("text"), str) or not step["text"].strip():
+                    errors.append(f"{locator}: step {step_index} needs text")
+        photo = recipe.get("photo")
+        if photo is not None:
+            if not isinstance(photo, str) or not photo.strip():
+                errors.append(f"{locator}: photo must be a non-empty string")
+            else:
+                _photo(photo.strip(), locator, errors)
+        lines = recipe.get("lines")
+        if not isinstance(lines, list) or not lines:
+            errors.append(f"{locator}: lines must be a non-empty list")
+            continue
+        for line_index, line in enumerate(lines, start=1):
+            where = f"{locator}: line {line_index}"
+            if not isinstance(line, dict):
+                errors.append(f"{where} must be an object")
+                continue
+            if not isinstance(line.get("raw"), str) or not line["raw"].strip():
+                errors.append(f"{where} needs raw text")
+            match = line.get("match")
+            if match not in {"confirmed", "unmatched"}:
+                errors.append(f"{where}: match must be confirmed or unmatched")
+            ingredient_id = line.get("ingredient_id")
+            if ingredient_id is not None:
+                if not isinstance(ingredient_id, str) or ingredient_id not in known_ingredients:
+                    errors.append(f"{where}: unknown ingredient id {ingredient_id!r}")
+            elif match == "confirmed":
+                errors.append(f"{where}: a confirmed line needs an ingredient id")
+            optional = line.get("optional") in (True, 1)
+            quantity = line.get("quantity")
+            unit = line.get("unit")
+            if quantity is not None and not _positive_number(quantity):
+                errors.append(f"{where}: quantity must be a positive number or null")
+            if unit is not None and (not isinstance(unit, str) or unit.strip().lower() not in KNOWN_UNITS):
+                errors.append(f"{where}: unit must be one of the known kitchen units or null")
+            if match == "confirmed" and not optional:
+                if quantity is None:
+                    errors.append(f"{where}: a confirmed line needs a positive quantity")
+                if unit is None:
+                    errors.append(f"{where}: a confirmed line needs a known unit")
+    photo = atmosphere.get("photo") if isinstance(atmosphere, dict) else None
+    if not isinstance(photo, str) or not photo.strip():
+        errors.append("sample atmosphere: photo is required")
+    else:
+        _photo(photo.strip(), "sample atmosphere", errors)
+    return errors
+
+
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Check catalog recipe JSON files.")
-    parser.add_argument("paths", nargs="+", help="Catalog JSON files or a directory of them")
+    parser = argparse.ArgumentParser(description="Check catalog recipe JSON files and the sample kitchen.")
+    parser.add_argument("paths", nargs="*", help="Catalog JSON files or a directory of them")
+    parser.add_argument("--sample", action="store_true", help="Also validate the bundled sample recipes and photos")
     args = parser.parse_args(argv)
-    errors = validate_paths(args.paths)
+    errors: list[str] = []
+    if args.sample or not args.paths:
+        errors.extend(validate_sample())
+    if args.paths:
+        errors.extend(validate_paths(args.paths))
     for error in errors:
         print(error)
     return 1 if errors else 0

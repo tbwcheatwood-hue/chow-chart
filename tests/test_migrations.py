@@ -82,6 +82,26 @@ class MigrationTests(unittest.TestCase):
             self.assertIsNotNone(hit)
             self.assertTrue(list(Path(tmp).glob("chow-chart.db.pre-migrate-1*")))
 
+    def test_current_version_database_reopens_without_new_backup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "chow-chart.db"
+            conn = connect(path)
+            conn.execute(
+                """INSERT INTO ingredients (id, name, aisle, created_by)
+                   VALUES ('audit-salt', 'audit salt', 'pantry', 'user')"""
+            )
+            conn.commit()
+            conn.close()
+            before = list(Path(tmp).glob("chow-chart.db.pre-migrate-*"))
+            conn = connect(path)
+            try:
+                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 2)
+                row = conn.execute("SELECT name FROM ingredients WHERE id = 'audit-salt'").fetchone()
+                self.assertEqual(row["name"], "audit salt")
+            finally:
+                conn.close()
+            self.assertEqual(list(Path(tmp).glob("chow-chart.db.pre-migrate-*")), before)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -8,14 +8,15 @@ ignored: a picture we cannot attribute is not stored.
 from __future__ import annotations
 
 import html
+import http.client
 import ipaddress
 import json
 import re
 import socket
-import urllib.error
+import ssl
 import urllib.parse
-import urllib.request
 from fractions import Fraction
+from typing import NamedTuple
 
 from .services.common import HearthError
 from .units import KNOWN_UNITS, tidy
@@ -189,7 +190,25 @@ def _address_is_public(address: str) -> bool:
     )
 
 
-def _validate_fetch_url(url: str) -> None:
+class _FetchTarget(NamedTuple):
+    scheme: str
+    host: str
+    port: int
+    address: str
+    path: str
+
+
+def _ascii_host(host: str) -> str:
+    try:
+        return host.encode("idna").decode("ascii")
+    except (UnicodeError, UnicodeEncodeError):
+        return host
+
+
+def _validate_fetch_url(url: str) -> _FetchTarget:
+    """Check the scheme and every resolved address. Return one checked public IP to pin."""
+    if any(ord(char) < 32 or ord(char) == 127 for char in url):
+        raise HearthError("bad_import", "That address could not be read.")
     parsed = urllib.parse.urlparse(url)
     if parsed.scheme not in {"http", "https"} or not parsed.netloc:
         raise HearthError("bad_import", "Only an http or https address can be read.")
@@ -202,44 +221,107 @@ def _validate_fetch_url(url: str) -> None:
         port = parsed.port
     except ValueError as exc:
         raise HearthError("bad_import", "That address could not be read.") from exc
+    port = port or (443 if parsed.scheme == "https" else 80)
     try:
-        infos = socket.getaddrinfo(host, port or (443 if parsed.scheme == "https" else 80), type=socket.SOCK_STREAM)
+        infos = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
     except (socket.gaierror, UnicodeError, OSError) as exc:
         raise HearthError("bad_import", "That address could not be read.") from exc
     if not infos:
         raise HearthError("bad_import", "That address could not be read.")
+    addresses = []
     for info in infos:
         address = info[4][0]
         if not _address_is_public(address):
             raise HearthError("bad_import", "That address is on a private or local network, so it was not read.")
+        addresses.append(address)
+    path = parsed.path or "/"
+    if parsed.query:
+        path = f"{path}?{parsed.query}"
+    return _FetchTarget(parsed.scheme, _ascii_host(host), port, addresses[0], path)
 
 
-class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
-    max_redirections = 5
+class _PinnedHTTPSConnection(http.client.HTTPSConnection):
+    """Connect to a checked IP, but keep the original host name for Host and TLS."""
 
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        _validate_fetch_url(newurl)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+    def __init__(self, address: str, port: int, hostname: str, timeout: float, context: ssl.SSLContext):
+        super().__init__(hostname, port, timeout=timeout, context=context)
+        self._pinned_address = address
+
+    def connect(self) -> None:
+        raw = socket.create_connection((self._pinned_address, self.port), self.timeout)
+        self.sock = self._context.wrap_socket(raw, server_hostname=self.host)
+
+
+_REDIRECT_STATUSES = {301, 302, 303, 307, 308}
+_MAX_REDIRECTS = 5
+
+
+def _open_target(target: _FetchTarget):
+    if target.scheme == "https":
+        context = ssl.create_default_context()
+        return _PinnedHTTPSConnection(target.address, target.port, target.host, _FETCH_TIMEOUT, context)
+    return http.client.HTTPConnection(target.address, target.port, timeout=_FETCH_TIMEOUT)
+
+
+def _request_once(target: _FetchTarget) -> tuple[int, object, bytes]:
+    host = f"[{target.host}]" if ":" in target.host and not target.host.startswith("[") else target.host
+    default_port = 443 if target.scheme == "https" else 80
+    host_header = host if target.port == default_port else f"{host}:{target.port}"
+    connection = _open_target(target)
+    try:
+        connection.request(
+            "GET",
+            target.path,
+            headers={
+                "Host": host_header,
+                "User-Agent": "CHOW-Chart/import",
+                "Accept": "text/html,application/json,application/ld+json;q=0.9,*/*;q=0.5",
+                "Connection": "close",
+            },
+        )
+        response = connection.getresponse()
+        headers = response.headers
+        if response.status in _REDIRECT_STATUSES:
+            return response.status, headers, b""
+        if response.status >= 400:
+            raise HearthError("bad_import", "That address could not be read.")
+        declared = headers.get("Content-Length")
+        if declared:
+            try:
+                if int(declared) > _FETCH_LIMIT:
+                    raise HearthError("too_large", "That page is too large to import.")
+            except ValueError:
+                pass
+        raw = response.read(_FETCH_LIMIT + 1)
+        if len(raw) > _FETCH_LIMIT:
+            raise HearthError("too_large", "That page is too large to import.")
+        return response.status, headers, raw
+    finally:
+        connection.close()
 
 
 def _fetch(url: str) -> str:
-    _validate_fetch_url(url)
-    request = urllib.request.Request(url, headers={"User-Agent": "CHOW-Chart/import"})
-    opener = urllib.request.build_opener(_SafeRedirectHandler())
-    try:
-        with opener.open(request, timeout=_FETCH_TIMEOUT) as response:  # noqa: S310 — validated public http(s) url
-            raw = response.read(_FETCH_LIMIT + 1)
-            if len(raw) > _FETCH_LIMIT:
-                raise HearthError("too_large", "That page is too large to import.")
-            charset = response.headers.get_content_charset() or "utf-8"
-    except HearthError:
-        raise
-    except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
-        raise HearthError("bad_import", "That address could not be read.") from exc
-    try:
-        return raw.decode(charset, errors="replace")
-    except LookupError:
-        return raw.decode("utf-8", errors="replace")
+    current = url
+    for _ in range(_MAX_REDIRECTS + 1):
+        target = _validate_fetch_url(current)
+        try:
+            status, headers, raw = _request_once(target)
+        except HearthError:
+            raise
+        except (http.client.HTTPException, ssl.SSLError, TimeoutError, ValueError, OSError) as exc:
+            raise HearthError("bad_import", "That address could not be read.") from exc
+        if status in _REDIRECT_STATUSES:
+            location = headers.get("Location") if hasattr(headers, "get") else None
+            if not location:
+                raise HearthError("bad_import", "That address could not be read.")
+            current = urllib.parse.urljoin(current, location)
+            continue
+        charset = headers.get_content_charset() or "utf-8" if hasattr(headers, "get_content_charset") else "utf-8"
+        try:
+            return raw.decode(charset, errors="replace")
+        except LookupError:
+            return raw.decode("utf-8", errors="replace")
+    raise HearthError("bad_import", "That address redirected too many times.")
 
 
 def _from_jsonld(text: str) -> dict:
