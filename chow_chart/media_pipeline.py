@@ -26,6 +26,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -516,9 +517,27 @@ def comfyui_healthy(url: str = DEFAULT_COMFY_URL, *, opener=None, timeout: float
         return False
 
 
+def _comfy_call(call, url: str):
+    """Run one ComfyUI request and turn network failures into a clear HearthError."""
+    try:
+        return call()
+    except HearthError:
+        raise
+    except urllib.error.HTTPError as exc:
+        raise HearthError("media_unavailable", f"ComfyUI returned HTTP {exc.code} at {url}.") from exc
+    except (urllib.error.URLError, OSError) as exc:
+        raise HearthError(
+            "media_unavailable",
+            f"ComfyUI is not reachable at {url}. Start ComfyUI, or use Fetch Photo for an open-license image.",
+        ) from exc
+
+
 def discover_checkpoints(url: str = DEFAULT_COMFY_URL, *, opener=None, timeout: float = FETCH_TIMEOUT) -> list[str]:
     base = url.rstrip("/")
-    info = http_get_json(f"{base}/object_info/CheckpointLoaderSimple", timeout=timeout, opener=opener)
+    info = _comfy_call(
+        lambda: http_get_json(f"{base}/object_info/CheckpointLoaderSimple", timeout=timeout, opener=opener),
+        base,
+    )
     node = info.get("CheckpointLoaderSimple") if isinstance(info, dict) else None
     try:
         names = node["input"]["required"]["ckpt_name"][0]
@@ -580,11 +599,14 @@ def generate_comfyui_image(
         chosen = installed[0]
     seed = int.from_bytes((str(recipe.get("id") or recipe.get("slug") or "chow")).encode("utf-8")[:4][:4].ljust(4, b"\0"), "big") % (2**31 - 1)
     workflow = build_comfy_workflow(recipe, chosen, seed)
-    submitted = http_post_json(
-        f"{base}/prompt",
-        {"prompt": workflow, "client_id": f"chow-chart-{seed}"},
-        timeout=timeout,
-        opener=opener,
+    submitted = _comfy_call(
+        lambda: http_post_json(
+            f"{base}/prompt",
+            {"prompt": workflow, "client_id": f"chow-chart-{seed}"},
+            timeout=timeout,
+            opener=opener,
+        ),
+        base,
     )
     if isinstance(submitted, dict) and submitted.get("error"):
         error = submitted.get("error")
@@ -597,7 +619,12 @@ def generate_comfyui_image(
     images = None
     while True:
         _check_cancel()
-        history = http_get_json(f"{base}/history/{urllib.parse.quote(str(prompt_id))}", timeout=timeout, opener=opener)
+        history = _comfy_call(
+            lambda: http_get_json(
+                f"{base}/history/{urllib.parse.quote(str(prompt_id))}", timeout=timeout, opener=opener
+            ),
+            base,
+        )
         entry = history.get(str(prompt_id)) if isinstance(history, dict) else None
         if not entry:
             entry = history.get("outputs") and history if isinstance(history, dict) else None
@@ -629,7 +656,10 @@ def generate_comfyui_image(
             "type": image_meta.get("type", "output"),
         }
     )
-    data = http_get(f"{base}/view?{query}", timeout=max(timeout, 30.0), opener=opener)
+    data = _comfy_call(
+        lambda: http_get(f"{base}/view?{query}", timeout=max(timeout, 30.0), opener=opener),
+        base,
+    )
     if not data:
         raise HearthError("media_failed", "ComfyUI returned an empty image.")
     attribution = {

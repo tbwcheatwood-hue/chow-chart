@@ -7,7 +7,8 @@ Type=simple
 # Profile and starting port. Override them with `systemctl --user edit chow-chart`.
 Environment=CHOW_HOME=%h/.local/share/chow-chart
 Environment=CHOW_PORT=8766
-# Add --host 0.0.0.0 --pin <pin> here to use it from a phone on the LAN.
+# The server listens on the LAN by default with a generated PIN printed in the
+# journal. Add --pin <pin> for a fixed PIN, or --host 127.0.0.1 for local only.
 ExecStart=%h/.local/bin/chow-chart --no-browser
 Restart=on-failure
 StandardOutput=journal

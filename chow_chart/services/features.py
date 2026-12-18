@@ -254,13 +254,38 @@ class FeatureMixin:
             comfy_url, checkpoint = self._comfy_config()
             engine = self.media_engine()
         # Network image generation/fetch happens outside the kitchen lock and
-        # without an open write transaction on the shared connection.
-        result = engine.process_recipe(
-            recipe_id,
-            provider="comfyui" if kind == "generate" else "open",
-            comfy_url=comfy_url,
-            checkpoint=checkpoint,
-        )
+        # without an open write transaction on the shared connection. A missing
+        # or broken ComfyUI falls back to an open-license photo so the button
+        # still produces an image instead of an opaque server error.
+        if kind == "generate":
+            try:
+                result = engine.process_recipe(
+                    recipe_id,
+                    provider="comfyui",
+                    comfy_url=comfy_url,
+                    checkpoint=checkpoint,
+                )
+            except HearthError as exc:
+                try:
+                    result = engine.process_recipe(
+                        recipe_id,
+                        provider="open",
+                        comfy_url=comfy_url,
+                        checkpoint=checkpoint,
+                    )
+                except HearthError as fallback:
+                    raise HearthError(
+                        fallback.code,
+                        f"{exc.message} Fetching an open-license photo also failed: {fallback.message}",
+                    ) from fallback
+                result = {**result, "fallback_from": "comfyui"}
+        else:
+            result = engine.process_recipe(
+                recipe_id,
+                provider="open",
+                comfy_url=comfy_url,
+                checkpoint=checkpoint,
+            )
         with self.lock:
             self.conn.commit()
             return {**result, "state": self._state()}

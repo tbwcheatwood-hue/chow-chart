@@ -70,8 +70,12 @@ export function recipeMediaControls(recipeId, container, onUpdated) {
         img.src = full;
       });
     }
-    if (payload && payload.credit) status.textContent = `${label} ${payload.credit}`;
-    else status.textContent = label;
+    let shown = label;
+    if (payload && payload.fallback_from === "comfyui") {
+      shown = "ComfyUI could not make a photo. Fetched an open-license photo instead.";
+    }
+    if (payload && payload.credit) status.textContent = `${shown} ${payload.credit}`;
+    else status.textContent = shown;
     if (typeof onUpdated === "function") onUpdated(payload);
   };
   const run = async (kind) => {
