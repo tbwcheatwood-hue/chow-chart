@@ -165,19 +165,62 @@ CREATE TABLE IF NOT EXISTS receipts (
 """
 
 
-# Version 1 is the schema above. Later versions append steps; nothing here rewrites rows.
-LATEST_VERSION = 1
+# Version 1 is the schema above. Version 2 adds catalog columns and the FTS index.
+# Later versions append steps. Nothing here drops a table or deletes a kitchen row.
+LATEST_VERSION = 2
+
+# Columns added in version 2. Each is nullable or has a default so version 1 rows survive.
+_RECIPE_V2_COLUMNS = (
+    ("slug", "TEXT"),
+    ("source_type", "TEXT NOT NULL DEFAULT 'user'"),
+    ("content_hash", "TEXT"),
+    ("cuisine", "TEXT"),
+    ("meal_type", "TEXT"),
+    ("dietary_tags", "TEXT"),
+    ("equipment", "TEXT"),
+    ("prep_minutes", "INTEGER"),
+    ("cook_minutes", "INTEGER"),
+    ("total_minutes", "INTEGER"),
+    ("difficulty", "TEXT"),
+    ("cost_tier", "TEXT"),
+    ("season", "TEXT"),
+    ("main_protein", "TEXT"),
+    ("storage_notes", "TEXT"),
+    ("is_archived", "INTEGER NOT NULL DEFAULT 0"),
+    ("description", "TEXT"),
+)
+
+_FTS_SELECT = """
+SELECT
+  recipes.rowid,
+  recipes.title,
+  COALESCE(recipes.description, recipes.summary, ''),
+  COALESCE(recipes.cuisine, ''),
+  COALESCE(recipes.tags, ''),
+  COALESCE((
+    SELECT group_concat(label, ' ')
+    FROM (
+      SELECT COALESCE(ing.name, ri.raw_text) AS label
+      FROM recipe_ingredients AS ri
+      LEFT JOIN ingredients AS ing ON ing.id = ri.ingredient_id
+      WHERE ri.recipe_id = recipes.id
+      ORDER BY ri.sort_index, ri.id
+    )
+  ), '')
+FROM recipes
+"""
 
 
 def connect(path: Path) -> sqlite3.Connection:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists() and path.stat().st_size > 0 and _is_legacy_schema(path):
-        _backup_database(path, 0)
+    if path.exists() and path.stat().st_size > 0:
+        _backup_before_migration(path)
     conn = sqlite3.connect(path, check_same_thread=False)
     conn.row_factory = sqlite3.Row
     _apply_pragmas(conn)
     _migrate(conn)
+    _sync_ready_catalog(conn)
     return conn
 
 
@@ -225,6 +268,32 @@ def _backup_database(path: Path, version: int) -> Path:
     return dest
 
 
+def _peek_user_version(path: Path) -> int | None:
+    uri = path.resolve().as_uri() + "?mode=ro"
+    try:
+        peek = sqlite3.connect(uri, uri=True)
+    except sqlite3.Error:
+        return None
+    try:
+        row = peek.execute("PRAGMA user_version").fetchone()
+        return int(row[0]) if row else 0
+    except sqlite3.Error:
+        return None
+    finally:
+        peek.close()
+
+
+def _backup_before_migration(path: Path) -> None:
+    """Copy a kitchen that still predates version 2, using the same backup helper as version 0."""
+    if _is_legacy_schema(path):
+        _backup_database(path, 0)
+        return
+    version = _peek_user_version(path)
+    if version is None or version <= 0 or version >= LATEST_VERSION:
+        return
+    _backup_database(path, version)
+
+
 def _migrate(conn: sqlite3.Connection) -> None:
     version = int(conn.execute("PRAGMA user_version").fetchone()[0])
     if version >= LATEST_VERSION:
@@ -234,3 +303,110 @@ def _migrate(conn: sqlite3.Connection) -> None:
         conn.executescript(SCHEMA)
         conn.execute("PRAGMA user_version = 1")
         conn.commit()
+        version = 1
+    if version < 2:
+        _migrate_v2(conn)
+
+
+def _migrate_v2(conn: sqlite3.Connection) -> None:
+    present = {row[1] for row in conn.execute("PRAGMA table_info(recipes)")}
+    for name, declaration in _RECIPE_V2_COLUMNS:
+        if name not in present:
+            conn.execute(f"ALTER TABLE recipes ADD COLUMN {name} {declaration}")
+    # Original rows stay source_type 'user'. Slug, description, and total time are filled in.
+    conn.execute(
+        """UPDATE recipes SET
+            slug = COALESCE(slug, id),
+            description = COALESCE(description, summary),
+            total_minutes = COALESCE(total_minutes, minutes)"""
+    )
+    conn.execute(
+        "CREATE UNIQUE INDEX IF NOT EXISTS recipes_slug ON recipes(slug) WHERE slug IS NOT NULL"
+    )
+    conn.execute("CREATE INDEX IF NOT EXISTS recipes_meal_type ON recipes(meal_type)")
+    conn.execute("CREATE INDEX IF NOT EXISTS recipes_cuisine ON recipes(cuisine)")
+    conn.execute("CREATE INDEX IF NOT EXISTS recipes_total_minutes ON recipes(total_minutes)")
+    conn.execute("CREATE INDEX IF NOT EXISTS recipes_main_protein ON recipes(main_protein)")
+    conn.execute("CREATE INDEX IF NOT EXISTS ingredients_name ON ingredients(name)")
+    _create_recipe_fts(conn)
+    _install_fts_triggers(conn)
+    rebuild_recipe_fts(conn)
+    conn.execute("PRAGMA user_version = 2")
+    conn.commit()
+
+
+def _create_recipe_fts(conn: sqlite3.Connection) -> None:
+    try:
+        conn.execute(
+            """CREATE VIRTUAL TABLE IF NOT EXISTS recipes_fts USING fts5(
+                title, description, cuisine, tags, ingredients,
+                content='',
+                contentless_delete=1,
+                tokenize='unicode61'
+            )"""
+        )
+    except sqlite3.OperationalError as exc:
+        detail = str(exc).lower()
+        if "fts5" in detail or "no such module" in detail or "contentless_delete" in detail:
+            raise RuntimeError(
+                "SQLite FTS5 is not available in this Python build. "
+                "C.H.O.W. Chart needs FTS5 with contentless_delete to index recipes."
+            ) from exc
+        raise
+
+
+def _fts_refresh(recipe_id_sql: str) -> str:
+    return f"""
+        DELETE FROM recipes_fts WHERE rowid = (SELECT rowid FROM recipes WHERE id = {recipe_id_sql});
+        INSERT INTO recipes_fts(rowid, title, description, cuisine, tags, ingredients)
+        {_FTS_SELECT}
+        WHERE recipes.id = {recipe_id_sql};
+    """
+
+
+def _install_fts_triggers(conn: sqlite3.Connection) -> None:
+    statements = (
+        f"""CREATE TRIGGER IF NOT EXISTS recipes_fts_ai AFTER INSERT ON recipes BEGIN
+            {_fts_refresh("new.id")}
+        END""",
+        f"""CREATE TRIGGER IF NOT EXISTS recipes_fts_au AFTER UPDATE ON recipes BEGIN
+            {_fts_refresh("new.id")}
+        END""",
+        """CREATE TRIGGER IF NOT EXISTS recipes_fts_bd BEFORE DELETE ON recipes BEGIN
+            DELETE FROM recipes_fts WHERE rowid = old.rowid;
+        END""",
+        f"""CREATE TRIGGER IF NOT EXISTS recipe_ingredients_fts_ai AFTER INSERT ON recipe_ingredients BEGIN
+            {_fts_refresh("new.recipe_id")}
+        END""",
+        f"""CREATE TRIGGER IF NOT EXISTS recipe_ingredients_fts_ad AFTER DELETE ON recipe_ingredients BEGIN
+            {_fts_refresh("old.recipe_id")}
+        END""",
+        f"""CREATE TRIGGER IF NOT EXISTS recipe_ingredients_fts_au AFTER UPDATE ON recipe_ingredients BEGIN
+            {_fts_refresh("old.recipe_id")}
+            {_fts_refresh("new.recipe_id")}
+        END""",
+    )
+    for statement in statements:
+        conn.execute(statement)
+
+
+def rebuild_recipe_fts(conn: sqlite3.Connection) -> None:
+    """Replace every FTS row from the current recipes and their ingredient names."""
+    conn.execute("DELETE FROM recipes_fts")
+    conn.execute(
+        "INSERT INTO recipes_fts(rowid, title, description, cuisine, tags, ingredients) " + _FTS_SELECT
+    )
+
+
+def _sync_ready_catalog(conn: sqlite3.Connection) -> None:
+    """Pick up catalog files once a kitchen has already been seeded. A first launch seeds inside the caller."""
+    try:
+        row = conn.execute("SELECT value FROM meta WHERE key = 'initialized'").fetchone()
+    except sqlite3.Error:
+        return
+    if row is None or row[0] != "1":
+        return
+    from .seed import sync_catalog
+
+    sync_catalog(conn)
+    conn.commit()
