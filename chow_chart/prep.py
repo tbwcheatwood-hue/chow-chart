@@ -11,7 +11,8 @@ Every lead-time rule carries ``lead_hours``. A meal is assumed to be cooked at
 So a 24-hour thaw for a Wednesday dinner alerts on Tuesday, while an 8-hour
 same-day chill alerts on Wednesday.
 
-Duration parsing uses the *lower* bound of a range ("20-25 minutes" -> 20 min).
+Duration parsing uses the *lower* bound of a range ("20-25 minutes" -> 20 min,
+"8-12 hours" -> 8 hr).
 """
 
 from __future__ import annotations
@@ -34,10 +35,12 @@ WEEK_DAYS = 7
 _NUMBER = r"\d+(?:\.\d+)?"
 _DURATION_RE = re.compile(
     r"""
+    (?P<hrange_low>%(n)s)\s*(?:[–—-]|to)\s*%(n)s\s*(?:hours?|hrs?|h)\b
+    |
     (?P<hours>%(n)s)\s*(?:hours?|hrs?|h)\b
     (?:\s*(?:and\s+)?(?P<hmins>%(n)s)\s*(?:minutes?|mins?|m)\b)?
     |
-    (?P<range_low>\d+)\s*(?:[–—-]|to)\s*(?P<range_high>\d+)\s*(?:minutes?|mins?)\b
+    (?P<range_low>%(n)s)\s*(?:[–—-]|to)\s*%(n)s\s*(?:minutes?|mins?)\b
     |
     (?P<mins>%(n)s)\s*(?:minutes?|mins?)\b
     |
@@ -78,7 +81,9 @@ def extract_durations(text: str) -> list[dict]:
     for match in _DURATION_RE.finditer(text):
         raw = match.group(0)
         seconds = 0.0
-        if match.group("hours") is not None:
+        if match.group("hrange_low") is not None:
+            seconds = float(match.group("hrange_low")) * 3600.0
+        elif match.group("hours") is not None:
             seconds = float(match.group("hours")) * 3600.0
             if match.group("hmins") is not None:
                 seconds += float(match.group("hmins")) * 60.0
@@ -93,7 +98,7 @@ def extract_durations(text: str) -> list[dict]:
         seconds = int(round(seconds))
         found.append(
             {
-                "label": _clean_label(raw) if match.group("range_low") is not None else _duration_label(seconds),
+                "label": _clean_label(raw) if (match.group("range_low") is not None or match.group("hrange_low") is not None) else _duration_label(seconds),
                 "seconds": seconds,
                 "raw": raw,
                 "start": match.start(),
@@ -509,9 +514,17 @@ def _qty_label(entries: list[tuple[float, str]]) -> str:
         if qty is None:
             unquantified += 1
             continue
+        try:
+            qty_num = float(qty)
+        except (TypeError, ValueError):
+            unquantified += 1
+            continue
+        if not math.isfinite(qty_num):
+            unquantified += 1
+            continue
         unit_name = str(unit or "each").strip().lower()
         kind = dimension(unit_name) or "other"
-        grouped.setdefault(kind, []).append((float(qty), unit_name))
+        grouped.setdefault(kind, []).append((qty_num, unit_name))
     labels = []
     for kind in sorted(grouped):
         pairs = grouped[kind]

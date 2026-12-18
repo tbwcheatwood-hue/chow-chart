@@ -61,7 +61,37 @@ def load_reference() -> dict[str, dict]:
         raise HearthError("bad_reference", "The offline ingredient reference file could not be read.") from exc
     if not isinstance(data, dict):
         raise HearthError("bad_reference", "The offline ingredient reference file is not valid.")
-    return data
+    clean: dict[str, dict] = {}
+    for name, entry in data.items():
+        if not isinstance(name, str) or not name or not isinstance(entry, dict):
+            continue
+        macros_ok = True
+        for field in ("kcal_per_100g", "protein_g", "carbs_g", "fat_g"):
+            value = entry.get(field)
+            if isinstance(value, bool) or not isinstance(value, (int, float)):
+                macros_ok = False
+                break
+            number = float(value)
+            if not math.isfinite(number) or number < 0:
+                macros_ok = False
+                break
+        if not macros_ok:
+            continue
+        density_ok = True
+        for field in ("grams_per_ml", "grams_per_cup", "grams_per_unit"):
+            value = entry.get(field)
+            if value is None:
+                continue
+            if isinstance(value, bool) or not isinstance(value, (int, float)):
+                density_ok = False
+                break
+            number = float(value)
+            if not math.isfinite(number) or number <= 0:
+                density_ok = False
+                break
+        if density_ok:
+            clean[name] = entry
+    return clean
 
 
 def reference() -> dict[str, dict]:
@@ -171,45 +201,82 @@ def _grams_for_price_unit(price_unit: str, entry: dict) -> float | None:
     return None
 
 
+def _finite_positive(value) -> float | None:
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(number) or number <= 0:
+        return None
+    return number
+
+
+def _safe_grams(quantity, factor) -> float | None:
+    qty = _finite_positive(quantity)
+    scale = _finite_positive(factor)
+    if qty is None or scale is None:
+        return None
+    grams = qty * scale
+    if not math.isfinite(grams) or grams < 0:
+        return None
+    return grams
+
+
 def grams_for_quantity(quantity: float | None, unit: str | None, ingredient: dict | None, entry: dict | None) -> float | None:
     """Convert a recipe line to grams. Return None when no honest path exists."""
-    if quantity is None or quantity <= 0:
+    qty = _finite_positive(quantity)
+    if qty is None:
         return None
-    u = (unit or "").strip().lower() or "each"
+    u = str(unit).strip().lower() if isinstance(unit, str) else ""
+    u = u or "each"
     if u in WEIGHT_TO_G:
-        return float(quantity) * WEIGHT_TO_G[u]
+        return _safe_grams(qty, WEIGHT_TO_G[u])
     ing = ingredient or {}
     entry = entry or {}
     if u in VOLUME_TO_ML:
-        if ing.get("grams_per_ml"):
-            return float(quantity) * VOLUME_TO_ML[u] * float(ing["grams_per_ml"])
+        ing_density = _finite_positive(ing.get("grams_per_ml"))
+        if ing_density is not None:
+            return _safe_grams(qty, VOLUME_TO_ML[u] * ing_density)
         density = entry.get("grams_per_ml")
         if density is None and entry.get("grams_per_cup"):
-            density = float(entry["grams_per_cup"]) / 240.0
+            cup = _finite_positive(entry["grams_per_cup"])
+            density = (cup / 240.0) if cup else None
         if density is None:
             return None
-        return float(quantity) * VOLUME_TO_ML[u] * float(density)
+        density_f = _finite_positive(density)
+        if density_f is None:
+            return None
+        return _safe_grams(qty, VOLUME_TO_ML[u] * density_f)
     packages = ing.get("packages") or {}
     if u in packages and packages[u]:
-        return float(quantity) * float(packages[u])
+        factor = _finite_positive(packages[u])
+        return _safe_grams(qty, factor) if factor else None
     if u == "each":
         each = ing.get("grams_per_each")
         if each:
-            return float(quantity) * float(each)
+            factor = _finite_positive(each)
+            return _safe_grams(qty, factor) if factor else None
         counts = entry.get("grams_per_count") or {}
         if "each" in counts:
-            return float(quantity) * float(counts["each"])
+            factor = _finite_positive(counts["each"])
+            return _safe_grams(qty, factor) if factor else None
         if entry.get("grams_per_unit") is not None and entry.get("unit") in ("each", None, ""):
-            return float(quantity) * float(entry["grams_per_unit"])
+            factor = _finite_positive(entry["grams_per_unit"])
+            return _safe_grams(qty, factor) if factor else None
         # A whole item whose reference is priced/served by another count (e.g. garlic, lemon).
         if entry.get("grams_per_unit") is not None and entry.get("unit") in ISOLATED_COUNTS:
-            return float(quantity) * float(entry["grams_per_unit"])
+            factor = _finite_positive(entry["grams_per_unit"])
+            return _safe_grams(qty, factor) if factor else None
         return None
     counts = entry.get("grams_per_count") or {}
     if u in counts:
-        return float(quantity) * float(counts[u])
+        factor = _finite_positive(counts[u])
+        return _safe_grams(qty, factor) if factor else None
     if entry.get("unit") == u and entry.get("grams_per_unit") is not None:
-        return float(quantity) * float(entry["grams_per_unit"])
+        factor = _finite_positive(entry["grams_per_unit"])
+        return _safe_grams(qty, factor) if factor else None
     return None
 
 
@@ -221,17 +288,27 @@ def line_cost_usd(
     override: dict | None = None,
 ) -> float | None:
     if override is not None:
-        price_unit = (override.get("unit") or entry.get("unit") or "100g").strip().lower()
-        price = float(override["usd_per_unit"])
+        price_unit = str(override.get("unit") or entry.get("unit") or "100g").strip().lower()
+        price = _finite_positive(override.get("usd_per_unit"))
     else:
         price_unit = str(entry.get("unit") or "100g").strip().lower()
-        price = float(entry.get("usd_per_unit") or 0.0)
+        raw_price = entry.get("usd_per_unit")
+        price = 0.0 if raw_price in (None, "") else _finite_positive(raw_price)
+    if price is None:
+        return None
+    grams_f = _finite_positive(grams) if grams is not None else None
     basis = _grams_for_price_unit(price_unit, entry)
-    if grams is not None and basis:
-        return float(grams) / basis * price
-    if quantity is not None and unit and (unit.strip().lower() == price_unit):
-        return float(quantity) * price
-    return None
+    basis_f = _finite_positive(basis) if basis is not None else None
+    cost = None
+    if grams_f is not None and basis_f is not None:
+        cost = grams_f / basis_f * price
+    elif quantity is not None and isinstance(unit, str) and unit.strip().lower() == price_unit:
+        qty = _finite_positive(quantity)
+        if qty is not None:
+            cost = qty * price
+    if cost is None or not math.isfinite(cost) or cost < 0:
+        return None
+    return cost
 
 
 def _parse_raw_line(raw: str) -> tuple[float | None, str | None, str]:
@@ -289,8 +366,14 @@ def get_price_overrides(conn: sqlite3.Connection) -> dict[str, dict]:
         "SELECT ingredient, usd_per_unit, unit, updated_at FROM ingredient_price_overrides ORDER BY ingredient"
     ):
         item = _row_dict(row)
+        try:
+            price = float(item["usd_per_unit"])
+        except (TypeError, ValueError):
+            continue
+        if not math.isfinite(price) or price <= 0:
+            continue
         out[item["ingredient"]] = {
-            "usd_per_unit": float(item["usd_per_unit"]),
+            "usd_per_unit": price,
             "unit": item.get("unit"),
             "updated_at": item.get("updated_at"),
         }
@@ -369,13 +452,31 @@ def _ingredient_facts(conn: sqlite3.Connection, ingredient_id: str | None) -> di
             "SELECT unit, grams FROM ingredient_packages WHERE ingredient_id = ?", (ingredient_id,)
         ):
             item = _row_dict(pkg)
-            packages[str(item.get("unit") or "").lower()] = float(item.get("grams") or 0.0)
+            grams = _finite_positive(item.get("grams"))
+            if grams is not None:
+                packages[str(item.get("unit") or "").lower()] = grams
         facts["packages"] = packages
     return facts
 
 
 def _round(value: float, places: int = 1) -> float:
-    return round(float(value), places)
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(number):
+        return 0.0
+    return round(number, places)
+
+
+def _nonneg(value) -> float:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(number) or number < 0:
+        return 0.0
+    return number
 
 
 def _empty_totals() -> dict:
@@ -383,12 +484,18 @@ def _empty_totals() -> dict:
 
 
 def _scale_totals(totals: dict, factor: float) -> dict:
+    try:
+        ratio = float(factor)
+    except (TypeError, ValueError):
+        ratio = 0.0
+    if not math.isfinite(ratio) or ratio < 0:
+        ratio = 0.0
     return {
-        "calories": _round(totals["calories"] * factor, 1),
-        "protein_g": _round(totals["protein_g"] * factor, 1),
-        "carbs_g": _round(totals["carbs_g"] * factor, 1),
-        "fat_g": _round(totals["fat_g"] * factor, 1),
-        "cost_usd": _round(totals["cost_usd"] * factor, 2),
+        "calories": _round(_nonneg(totals.get("calories")) * ratio, 1),
+        "protein_g": _round(_nonneg(totals.get("protein_g")) * ratio, 1),
+        "carbs_g": _round(_nonneg(totals.get("carbs_g")) * ratio, 1),
+        "fat_g": _round(_nonneg(totals.get("fat_g")) * ratio, 1),
+        "cost_usd": _round(_nonneg(totals.get("cost_usd")) * ratio, 2),
     }
 
 
@@ -397,7 +504,12 @@ def nutrition_for_recipe(conn: sqlite3.Connection, recipe_id: str, *, overrides:
     recipe = _row_dict(recipe_row)
     if not recipe:
         raise HearthError("missing_recipe", "That recipe is not in the library.")
-    servings = float(recipe.get("servings") or 1) or 1.0
+    try:
+        servings = float(recipe.get("servings") or 1)
+    except (TypeError, ValueError):
+        servings = 1.0
+    if not math.isfinite(servings) or servings <= 0:
+        servings = 1.0
     if overrides is None:
         overrides = get_price_overrides(conn)
     lines = conn.execute(
@@ -424,6 +536,15 @@ def nutrition_for_recipe(conn: sqlite3.Connection, recipe_id: str, *, overrides:
                 unit = parsed_u
             if not facts.get("name") and parsed_name:
                 raw_name = parsed_name
+        if quantity is not None:
+            try:
+                quantity_num = float(quantity)
+            except (TypeError, ValueError):
+                quantity = None
+            else:
+                quantity = quantity_num if math.isfinite(quantity_num) else None
+        if unit is not None and not isinstance(unit, str):
+            unit = None
         canonical, entry, confidence = match_ingredient(raw_name)
         grams = None
         cost = None
@@ -442,16 +563,27 @@ def nutrition_for_recipe(conn: sqlite3.Connection, recipe_id: str, *, overrides:
                 }
             )
             continue
+        if not math.isfinite(grams) or grams <= 0:
+            unmatched.append(str(facts.get("name") or line.get("raw_text") or "ingredient"))
+            details.append(
+                {
+                    "name": str(facts.get("name") or line.get("raw_text") or ""),
+                    "quantity": quantity,
+                    "unit": unit,
+                    "matched": False,
+                }
+            )
+            continue
         matched += 1
-        kcal = grams / 100.0 * float(entry.get("kcal_per_100g") or 0.0)
-        protein = grams / 100.0 * float(entry.get("protein_g") or 0.0)
-        carbs = grams / 100.0 * float(entry.get("carbs_g") or 0.0)
-        fat = grams / 100.0 * float(entry.get("fat_g") or 0.0)
+        kcal = _nonneg(grams / 100.0 * float(entry.get("kcal_per_100g") or 0.0))
+        protein = _nonneg(grams / 100.0 * float(entry.get("protein_g") or 0.0))
+        carbs = _nonneg(grams / 100.0 * float(entry.get("carbs_g") or 0.0))
+        fat = _nonneg(grams / 100.0 * float(entry.get("fat_g") or 0.0))
         totals["calories"] += kcal
         totals["protein_g"] += protein
         totals["carbs_g"] += carbs
         totals["fat_g"] += fat
-        totals["cost_usd"] += float(cost or 0.0)
+        totals["cost_usd"] += _nonneg(cost)
         details.append(
             {
                 "name": str(facts.get("name") or line.get("raw_text") or ""),
@@ -463,7 +595,7 @@ def nutrition_for_recipe(conn: sqlite3.Connection, recipe_id: str, *, overrides:
                 "protein_g": _round(protein, 1),
                 "carbs_g": _round(carbs, 1),
                 "fat_g": _round(fat, 1),
-                "cost_usd": _round(cost or 0.0, 2),
+                "cost_usd": _round(_nonneg(cost), 2),
             }
         )
     coverage_pct = int(round((matched / total) * 100)) if total else 0
@@ -474,11 +606,11 @@ def nutrition_for_recipe(conn: sqlite3.Connection, recipe_id: str, *, overrides:
     else:
         confidence_label = "low"
     per_recipe = {
-        "calories": _round(totals["calories"], 1),
-        "protein_g": _round(totals["protein_g"], 1),
-        "carbs_g": _round(totals["carbs_g"], 1),
-        "fat_g": _round(totals["fat_g"], 1),
-        "cost_usd": _round(totals["cost_usd"], 2),
+        "calories": _round(_nonneg(totals["calories"]), 1),
+        "protein_g": _round(_nonneg(totals["protein_g"]), 1),
+        "carbs_g": _round(_nonneg(totals["carbs_g"]), 1),
+        "fat_g": _round(_nonneg(totals["fat_g"]), 1),
+        "cost_usd": _round(_nonneg(totals["cost_usd"]), 2),
     }
     per_serving = _scale_totals(totals, 1.0 / servings)
     return {
@@ -555,15 +687,19 @@ def week_nutrition(conn: sqlite3.Connection, week_start: str, week_end: str) -> 
         info = cached[recipe_id]
         base = float(info["servings"] or 1) or 1.0
         try:
-            meal_servings = float(meal.get("servings") or base) or base
+            meal_servings = float(meal.get("servings") or base)
         except (TypeError, ValueError):
             meal_servings = base
-        factor = meal_servings / base
+        if not math.isfinite(meal_servings) or meal_servings <= 0:
+            meal_servings = base
+        factor = meal_servings / base if base > 0 else 1.0
+        if not math.isfinite(factor) or factor <= 0:
+            factor = 1.0
         bucket = day_buckets.get(str(meal.get("day")))
         if bucket is None:
             continue
         for key in ("calories", "protein_g", "carbs_g", "fat_g", "cost_usd"):
-            bucket[key] += float(info[key]) * factor
+            bucket[key] += _nonneg(info.get(key)) * factor
         bucket["meals"] += 1
         bucket["matched_ingredients"] += int(info["matched_ingredients"])
         bucket["total_ingredients"] += int(info["total_ingredients"])
