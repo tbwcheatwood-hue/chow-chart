@@ -43,6 +43,31 @@ VIEW_LABELS = {
 }
 MAX_PAIR_TOKENS = 512
 _TAILSCALE_NET = ipaddress.ip_network("100.64.0.0/10")
+_DOCKER_BRIDGE_NET = ipaddress.ip_network("172.17.0.0/16")
+_VIRTUAL_IFACE_PREFIXES = (
+    "docker",
+    "br-",
+    "veth",
+    "virbr",
+    "podman",
+    "cni",
+    "flannel",
+    "cali",
+    "weave",
+    "vnet",
+    "vmnet",
+    "vboxnet",
+    "dummy",
+    "lxc",
+    "lxd",
+    "kube",
+)
+_PHYSICAL_IFACE_PREFIXES = (
+    "wl",
+    "en",
+    "eth",
+    "em",
+)
 
 _PAIR_LOCK = threading.Lock()
 _PAIR_TOKENS: dict[str, dict] = {}
@@ -114,6 +139,24 @@ def _usable_ip(address: str) -> bool:
     return classify_ip(address) is not None
 
 
+def _is_virtual_interface(name: str) -> bool:
+    lowered = str(name or "").strip().lower()
+    return any(lowered.startswith(prefix) for prefix in _VIRTUAL_IFACE_PREFIXES)
+
+
+def _is_physical_interface(name: str) -> bool:
+    lowered = str(name or "").strip().lower()
+    return any(lowered.startswith(prefix) for prefix in _PHYSICAL_IFACE_PREFIXES)
+
+
+def _is_container_address(address: str) -> bool:
+    """Docker's default bridge is never the right phone address when Wi-Fi exists."""
+    try:
+        return ipaddress.ip_address(str(address or "").strip()) in _DOCKER_BRIDGE_NET
+    except ValueError:
+        return False
+
+
 def _interface_addresses() -> list[tuple[str, str]]:
     """IPv4 addresses per interface on Linux, using SIOCGIFADDR. No packets sent."""
     found: list[tuple[str, str]] = []
@@ -171,21 +214,35 @@ def _hostname_addresses() -> list[str]:
 
 
 def _probe_addresses() -> list[tuple[str, str]]:
-    """Best-effort list of (interface or label, ipv4) without network traffic."""
+    """Best-effort list of (interface or label, ipv4) without network traffic.
+
+    Virtual bridge/container interfaces are skipped; physical interfaces come
+    before route and hostname probes.
+    """
     found: list[tuple[str, str]] = []
     seen: set[str] = set()
+    physical: list[tuple[str, str]] = []
+    other: list[tuple[str, str]] = []
     for name, address in _interface_addresses():
-        if address not in seen:
-            seen.add(address)
-            found.append((name, address))
+        if _is_virtual_interface(name) or address in seen:
+            continue
+        seen.add(address)
+        if _is_physical_interface(name) and not _is_container_address(address):
+            physical.append((name, address))
+        else:
+            other.append((name, address))
+    physical.sort(key=lambda pair: (not pair[0].lower().startswith(("wl", "en", "eth")), pair[0]))
+    found.extend(physical)
     for address in _route_probe_addresses():
         if address not in seen:
             seen.add(address)
-            found.append(("route", address))
+            other.append(("route", address))
     for address in _hostname_addresses():
         if address not in seen:
             seen.add(address)
-            found.append(("hostname", address))
+            other.append(("hostname", address))
+    other.sort(key=lambda pair: (not _is_physical_interface(pair[0]), _is_container_address(pair[1]), pair[0]))
+    found.extend(other)
     return found
 
 
@@ -372,22 +429,35 @@ def detect_addresses(
                 }
             )
 
+    ranks: dict[str, int] = {}
+
+    def mark(url: str, penalty: int) -> None:
+        if penalty < ranks.get(url, 99):
+            ranks[url] = penalty
+
     probes = _probe_addresses() if probe_addresses is None else list(probe_addresses)
     for name, address in probes:
+        if _is_virtual_interface(name):
+            continue
         kind = classify_ip(address)
         if not kind:
             continue
         if name.lower().startswith("tailscale"):
             kind = "tailscale"
-        add(
-            {
-                "url": http_url(address, int(port)),
-                "host": address,
-                "port": int(port),
-                "kind": kind,
-                "label": _kind_label(kind),
-            }
-        )
+        entry = {
+            "url": http_url(address, int(port)),
+            "host": address,
+            "port": int(port),
+            "kind": kind,
+            "label": _kind_label(kind),
+        }
+        add(entry)
+        penalty = 0
+        if kind == "wifi_lan" and not _is_physical_interface(name):
+            penalty = 1
+        if _is_container_address(address):
+            penalty = 10
+        mark(entry["url"], penalty)
 
     tailscale_name = _tailscale_hostname()
     if tailscale_name:
@@ -402,7 +472,12 @@ def detect_addresses(
         )
 
     priority = {"custom": 0, "wifi_lan": 1, "tailscale": 2}
-    entries.sort(key=lambda entry: priority.get(entry["kind"], 9))
+    def _sort_key(entry: dict):
+        container = _is_container_address(entry["host"]) or ranks.get(entry["url"], 0) >= 10
+        penalty = 10 if container else ranks.get(entry["url"], 0)
+        return (priority.get(entry["kind"], 9) + penalty, penalty, entry["url"])
+
+    entries.sort(key=_sort_key)
     return entries
 
 

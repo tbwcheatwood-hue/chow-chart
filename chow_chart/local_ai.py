@@ -11,8 +11,10 @@ from __future__ import annotations
 import ast
 import ipaddress
 import json
+import math
 import os
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -24,6 +26,10 @@ DEFAULT_LMSTUDIO_URL = "http://127.0.0.1:1234/v1"
 DEFAULT_OLLAMA_URL = "http://127.0.0.1:11434"
 STATUS_TIMEOUT = 1.5
 CHAT_TIMEOUT = 20.0
+MAX_AI_RESPONSE_BYTES = 4 * 1024 * 1024
+MAX_QUANTITY = 1_000_000.0
+MAX_RECIPE_LINES = 100
+MAX_RECIPE_STEPS = 100
 
 __all__ = [
     "DEFAULT_LMSTUDIO_URL",
@@ -69,12 +75,12 @@ def validate_local_url(url: str) -> str:
         ) from exc
     if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped is not None:
         ip = ip.ipv4_mapped
-    if ip.is_unspecified or ip.is_multicast or ip.is_reserved:
+    if ip.is_unspecified or ip.is_multicast or ip.is_reserved or ip.is_link_local:
         raise HearthError(
             "bad_request",
             "Only a localhost or local-network AI address is allowed.",
         )
-    if not (ip.is_loopback or ip.is_private or ip.is_link_local):
+    if not (ip.is_loopback or ip.is_private):
         raise HearthError(
             "bad_request",
             "Only a localhost or local-network AI address is allowed.",
@@ -142,16 +148,26 @@ def _default_model(backend: str) -> str:
 
 # --- HTTP -------------------------------------------------------------------
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Refuse redirects: a local endpoint must never send the app to another host."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D401
+        return None
+
+
 def _default_transport(method: str, url: str, body: bytes | None, headers: dict, timeout: float):
-    """Return ``(status, raw_bytes)``. No proxy, so localhost stays local."""
+    """Return ``(status, raw_bytes)``. No proxy and no redirects, so localhost stays local."""
     request = urllib.request.Request(url, data=body, headers=headers or {}, method=method)
-    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect())
     try:
         with opener.open(request, timeout=timeout) as response:
-            return response.status, response.read()
+            raw = response.read(MAX_AI_RESPONSE_BYTES + 1)
+            if len(raw) > MAX_AI_RESPONSE_BYTES:
+                raise _Unavailable("The local AI server returned too much data.")
+            return response.status, raw
     except urllib.error.HTTPError as exc:
         try:
-            raw = exc.read()
+            raw = exc.read(MAX_AI_RESPONSE_BYTES)
         except Exception:  # noqa: BLE001 — a broken error body is still an error status
             raw = b""
         return exc.code, raw
@@ -328,6 +344,7 @@ def ai_status(url: str | None = None, *, backend: str | None = None, model: str 
     chosen_urls = _status_urls(url, backend)
     explicit_model = model or os.environ.get("CHOW_AI_MODEL")
     last_error = "No local AI server answered."
+    deadline = time.monotonic() + max(0.05, float(timeout))
     for candidate_url in chosen_urls:
         try:
             validate_local_url(candidate_url)
@@ -335,8 +352,12 @@ def ai_status(url: str | None = None, *, backend: str | None = None, model: str 
             last_error = exc.message
             continue
         for candidate in _candidate_backends(candidate_url, backend):
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                last_error = last_error if last_error != "No local AI server answered." else "The local AI server did not answer in time."
+                break
             try:
-                models = _discover_models(candidate_url, candidate, float(timeout), transport)
+                models = _discover_models(candidate_url, candidate, min(float(timeout), remaining), transport)
             except _Unavailable as exc:
                 last_error = str(exc)
                 continue
@@ -593,8 +614,11 @@ def _as_int(value, default: int, minimum: int, maximum: int) -> int:
         match = re.search(r"\d+", value)
         value = match.group(0) if match else None
     try:
-        number = int(round(float(value)))
-    except (TypeError, ValueError):
+        number = float(value)
+        if not math.isfinite(number):
+            return default
+        number = int(round(number))
+    except (TypeError, ValueError, OverflowError):
         return default
     return max(minimum, min(maximum, number))
 
@@ -613,9 +637,20 @@ def _as_quantity(value) -> float | None:
     if not isinstance(value, (int, float)):
         return None
     number = float(value)
-    if number != number or number in (float("inf"), float("-inf")):
+    if not math.isfinite(number):
+        return None
+    if number > MAX_QUANTITY:
         return None
     return tidy(max(number, 0.0))
+
+
+def _as_seconds(value) -> int | None:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    number = float(value)
+    if not math.isfinite(number) or number <= 0:
+        return None
+    return min(int(number), 48 * 60 * 60)
 
 
 def normalize_generated_recipe(raw) -> dict:
@@ -627,9 +662,9 @@ def normalize_generated_recipe(raw) -> dict:
     if not isinstance(raw, dict):
         raise HearthError("bad_ai", "The local model did not return a recipe object.")
     title = raw.get("title") or raw.get("name")
-    title = title.strip() if isinstance(title, str) and title.strip() else "Pantry remix"
+    title = title.strip()[:200] if isinstance(title, str) and title.strip() else "Pantry remix"
     summary = raw.get("summary") or raw.get("description") or ""
-    summary = summary.strip() if isinstance(summary, str) and summary.strip() else "A recipe made from what is on hand."
+    summary = summary.strip()[:2000] if isinstance(summary, str) and summary.strip() else "A recipe made from what is on hand."
     servings = _as_int(raw.get("servings"), 2, 1, 99)
     minutes = _as_int(raw.get("minutes") if raw.get("minutes") is not None else raw.get("total_minutes"), 25, 0, 1440)
 
@@ -641,7 +676,7 @@ def normalize_generated_recipe(raw) -> dict:
     if not isinstance(lines_in, list):
         lines_in = []
     lines = []
-    for item in lines_in:
+    for item in lines_in[:MAX_RECIPE_LINES]:
         if isinstance(item, str):
             item = {"name": item}
         if not isinstance(item, dict):
@@ -649,7 +684,7 @@ def normalize_generated_recipe(raw) -> dict:
         name = item.get("name") or item.get("ingredient") or item.get("raw") or item.get("raw_text")
         if not isinstance(name, str) or not name.strip():
             continue
-        name = " ".join(name.split())
+        name = " ".join(name.split())[:200]
         quantity = _as_quantity(item.get("quantity"))
         raw_unit = item.get("unit")
         unit = None
@@ -668,6 +703,8 @@ def normalize_generated_recipe(raw) -> dict:
             if quantity is not None:
                 amount = f"{tidy(quantity):g} " if float(tidy(quantity)).is_integer() else f"{tidy(quantity)} "
             raw_text = f"{amount}{unit + ' ' if unit and unit != 'each' else ''}{name}".strip()
+        else:
+            raw_text = raw_text.strip()[:500]
         lines.append(
             {
                 "name": name,
@@ -687,21 +724,17 @@ def normalize_generated_recipe(raw) -> dict:
     if not isinstance(steps_in, list):
         steps_in = []
     steps = []
-    for item in steps_in:
+    for item in steps_in[:MAX_RECIPE_STEPS]:
         if isinstance(item, str):
             text, seconds = item.strip(), None
         elif isinstance(item, dict):
             text = item.get("text") or item.get("instruction") or item.get("step") or ""
             text = text.strip() if isinstance(text, str) else ""
-            seconds = item.get("seconds")
-            if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds <= 0:
-                seconds = None
-            else:
-                seconds = int(seconds)
+            seconds = _as_seconds(item.get("seconds"))
         else:
             continue
         if text:
-            steps.append({"text": text, "seconds": seconds})
+            steps.append({"text": text[:2000], "seconds": seconds})
     if not steps:
         steps = [{"text": "Cook it the way you already do.", "seconds": None}]
     return {
