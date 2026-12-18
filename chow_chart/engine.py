@@ -591,6 +591,7 @@ def classify_recipe(world: dict, recipe: dict, exclusions: set[str]) -> dict:
     flagged = []
     missing = []
     labels = []
+    uses = []
     state = "can_cook_now"
     pool = LotPool(world["lots"])
     use_first = {
@@ -646,6 +647,8 @@ def classify_recipe(world: dict, recipe: dict, exclusions: set[str]) -> dict:
             missing.append(ingredient["name"])
         if ingredient["id"] in use_first and status == "ok":
             flagged.append(ingredient["name"])
+        if ingredient["id"] not in uses:
+            uses.append(ingredient["id"])
         labels.append(
             {
                 "name": ingredient["name"],
@@ -664,26 +667,67 @@ def classify_recipe(world: dict, recipe: dict, exclusions: set[str]) -> dict:
             reason = f"Uses the {join_and(flagged)} you flagged and needs nothing from the store."
         else:
             reason = "Needs nothing from the store."
-    return {"state": state, "flagged": flagged, "missing": missing, "lines": labels, "reason": reason}
+    return {
+        "state": state,
+        "flagged": flagged,
+        "missing": missing,
+        "lines": labels,
+        "reason": reason,
+        "uses": uses,
+    }
+
+
+def _shared_ids(classified: list[dict]) -> dict[str, int]:
+    """How many cookable recipes use each required ingredient."""
+    counts: dict[str, int] = {}
+    for info in classified:
+        if info["state"] != "can_cook_now":
+            continue
+        for ingredient_id in info.get("uses") or []:
+            counts[ingredient_id] = counts.get(ingredient_id, 0) + 1
+    return counts
 
 
 def rank_today(world: dict, exclusions: set[str], planned_recipe_ids: set[str]) -> dict:
-    """Pick one dinner with rules a person can read. Never a hidden score."""
+    """Pick one dinner with rules a person can read. Never a hidden score.
+
+    A lot date is only a date. Ranking talks about ingredients flagged to use
+    first, never about a package being safe or unsafe.
+    """
+    names = {item["id"]: item["name"] for item in world["ingredients"]}
     classified = []
     for recipe in world["recipes"]:
         info = classify_recipe(world, recipe, exclusions)
         info["recipe"] = recipe
         info["planned"] = recipe["id"] in planned_recipe_ids
         classified.append(info)
+    counts = _shared_ids(classified)
+    for info in classified:
+        shared = [ingredient_id for ingredient_id in info.get("uses") or [] if counts.get(ingredient_id, 0) > 1]
+        info["shared"] = [names.get(ingredient_id, ingredient_id) for ingredient_id in shared]
     can = [c for c in classified if c["state"] == "can_cook_now" and not c["planned"]]
-    can.sort(key=lambda c: (-len(c["flagged"]), c["recipe"]["minutes"], c["recipe"]["title"]))
+    can.sort(
+        key=lambda c: (
+            -len(c["flagged"]),
+            -len(c["shared"]),
+            c["recipe"]["minutes"],
+            c["recipe"]["title"],
+        )
+    )
     hero = can[0] if can else None
     rule = (
-        "Cookable from known amounts, then more flagged ingredients, then shorter time. "
+        "Cookable from known amounts, then more ingredients flagged to use first, "
+        "then more ingredients shared by other cookable recipes, then shorter time, then title. "
         "Your exclusions hide a recipe. A package date is not a safety verdict, and neither is a substitution."
     )
     recommendation = None
     if hero:
+        reason = hero["reason"]
+        if not hero["flagged"] and hero["shared"]:
+            reason = (
+                f"Uses the {join_and(hero['shared'])} shared with another cookable recipe, "
+                "and needs nothing from the store."
+            )
         recommendation = {
             "recipe_id": hero["recipe"]["id"],
             "title": hero["recipe"]["title"],
@@ -691,7 +735,7 @@ def rank_today(world: dict, exclusions: set[str], planned_recipe_ids: set[str]) 
             "minutes": hero["recipe"]["minutes"],
             "servings": hero["recipe"]["servings"],
             "summary": hero["recipe"]["summary"],
-            "reason": hero["reason"],
+            "reason": reason,
             "photo": hero["recipe"].get("photo"),
             "photo_credit": hero["recipe"].get("photo_credit"),
             "photo_alt": hero["recipe"].get("photo_alt"),
