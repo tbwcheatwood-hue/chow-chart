@@ -1,0 +1,42 @@
+import { $, esc } from "./api.js";
+import { ctx } from "./store.js";
+
+export function renderShop() {
+  const shop = ctx.state.shop;
+  const root = $("#shop-list");
+  if (shop.empty) {
+    root.innerHTML = `<p class="empty">No gaps in this week's plan, and no notes of your own.</p>`;
+    return;
+  }
+  const unresolved = (shop.unresolved || []).map((item) => `<li><strong>${esc(item.title)}</strong> — ${esc(item.summary)}</li>`).join("");
+  const aisles = shop.aisles.map((aisle) => `
+    <section class="shop-aisle">
+      <h2>${esc(aisle.name)}</h2>
+      ${aisle.items.map((item) => `
+        <article class="shop-item">
+          <input type="checkbox" data-check-item="${esc(item.id)}" ${item.checked ? "checked" : ""} aria-label="Check off ${esc(item.label)}">
+          <div>
+            <p class="origin">${item.manual ? "Added by you" : "Suggested by the plan"}</p>
+            <h3>${esc(item.label)}${item.amount_label && item.origin === "suggestion" ? ` · ${esc(item.amount_label)}` : ""}</h3>
+            ${item.on_hand_note ? `<p class="note">${esc(item.on_hand_note)}</p>` : ""}
+            ${item.manual && item.amount_label ? `<p>${esc(item.amount_label)}</p>` : ""}
+            ${item.estimate ? `<p class="note">Part of the amount on hand is an estimate.</p>` : ""}
+            ${item.causes && item.causes.length ? `
+              <details class="causes">
+                <summary>Which meals</summary>
+                <ul>${item.causes.map((cause) => `<li>${esc(cause.title)} · ${esc(cause.day)} · ${esc(cause.short_label)}</li>`).join("")}</ul>
+              </details>` : ""}
+            <label class="note">Package you might buy
+              <input data-package="${esc(item.id)}" value="${esc(item.package_note || "")}" placeholder="200 g bag">
+            </label>
+            ${item.ingredient_id ? `
+              <form class="receive" data-receive="${esc(item.id)}" data-ingredient="${esc(item.ingredient_id)}" data-unit="${esc(item.unit || "each")}">
+                <label>Received <input name="quantity" inputmode="decimal" value="${item.amount_needed || ""}" required></label>
+                <span>${esc(item.unit || "")}</span>
+                <button type="submit">Put groceries away</button>
+              </form>` : ""}
+          </div>
+        </article>`).join("")}
+    </section>`).join("");
+  root.innerHTML = `${unresolved ? `<section><h2>Not on the list</h2><ul>${unresolved}</ul><p class="note">These are unknown amounts, unmatched words, or units that do not convert. They are not guessed into a purchase.</p></section>` : ""}${aisles}`;
+}
