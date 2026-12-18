@@ -2,6 +2,14 @@
 # User-level launcher, application menu entry, and Desktop shortcut.
 # Does not install system packages.
 set -eu
+USER_SERVICE=0
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --user-service) USER_SERVICE=1 ;;
+    *) echo "Unknown option: $1" >&2; exit 2 ;;
+  esac
+  shift
+done
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BIN="${HOME}/.local/bin"
 APPS="${HOME}/.local/share/applications"
@@ -48,6 +56,15 @@ rm -f "$BIN/hearthweek" "$APPS/hearthweek.desktop" "$DESKTOP/hearthweek.desktop"
 
 if command -v update-desktop-database >/dev/null 2>&1; then
   update-desktop-database "$APPS" >/dev/null 2>&1 || true
+fi
+
+if [ "$USER_SERVICE" -eq 1 ]; then
+  UNIT_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
+  mkdir -p "$UNIT_DIR"
+  cp "$ROOT/packaging/chow-chart.service" "$UNIT_DIR/chow-chart.service"
+  systemctl --user daemon-reload
+  systemctl --user enable --now chow-chart.service
+  echo "User service: $UNIT_DIR/chow-chart.service"
 fi
 
 echo "Launcher: $BIN/chow-chart"

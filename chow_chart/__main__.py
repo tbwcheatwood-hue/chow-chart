@@ -7,6 +7,7 @@ import os
 import webbrowser
 from pathlib import Path
 
+from .lan import http_url, is_loopback, print_qr
 from .server import make_server
 
 
@@ -37,16 +38,21 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--home", type=Path, default=None, help="Profile directory. Defaults to ~/.local/share/chow-chart")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=default_port())
+    parser.add_argument("--pin", default=None, help="Require this PIN on /api/ requests. Pages stay open so a phone can pair.")
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--restore", type=Path, default=None, help="Replace the profile database with this backup, then serve.")
     args = parser.parse_args(argv)
     home = args.home or default_home()
     server = open_server(home, args.host, args.port)
+    if args.pin:
+        server.RequestHandlerClass.pin = args.pin
     if args.restore:
         server.hearth.restore_bytes(args.restore.read_bytes())
     bound = server.server_address[1]
-    url = f"http://{args.host}:{bound}/"
+    url = http_url(args.host, bound)
     print(f"C.H.O.W. Chart is at {url}")
+    if not is_loopback(args.host):
+        print_qr(url)
     if bound != args.port:
         print(f"Port {args.port} was busy. Using {bound}.")
     print(f"Profile: {home}")

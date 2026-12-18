@@ -362,11 +362,51 @@ $("#restore").addEventListener("change", async (event) => {
 
 window.addEventListener("resize", drawLinks);
 
+async function refreshLan() {
+  const meta = document.querySelector('meta[name="chow-lan"]');
+  const wanted = (meta && meta.content === "1") || Boolean(ctx.state && ctx.state.lan);
+  const pair = $("#lan-pair-panel");
+  const phone = $("#lan-panel");
+  if (!pair || !phone || !wanted) return;
+  try {
+    const info = await api("/api/lan");
+    pair.hidden = true;
+    if (info.enabled) {
+      phone.hidden = false;
+      $("#lan-url").textContent = info.url;
+      const img = $("#lan-qr");
+      img.src = "/api/lan/qr";
+      img.hidden = false;
+    }
+  } catch (error) {
+    if (error && error.code === "auth") pair.hidden = false;
+  }
+}
+
+$("#lan-pair").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  try {
+    await api("/api/auth", { pin: $("#lan-pin").value });
+    $("#lan-pair-note").textContent = "Paired.";
+    const data = await api("/api/state");
+    ctx.state = data;
+    const today = ctx.state.week.days.findIndex((day) => day.is_today);
+    ctx.dayIndex = today >= 0 ? today : 0;
+    render();
+    refreshLan();
+  } catch (error) {
+    $("#lan-pair-note").textContent = error.message || "That PIN does not match.";
+  }
+});
+
+refreshLan();
+
 api("/api/state").then((data) => {
   ctx.state = data;
   const today = ctx.state.week.days.findIndex((day) => day.is_today);
   ctx.dayIndex = today >= 0 ? today : 0;
   render();
+  refreshLan();
 }).catch((error) => {
   $("#view-today").innerHTML = `<p class="empty">${esc(error.message || "C.H.O.W. Chart could not read the kitchen.")}</p>`;
 });
