@@ -1,0 +1,65 @@
+"""Launch C.H.O.W. Chart and, when a display is available, a browser."""
+
+from __future__ import annotations
+
+import argparse
+import os
+import webbrowser
+from pathlib import Path
+
+from .server import make_server
+
+
+def default_home() -> Path:
+    override = os.environ.get("CHOW_HOME") or os.environ.get("HEARTHWEEK_HOME")
+    if override:
+        return Path(override)
+    return Path.home() / ".local" / "share" / "chow-chart"
+
+
+def default_port() -> int:
+    raw = os.environ.get("CHOW_PORT") or os.environ.get("HEARTHWEEK_PORT") or "8766"
+    return int(raw)
+
+
+def open_server(home: Path, host: str, port: int):
+    last = None
+    for candidate in range(port, port + 20):
+        try:
+            return make_server(home, host, candidate)
+        except OSError as exc:
+            last = exc
+    raise last
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(description="C.H.O.W. Chart — Cooking Healthy Options Weekly.")
+    parser.add_argument("--home", type=Path, default=None, help="Profile directory. Defaults to ~/.local/share/chow-chart")
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=default_port())
+    parser.add_argument("--no-browser", action="store_true")
+    parser.add_argument("--restore", type=Path, default=None, help="Replace the profile database with this backup, then serve.")
+    args = parser.parse_args(argv)
+    home = args.home or default_home()
+    server = open_server(home, args.host, args.port)
+    if args.restore:
+        server.hearth.restore_bytes(args.restore.read_bytes())
+    bound = server.server_address[1]
+    url = f"http://{args.host}:{bound}/"
+    print(f"C.H.O.W. Chart is at {url}")
+    if bound != args.port:
+        print(f"Port {args.port} was busy. Using {bound}.")
+    print(f"Profile: {home}")
+    if not args.no_browser and os.environ.get("DISPLAY"):
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopped.")
+    finally:
+        server.server_close()
+        server.hearth.close()
+
+
+if __name__ == "__main__":
+    main()

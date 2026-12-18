@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C.H.O.W. Chart</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="brand">
+      <p class="kicker">Cooking Healthy Options Weekly</p>
+      <p class="brand-line">C.H.O.W. Chart</p>
+    </div>
+    <div class="mast-actions no-print">
+      <button type="button" id="print-week">Print week</button>
+      <button type="button" id="print-shop">Print list</button>
+      <a class="button" href="/api/export" download="chow-chart-export.json">Export</a>
+      <a class="button" href="/api/backup">Backup</a>
+      <label class="button file-button">Restore<input id="restore" type="file" accept=".sqlite,.db,application/octet-stream"></label>
+    </div>
+  </header>
+  <div id="sample-banner" class="sample no-print" hidden></div>
+  <nav class="tabs no-print" aria-label="Sections">
+    <button type="button" data-view="today" aria-current="page">Today</button>
+    <button type="button" data-view="pantry">Pantry</button>
+    <button type="button" data-view="week">Week</button>
+    <button type="button" data-view="recipes">Recipes</button>
+    <button type="button" data-view="shop">Shop</button>
+  </nav>
+  <main id="main">
+    <section id="view-today" data-screen="today"></section>
+    <section id="view-pantry" data-screen="pantry" hidden>
+      <header class="section-head">
+        <p class="kicker">The larder</p>
+        <h1>What is actually here</h1>
+      </header>
+      <figure class="mast-photo" id="pantry-photo"></figure>
+      <form id="quick-add" class="quick no-print">
+        <label for="quick-line">Add one ingredient</label>
+        <input id="quick-line" name="line" autocomplete="off" placeholder="spinach 100 g fridge" required>
+        <button type="submit">Add</button>
+      </form>
+      <p id="quick-note" class="note" role="status"></p>
+      <label class="search">Search the pantry
+        <input id="pantry-search" type="search" placeholder="spinach, freezer, unknown">
+      </label>
+      <div id="pantry-groups"></div>
+    </section>
+    <section id="view-week" data-screen="week" hidden>
+      <header class="section-head week-head">
+        <div>
+          <p class="kicker">The week</p>
+          <h1 id="week-title">This week</h1>
+        </div>
+        <div class="week-nav no-print">
+          <button type="button" id="week-prev">Previous week</button>
+          <button type="button" id="week-next">Next week</button>
+        </div>
+      </header>
+      <div class="week-layout">
+        <div>
+          <div id="day-pager" class="day-pager no-print"></div>
+          <div id="week-board" class="week-board">
+            <div id="days" class="days"></div>
+            <svg id="links" aria-hidden="true"></svg>
+          </div>
+        </div>
+        <aside id="drawer" class="drawer" aria-live="polite">
+          <p class="kicker">What changed?</p>
+          <h2 id="drawer-headline" tabindex="-1">Move a meal to see what it changes.</h2>
+          <div id="drawer-body"></div>
+        </aside>
+      </div>
+    </section>
+    <section id="view-recipes" data-screen="recipes" hidden>
+      <header class="section-head">
+        <p class="kicker">The library</p>
+        <h1>Recipes with a source</h1>
+      </header>
+      <label class="search">Search recipes
+        <input id="recipe-search" type="search" placeholder="chickpea, soup, egg">
+      </label>
+      <div id="recipe-list"></div>
+      <article id="recipe-detail" hidden></article>
+    </section>
+    <section id="view-shop" data-screen="shop" hidden>
+      <header class="section-head">
+        <p class="kicker">The list</p>
+        <h1>Only what the week is short</h1>
+      </header>
+      <form id="manual-add" class="quick no-print">
+        <label for="manual-label">Add a note of your own</label>
+        <input id="manual-label" name="label" placeholder="oat milk" required>
+        <button type="submit">Add to list</button>
+      </form>
+      <div id="shop-list"></div>
+    </section>
+    <section id="view-cook" data-screen="cook" hidden></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
