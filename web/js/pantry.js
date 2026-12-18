@@ -24,7 +24,7 @@ export function renderPantry() {
         </div>
         <form class="lot-edit" data-lot="${esc(lot.id)}">
           <label>Quantity
-            <input name="quantity" inputmode="decimal" value="${lot.quantity ?? ""}" ${lot.certainty === "unknown" ? "disabled" : ""}>
+            <input name="quantity" inputmode="decimal" value="${esc(lot.quantity ?? "")}" ${lot.certainty === "unknown" ? "disabled" : ""}>
           </label>
           <label>Unit
             <input name="unit" value="${esc(lot.unit)}">

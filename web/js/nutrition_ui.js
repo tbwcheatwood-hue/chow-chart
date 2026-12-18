@@ -93,6 +93,14 @@ export function renderWeekNutritionBar(container, weekNutrition) {
   return host;
 }
 
+async function responseError(response, fallback) {
+  try {
+    const data = await response.json();
+    if (data && data.error && data.error.message) return data.error.message;
+  } catch (error) { /* non-JSON error */ }
+  return fallback;
+}
+
 async function savePriceOverride(apiBase, payload, onSave, onDelete) {
   if (payload.remove) {
     if (typeof onDelete === "function") return onDelete(payload);
@@ -102,7 +110,7 @@ async function savePriceOverride(apiBase, payload, onSave, onDelete) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ remove: true, ingredient: payload.ingredient }),
     });
-    if (!response.ok) throw new Error("Could not remove the price.");
+    if (!response.ok) throw new Error(await responseError(response, "Could not remove the price."));
     return response.json();
   }
   if (typeof onSave === "function") return onSave(payload);
@@ -111,7 +119,7 @@ async function savePriceOverride(apiBase, payload, onSave, onDelete) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(payload),
   });
-  if (!response.ok) throw new Error("Could not save the price.");
+  if (!response.ok) throw new Error(await responseError(response, "Could not save the price."));
   return response.json();
 }
 
@@ -194,6 +202,7 @@ export function renderPriceOverrides(container, overrides, onSave, options = {})
       status.textContent = "Enter an ingredient and a price above zero.";
       return;
     }
+    submit.disabled = true;
     try {
       const payload = { ingredient, usd_per_unit: price, unit };
       const saved = await savePriceOverride(apiBase, payload, onSave, onDelete);
@@ -203,6 +212,8 @@ export function renderPriceOverrides(container, overrides, onSave, options = {})
       priceInput.value = "";
     } catch (error) {
       status.textContent = error && error.message ? error.message : "Could not save the price.";
+    } finally {
+      submit.disabled = false;
     }
   });
 

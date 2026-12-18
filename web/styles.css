@@ -54,7 +54,8 @@
 }
 
 * { box-sizing: border-box; }
-html { font-size: 100%; scroll-behavior: smooth; }
+html { font-size: 100%; scroll-behavior: smooth; background: #f6efe4; }
+html[data-theme="dark"] { background: #15130f; }
 body {
   margin: 0;
   background:
@@ -993,6 +994,26 @@ details.causes summary { cursor: pointer; color: var(--olive-deep); font-weight:
   color: var(--ink);
   border-color: var(--line);
 }
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, [data-theme="dark"] h4,
+[data-theme="dark"] .recipe h3, [data-theme="dark"] .meal h4, [data-theme="dark"] .week-rail-card h2 {
+  color: var(--ink);
+}
+[data-theme="dark"] .topbar { background: var(--paper); }
+[data-theme="dark"] .recipe-search-card input,
+[data-theme="dark"] .sample button,
+[data-theme="dark"] button:hover,
+[data-theme="dark"] .button:hover,
+[data-theme="dark"] .recipe:hover {
+  background: #1a1713;
+  color: var(--ink);
+  border-color: var(--line);
+}
+[data-theme="dark"] .status-ok { background: var(--olive-soft); color: #d6e8b8; }
+[data-theme="dark"] .status-short { background: var(--burgundy-soft); color: #f3c4c4; }
+[data-theme="dark"] .status-plan { background: var(--lavender-soft); color: var(--lavender-ink); }
+[data-theme="dark"] .credit, [data-theme="dark"] .note, [data-theme="dark"] .meta,
+[data-theme="dark"] .reason, [data-theme="dark"] .lede { color: var(--muted); }
+[data-theme="dark"] .recipe-art { filter: saturate(0.85) brightness(0.88); }
 
 /* New feature panels */
 .shop-tools { margin: 1rem 0; display: grid; gap: 0.8rem; }

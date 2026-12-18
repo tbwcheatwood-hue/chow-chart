@@ -23,6 +23,19 @@ const VIEW_PILLS = [
 
 const STYLE_ID = "phone-qr-style";
 
+/* Only the server's minimal QR SVG is inserted as markup. Reject anything
+   with active content or external references. */
+export function isSafeQrSvg(svg) {
+  if (typeof svg !== "string") return false;
+  const text = svg.trim();
+  if (!/^<svg[\s>]/i.test(text)) return false;
+  if (/<\s*(script|foreignObject|iframe|object|embed|link|style|image|use|animate|set)\b/i.test(text)) return false;
+  if (/\son[a-z]+\s*=/i.test(text)) return false;
+  if (/(?:href|xlink:href)\s*=\s*["']\s*(?:javascript:|data:|https?:|\/\/)/i.test(text)) return false;
+  if (/javascript:/i.test(text)) return false;
+  return true;
+}
+
 export function getInitialViewFromUrl(locationObj) {
   const loc = locationObj || (typeof window !== "undefined" ? window.location : null);
   if (!loc) return null;
@@ -72,7 +85,8 @@ function ensureStyle() {
 .phone-qr-close { width: 2.25rem; height: 2.25rem; padding: 0; border-radius: 999px; font-size: 1.2rem; line-height: 1; }
 .phone-qr-pills, .phone-qr-networks { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.45rem 0; }
 .phone-qr-pill { border-radius: 999px; padding: 0.3rem 0.7rem; font-size: 0.85rem; min-height: 2rem; }
-.phone-qr-pill[aria-pressed="true"] { background: var(--olive, #4c5a34); border-color: var(--olive, #4c5a34); color: #fff; }
+.phone-qr-pill[aria-pressed="true"] { background: #4c5a34; border-color: #4c5a34; color: #ffffff; }
+.phone-qr-popover button:focus-visible { outline: 3px solid #e8b54a; outline-offset: 2px; }
 .phone-qr-popover button { background: var(--paper, #fffaf2); border: 1px solid var(--line, #e7dac8); color: var(--ink, #2b2520); border-radius: 10px; padding: 0.4rem 0.75rem; font: inherit; cursor: pointer; }
 .phone-qr-popover button:disabled { opacity: 0.55; cursor: default; }
 .phone-qr-frame { background: #ffffff !important; padding: 12px; border-radius: 12px; display: grid; place-items: center; margin: 0.6rem auto; width: fit-content; max-width: 100%; }
@@ -336,7 +350,7 @@ export function openPhoneQr(trigger) {
       svgEl.innerHTML = `<p class="phone-qr-fallback">No reachable network address was found.</p>`;
     } else {
       const svg = typeof data.svg === "string" ? data.svg.trim() : "";
-      if (svg.startsWith("<svg")) {
+      if (isSafeQrSvg(svg)) {
         svgEl.innerHTML = svg;
       } else {
         svgEl.innerHTML = `<p class="phone-qr-fallback">The QR code could not be drawn.</p>`;
@@ -451,6 +465,7 @@ export function openPhoneQr(trigger) {
     overlay,
     state,
     cleanup() {
+      state.requestId += 1;
       document.removeEventListener("keydown", onKeyDown);
       clearCountdown();
       if (state.copyTimer) clearTimeout(state.copyTimer);
@@ -478,6 +493,8 @@ export function mountMealPlanQr(container) {
   ensureStyle();
   const host = typeof container === "string" ? document.querySelector(container) : container;
   if (!host) return null;
+  const existing = host.querySelector(".phone-qr-trigger");
+  if (existing) return existing;
   const button = document.createElement("button");
   button.type = "button";
   button.className = "phone-qr-trigger no-print";

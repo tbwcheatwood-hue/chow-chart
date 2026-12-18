@@ -90,7 +90,8 @@ export async function renderSubstitutionButtons(container, recipeId, missingIngr
         }
         result.replaceChildren();
         const list = make("ul", "ai-swap-list");
-        for (const swap of data.substitutions || []) {
+        const swaps = Array.isArray(data.substitutions) ? data.substitutions : [];
+        for (const swap of swaps) {
           const item = make("li", "ai-swap");
           item.appendChild(make("strong", "", swap.ingredient || "Swap"));
           if (swap.ratio) item.appendChild(make("span", "ai-ratio", ` · ${swap.ratio}`));
