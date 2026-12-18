@@ -23,6 +23,7 @@ import os
 import re
 import sqlite3
 import sys
+import tempfile
 import threading
 import time
 import urllib.parse
@@ -45,6 +46,10 @@ POLL_INTERVAL = 1.0
 POLL_TIMEOUT = 300.0
 HEALTH_TIMEOUT = 1.5
 FETCH_TIMEOUT = 10.0
+MAX_JSON_BYTES = 4 * 1024 * 1024
+MAX_IMAGE_BYTES = 20 * 1024 * 1024
+READ_CHUNK = 64 * 1024
+FETCH_ATTEMPTS = 2
 
 _REJECT_WORDS = (
     "logo",
@@ -85,29 +90,118 @@ def _slugify(value: str) -> str:
 # HTTP helpers (injectable opener for tests)
 # ---------------------------------------------------------------------------
 
-def _read_response(response) -> bytes:
+def _response_status(response) -> int | None:
+    status = getattr(response, "status", None)
+    if isinstance(status, int):
+        return status
+    getcode = getattr(response, "getcode", None)
+    if callable(getcode):
+        try:
+            code = getcode()
+        except Exception:  # noqa: BLE001 - a fake response may not expose a code
+            return None
+        return code if isinstance(code, int) else None
+    return None
+
+
+def _read_limited(response, max_bytes: int | None) -> bytes:
+    if max_bytes is None:
+        return response.read()
+    headers = getattr(response, "headers", None)
+    declared = None
+    if headers is not None:
+        try:
+            raw_length = headers.get("Content-Length")
+            if raw_length is not None:
+                declared = int(raw_length)
+        except (TypeError, ValueError, AttributeError):
+            declared = None
+    if declared is not None and declared > max_bytes:
+        raise HearthError("media_too_large", "The remote response was larger than the allowed limit.")
+    chunks: list[bytes] = []
+    total = 0
+    try:
+        while True:
+            chunk = response.read(READ_CHUNK)
+            if not chunk:
+                break
+            if not isinstance(chunk, (bytes, bytearray)):
+                chunk = bytes(chunk)
+            total += len(chunk)
+            if total > max_bytes:
+                raise HearthError("media_too_large", "The remote response was larger than the allowed limit.")
+            chunks.append(bytes(chunk))
+        return b"".join(chunks)
+    except TypeError:
+        data = response.read()
+        if not isinstance(data, (bytes, bytearray)):
+            data = bytes(data)
+        if len(data) > max_bytes:
+            raise HearthError("media_too_large", "The remote response was larger than the allowed limit.")
+        return bytes(data)
+
+
+def _read_response(response, max_bytes: int | None = None) -> bytes:
+    def _consume(ctx):
+        status = _response_status(ctx)
+        if status is not None and not (200 <= status < 300):
+            raise HearthError("media_http", f"The remote server returned HTTP {status}.")
+        return _read_limited(ctx, max_bytes)
+
     if hasattr(response, "__enter__"):
         with response as ctx:
-            return ctx.read()
-    return response.read()
+            return _consume(ctx)
+    return _consume(response)
 
 
 def _default_opener(request, timeout):
     return urllib.request.urlopen(request, timeout=timeout)
 
 
-def http_get(url: str, *, timeout: float = FETCH_TIMEOUT, opener=None, headers: dict | None = None) -> bytes:
+def http_get(
+    url: str,
+    *,
+    timeout: float = FETCH_TIMEOUT,
+    opener=None,
+    headers: dict | None = None,
+    max_bytes: int | None = MAX_IMAGE_BYTES,
+) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     response = (opener or _default_opener)(request, timeout)
-    return _read_response(response)
+    return _read_response(response, max_bytes=max_bytes)
 
 
-def http_get_json(url: str, *, timeout: float = FETCH_TIMEOUT, opener=None) -> dict:
-    raw = http_get(url, timeout=timeout, opener=opener, headers={"Accept": "application/json"})
-    return json.loads(raw.decode("utf-8"))
+def _parse_json_bytes(raw: bytes) -> dict:
+    if not raw:
+        return {}
+    try:
+        parsed = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise HearthError("media_bad_response", "The remote server returned invalid JSON.") from exc
+    if not isinstance(parsed, (dict, list)):
+        raise HearthError("media_bad_response", "The remote server returned an unexpected JSON value.")
+    return parsed
 
 
-def http_post_json(url: str, payload: dict, *, timeout: float = FETCH_TIMEOUT, opener=None) -> dict:
+def http_get_json(url: str, *, timeout: float = FETCH_TIMEOUT, opener=None, max_bytes: int = MAX_JSON_BYTES) -> dict:
+    raw = http_get(
+        url,
+        timeout=timeout,
+        opener=opener,
+        headers={"Accept": "application/json"},
+        max_bytes=max_bytes,
+    )
+    return _parse_json_bytes(raw)
+
+
+def http_post_json(
+    url: str,
+    payload: dict,
+    *,
+    timeout: float = FETCH_TIMEOUT,
+    opener=None,
+    max_bytes: int = MAX_JSON_BYTES,
+) -> dict:
     data = json.dumps(payload).encode("utf-8")
     request = urllib.request.Request(
         url,
@@ -116,8 +210,8 @@ def http_post_json(url: str, payload: dict, *, timeout: float = FETCH_TIMEOUT, o
         headers={"User-Agent": USER_AGENT, "Content-Type": "application/json", "Accept": "application/json"},
     )
     response = (opener or _default_opener)(request, timeout)
-    raw = _read_response(response)
-    return json.loads(raw.decode("utf-8")) if raw else {}
+    raw = _read_response(response, max_bytes=max_bytes)
+    return _parse_json_bytes(raw)
 
 
 # ---------------------------------------------------------------------------
@@ -157,7 +251,8 @@ def process_image(data: bytes) -> tuple[bytes, bytes]:
     try:
         with Image.open(io.BytesIO(data)) as opened:
             opened.load()
-            image = ImageOps.exif_transpose(opened)
+            transposed = ImageOps.exif_transpose(opened)
+            image = transposed.copy() if transposed is opened else transposed
     except Exception as exc:  # noqa: BLE001 - PIL raises several unrelated errors
         raise HearthError("bad_photo", "That file could not be read as an image.") from exc
     if image.mode in ("RGBA", "LA", "P"):
@@ -179,8 +274,102 @@ def process_image(data: bytes) -> tuple[bytes, bytes]:
 
 def _encode_webp(image) -> bytes:
     buf = io.BytesIO()
-    image.save(buf, format="WEBP", quality=82, method=4)
+    try:
+        image.save(buf, format="WEBP", quality=82, method=4)
+    except OSError as exc:
+        raise HearthError("bad_photo", "That image could not be saved as WebP.") from exc
     return buf.getvalue()
+
+
+def _atomic_write_bytes(path: Path, data: bytes) -> None:
+    """Write bytes beside the target then promote with os.replace()."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=str(path.parent))
+    tmp = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "wb") as handle:
+            handle.write(data)
+            handle.flush()
+            try:
+                os.fsync(handle.fileno())
+            except OSError:
+                pass
+        if tmp.stat().st_size != len(data):
+            raise OSError("short write")
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            tmp.unlink(missing_ok=True)
+        except OSError:
+            pass
+        raise
+
+
+def _atomic_write_pair(media_dir: Path, files: list[tuple[str, bytes]]) -> None:
+    """Stage every file in the same directory, then promote all with os.replace()."""
+    media_dir.mkdir(parents=True, exist_ok=True)
+    staged: list[tuple[Path, Path]] = []
+    try:
+        for name, data in files:
+            target = media_dir / name
+            fd, tmp_name = tempfile.mkstemp(prefix=f".{name}.", suffix=".tmp", dir=str(media_dir))
+            tmp = Path(tmp_name)
+            with os.fdopen(fd, "wb") as handle:
+                handle.write(data)
+                handle.flush()
+                try:
+                    os.fsync(handle.fileno())
+                except OSError:
+                    pass
+            if tmp.stat().st_size != len(data):
+                raise OSError("short write")
+            staged.append((tmp, target))
+        for tmp, target in staged:
+            os.replace(tmp, target)
+    except BaseException:
+        for tmp, _target in staged:
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+        raise
+
+
+_verified_cache: dict[tuple[str, int, int], bool] = {}
+_verified_lock = threading.Lock()
+
+
+def _valid_image_file(path: Path) -> bool:
+    """True only when the file exists, is non-empty, and decodes as a real image."""
+    from .photos import sniff
+
+    try:
+        stat = path.stat()
+    except OSError:
+        return False
+    if not path.is_file() or stat.st_size <= 0:
+        return False
+    key = (str(path), stat.st_mtime_ns, stat.st_size)
+    with _verified_lock:
+        cached = _verified_cache.get(key)
+    if cached is not None:
+        return cached
+    valid = False
+    try:
+        data = path.read_bytes()
+        if sniff(data) in {"jpeg", "png", "webp"}:
+            Image, _ops = _pillow()
+            with Image.open(io.BytesIO(data)) as image:
+                image.load()
+                valid = image.size[0] > 0 and image.size[1] > 0
+    except Exception:  # noqa: BLE001 - corrupt images must not crash the scan
+        valid = False
+    with _verified_lock:
+        if len(_verified_cache) > 4096:
+            _verified_cache.clear()
+        _verified_cache[key] = valid
+    return valid
 
 
 def _image_size(data: bytes) -> tuple[int, int]:
@@ -268,13 +457,13 @@ def photo_exists_for_recipe(home: Path, recipe: dict, *, web_root: Path | None =
     web = web_root or _web_root()
     if photo.startswith("/media/recipes/"):
         name = photo.rsplit("/", 1)[-1]
-        return (_media_dir(home) / name).is_file()
+        return _valid_image_file(_media_dir(home) / name)
     if photo.startswith("/api/uploads/") or photo.startswith("uploads/"):
         name = photo.rsplit("/", 1)[-1]
-        return (home / "uploads" / name).is_file()
+        return _valid_image_file(home / "uploads" / name)
     if photo.startswith("/api/media/recipes/"):
         name = photo.rsplit("/", 1)[-1]
-        return (_media_dir(home) / name).is_file()
+        return _valid_image_file(_media_dir(home) / name)
     if photo.startswith("http://") or photo.startswith("https://"):
         return False
     if force:
@@ -284,7 +473,7 @@ def photo_exists_for_recipe(home: Path, recipe: dict, *, web_root: Path | None =
         candidate.relative_to(web.resolve())
     except ValueError:
         return False
-    return candidate.is_file()
+    return _valid_image_file(candidate)
 
 
 # ---------------------------------------------------------------------------
@@ -377,7 +566,13 @@ def generate_comfyui_image(
     poll_interval: float = POLL_INTERVAL,
     poll_timeout: float = POLL_TIMEOUT,
     timeout: float = FETCH_TIMEOUT,
+    cancel_event: threading.Event | None = None,
 ) -> tuple[bytes, dict]:
+    def _check_cancel() -> None:
+        if cancel_event is not None and cancel_event.is_set():
+            raise _Cancelled("The photo run was cancelled.")
+
+    _check_cancel()
     base = (url or DEFAULT_COMFY_URL).rstrip("/")
     chosen = checkpoint
     if not chosen:
@@ -391,17 +586,29 @@ def generate_comfyui_image(
         timeout=timeout,
         opener=opener,
     )
+    if isinstance(submitted, dict) and submitted.get("error"):
+        error = submitted.get("error")
+        message = error.get("message") if isinstance(error, dict) else str(error)
+        raise HearthError("media_failed", f"ComfyUI rejected the image prompt: {str(message)[:200]}")
     prompt_id = submitted.get("prompt_id") if isinstance(submitted, dict) else None
     if not prompt_id:
         raise HearthError("media_failed", "ComfyUI did not accept the image prompt.")
     deadline = time.monotonic() + max(0.0, poll_timeout)
     images = None
     while True:
+        _check_cancel()
         history = http_get_json(f"{base}/history/{urllib.parse.quote(str(prompt_id))}", timeout=timeout, opener=opener)
         entry = history.get(str(prompt_id)) if isinstance(history, dict) else None
         if not entry:
             entry = history.get("outputs") and history if isinstance(history, dict) else None
         if isinstance(entry, dict):
+            status = entry.get("status")
+            if isinstance(status, dict) and str(status.get("status_str") or "").lower() == "error":
+                detail = ""
+                messages = status.get("messages")
+                if isinstance(messages, list) and messages:
+                    detail = f" ({str(messages[-1])[:160]})"
+                raise HearthError("media_failed", f"ComfyUI could not render the image{detail}.")
             outputs = entry.get("outputs") or {}
             for node in outputs.values():
                 found = (node or {}).get("images") if isinstance(node, dict) else None
@@ -413,6 +620,7 @@ def generate_comfyui_image(
         if time.monotonic() >= deadline:
             raise HearthError("media_timeout", "ComfyUI did not finish the image in time.")
         sleep(poll_interval)
+    _check_cancel()
     image_meta = images[0]
     query = urllib.parse.urlencode(
         {
@@ -456,17 +664,22 @@ def _strip_html(value) -> str:
 def _candidate_valid(data: bytes) -> bool:
     from .photos import sniff
 
+    if not data or len(data) > MAX_IMAGE_BYTES:
+        return False
     try:
         kind = sniff(data)
     except HearthError:
         return False
     if kind not in {"jpeg", "png", "webp"}:
         return False
+    Image, _ops = _pillow()
     try:
-        width, height = _image_size(data)
-    except HearthError:
+        with Image.open(io.BytesIO(data)) as image:
+            image.load()
+            width, height = image.size
+    except Exception:  # noqa: BLE001 - corrupt decoders must be rejected, not crash
         return False
-    return min(width, height) >= MIN_DIMENSION
+    return width > 0 and height > 0 and min(width, height) >= MIN_DIMENSION
 
 
 def _wikimedia_candidates(recipe: dict, opener, timeout):
@@ -512,7 +725,6 @@ def _wikimedia_candidates(recipe: dict, opener, timeout):
                     "source_url": source_url,
                     "author": author,
                     "license": license_name,
-                    "provider": "wikimedia",
                     "query": query,
                 },
             }
@@ -604,15 +816,26 @@ def fetch_open_image(
             errors.append(f"{source.__name__}: {exc}")
             continue
         for candidate in candidates[:3]:
-            try:
-                data = http_get(candidate["url"], timeout=timeout, opener=opener)
-            except Exception as exc:  # noqa: BLE001
-                errors.append(f"download: {exc}")
-                continue
+            data = None
+            for attempt in range(FETCH_ATTEMPTS):
+                try:
+                    data = http_get(candidate["url"], timeout=timeout, opener=opener)
+                    break
+                except HearthError as exc:
+                    errors.append(f"download: {exc}")
+                    if exc.code == "media_too_large":
+                        break
+                except Exception as exc:  # noqa: BLE001
+                    errors.append(f"download: {exc}")
+                if attempt + 1 < FETCH_ATTEMPTS and rate_delay > 0:
+                    sleep(rate_delay)
             if not data or not _candidate_valid(data):
                 continue
             attribution = dict(candidate["attribution"])
             attribution["source_url"] = attribution.get("source_url") or candidate["url"]
+            attribution.setdefault("author", "")
+            attribution.setdefault("license", "")
+            attribution.setdefault("provider", source.__name__.strip("_").replace("_candidates", ""))
             return data, attribution
     detail = "; ".join(errors[:3]) if errors else "no matching open-license image found"
     raise HearthError("media_no_image", f"No suitable open-license image was found ({detail}).")
@@ -621,6 +844,10 @@ def fetch_open_image(
 # ---------------------------------------------------------------------------
 # Engine
 # ---------------------------------------------------------------------------
+
+class _Cancelled(Exception):
+    """Internal cooperative cancellation marker."""
+
 
 class MediaEngine:
     def __init__(self, home: str | Path = DEFAULT_HOME, *, db_path: str | Path | None = None, web_root: Path | None = None):
@@ -675,15 +902,15 @@ class MediaEngine:
 
     def _save_progress(self, progress: dict) -> None:
         self.media_dir.mkdir(parents=True, exist_ok=True)
-        tmp = self.progress_path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(progress, indent=1, sort_keys=True), encoding="utf-8")
-        tmp.replace(self.progress_path)
+        payload = json.dumps(progress, indent=1, sort_keys=True).encode("utf-8")
+        _atomic_write_bytes(self.progress_path, payload)
 
     # -- connections ----------------------------------------------------------
 
     def _connect(self) -> sqlite3.Connection:
         conn = sqlite3.connect(self.db_path, timeout=15.0)
         conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA busy_timeout = 5000")
         return conn
 
     def missing_recipes(self, *, force: bool = False, recipe_id: str | None = None) -> list[dict]:
@@ -714,10 +941,7 @@ class MediaEngine:
         self.media_dir.mkdir(parents=True, exist_ok=True)
         full_name = f"{slug}-full.webp"
         thumb_name = f"{slug}-thumb.webp"
-        for name, data in ((full_name, full_bytes), (thumb_name, thumb_bytes)):
-            tmp = self.media_dir / f".{name}.tmp"
-            tmp.write_bytes(data)
-            tmp.replace(self.media_dir / name)
+        _atomic_write_pair(self.media_dir, [(full_name, full_bytes), (thumb_name, thumb_bytes)])
         photo_url = f"/media/recipes/{full_name}"
         credit = _credit_line(attribution, provider)
         alt = str(recipe.get("title") or "Recipe photo")
@@ -774,7 +998,15 @@ class MediaEngine:
             raise HearthError("bad_provider", "Provider must be auto, comfyui, or open.")
         return choice
 
-    def _produce(self, recipe: dict, resolved: str, *, comfy_url: str, checkpoint: str | None) -> tuple[bytes, dict]:
+    def _produce(
+        self,
+        recipe: dict,
+        resolved: str,
+        *,
+        comfy_url: str,
+        checkpoint: str | None,
+        cancel_event: threading.Event | None = None,
+    ) -> tuple[bytes, dict]:
         if resolved == "comfyui":
             data, attribution = generate_comfyui_image(
                 recipe,
@@ -785,6 +1017,7 @@ class MediaEngine:
                 poll_interval=self.poll_interval,
                 poll_timeout=self.poll_timeout,
                 timeout=self.timeout,
+                cancel_event=cancel_event,
             )
             return data, {"provider": "comfyui", **attribution}
         data, attribution = fetch_open_image(
@@ -875,13 +1108,23 @@ class MediaEngine:
                     with self._lock:
                         self._status["skipped"] += 1
                     continue
+                if self._cancel.is_set():
+                    break
                 try:
-                    data, attribution = self._produce(recipe, resolved, comfy_url=comfy_url, checkpoint=checkpoint)
+                    data, attribution = self._produce(
+                        recipe,
+                        resolved,
+                        comfy_url=comfy_url,
+                        checkpoint=checkpoint,
+                        cancel_event=self._cancel,
+                    )
                     result = self._write_recipe(conn, recipe, data, attribution, resolved)
                     progress = self._load_progress()
                     with self._lock:
                         self._status["completed"] += 1
                         self._last_result = result
+                except _Cancelled:
+                    break
                 except Exception as exc:  # noqa: BLE001 - one failed recipe must not stop the batch
                     with self._lock:
                         self._status["failed"] += 1
@@ -953,8 +1196,7 @@ class MediaEngine:
                 )
             )
         dest = Path(dest)
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        _atomic_write_bytes(dest, ("\n".join(lines) + "\n").encode("utf-8"))
         return dest
 
 

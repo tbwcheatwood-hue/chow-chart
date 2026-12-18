@@ -489,6 +489,274 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(ctx.exception.code, "missing_recipe")
 
 
+@unittest.skipIf(Image is None, "Pillow is not installed")
+class MediaHardeningTests(unittest.TestCase):
+    def test_atomic_write_leaves_no_temp_and_preserves_old_on_failure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "demo-full.webp"
+            mp._atomic_write_bytes(target, b"first")
+            self.assertEqual(target.read_bytes(), b"first")
+            self.assertEqual(sorted(p.name for p in Path(tmp).iterdir()), ["demo-full.webp"])
+
+            original_replace = mp.os.replace
+
+            def fail_replace(_src, _dst):
+                raise OSError("disk full")
+
+            mp.os.replace = fail_replace
+            try:
+                with self.assertRaises(OSError):
+                    mp._atomic_write_bytes(target, b"second")
+            finally:
+                mp.os.replace = original_replace
+            self.assertEqual(target.read_bytes(), b"first")
+            self.assertEqual(sorted(p.name for p in Path(tmp).iterdir()), ["demo-full.webp"])
+
+    def test_atomic_pair_writes_both_without_temp_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            media = Path(tmp) / "media"
+            mp._atomic_write_pair(media, [("a-full.webp", b"full"), ("a-thumb.webp", b"thumb")])
+            self.assertEqual((media / "a-full.webp").read_bytes(), b"full")
+            self.assertEqual((media / "a-thumb.webp").read_bytes(), b"thumb")
+            self.assertEqual(sorted(p.name for p in media.iterdir()), ["a-full.webp", "a-thumb.webp"])
+
+    def test_corrupt_or_zero_byte_existing_photo_is_regenerated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            db_path, conn = make_db(
+                home,
+                [{"id": "r1", "title": "Bean Skillet", "slug": "bean-skillet", "photo": "/media/recipes/bean-skillet-full.webp"}],
+            )
+            media = home / "media" / "recipes"
+            media.mkdir(parents=True)
+            (media / "bean-skillet-full.webp").write_bytes(b"")
+            engine = mp.MediaEngine(home)
+            self.assertEqual([r["id"] for r in engine.missing_recipes()], ["r1"])
+            (media / "bean-skillet-full.webp").write_bytes(b"RIFF\x00\x00\x00\x00WEBPgarbage")
+            mp._verified_cache.clear()
+            self.assertEqual([r["id"] for r in engine.missing_recipes()], ["r1"])
+            routes = {
+                "commons.wikimedia.org/w/api.php": {
+                    "query": {"pages": {"1": {"title": "File:Food.jpg", "imageinfo": [{
+                        "mime": "image/jpeg", "thumburl": "https://upload.wikimedia.org/food.jpg",
+                        "extmetadata": {"Artist": {"value": "Chef"}, "LicenseShortName": {"value": "CC0"}},
+                    }]}}}
+                },
+                "upload.wikimedia.org/food.jpg": make_image(1000, 800),
+            }
+            engine.opener = FakeOpener(routes)
+            engine.sleep = lambda _: None
+            engine.rate_delay = 0
+            result = engine.backfill(provider="open")
+            self.assertEqual(result["status"]["completed"], 1)
+            self.assertTrue(mp._valid_image_file(media / "bean-skillet-full.webp"))
+            self.assertTrue(mp._valid_image_file(media / "bean-skillet-thumb.webp"))
+            self.assertEqual(sorted(p.name for p in media.iterdir() if p.name.endswith(".tmp")), [])
+            conn.close()
+
+    def test_cancel_mid_batch_stops_before_next_recipe_and_leaves_no_corrupt_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            _db_path, conn = make_db(
+                home,
+                [
+                    {"id": "r1", "title": "Bean Skillet", "slug": "bean-skillet"},
+                    {"id": "r2", "title": "Tofu Bowl", "slug": "tofu-bowl"},
+                ],
+            )
+            engine = mp.MediaEngine(home)
+            engine.opener = FakeOpener({
+                "commons.wikimedia.org/w/api.php": {
+                    "query": {"pages": {"1": {"title": "File:Food.jpg", "imageinfo": [{
+                        "mime": "image/jpeg", "thumburl": "https://upload.wikimedia.org/food.jpg",
+                        "extmetadata": {"Artist": {"value": "Chef"}, "LicenseShortName": {"value": "CC0"}},
+                    }]}}}
+                },
+                "upload.wikimedia.org/food.jpg": make_image(1000, 800),
+            })
+            engine.sleep = lambda _: None
+            engine.rate_delay = 0
+            original_write = engine._write_recipe
+
+            def write_and_cancel(*args, **kwargs):
+                result = original_write(*args, **kwargs)
+                engine.cancel()
+                return result
+
+            engine._write_recipe = write_and_cancel
+            result = engine.backfill(provider="open")
+            self.assertEqual(result["status"]["completed"], 1)
+            self.assertEqual(result["status"]["failed"], 0)
+            self.assertTrue(result["status"]["cancel_requested"])
+            media = home / "media" / "recipes"
+            self.assertTrue((media / "bean-skillet-full.webp").is_file())
+            self.assertFalse((media / "tofu-bowl-full.webp").exists())
+            self.assertFalse((media / "tofu-bowl-thumb.webp").exists())
+            self.assertFalse(any(p.name.endswith(".tmp") for p in media.iterdir()))
+            self.assertTrue(mp._valid_image_file(media / "bean-skillet-full.webp"))
+            conn.close()
+
+    def test_comfyui_history_error_fails_fast(self):
+        opener = FakeOpener({
+            "/prompt": {"prompt_id": "p1"},
+            "/history/p1": {"p1": {"status": {"status_str": "error", "messages": [["execution_error", "OOM"]]}, "outputs": {}}},
+        })
+        with self.assertRaises(HearthError) as ctx:
+            mp.generate_comfyui_image({"id": "r1", "title": "Soup"}, checkpoint="m.ckpt", opener=opener, sleep=lambda _: None, poll_timeout=5)
+        self.assertEqual(ctx.exception.code, "media_failed")
+
+    def test_comfyui_prompt_error_is_reported(self):
+        opener = FakeOpener({"/prompt": {"error": {"message": "invalid checkpoint"}}})
+        with self.assertRaises(HearthError) as ctx:
+            mp.generate_comfyui_image({"id": "r1", "title": "Soup"}, checkpoint="m.ckpt", opener=opener, sleep=lambda _: None, poll_timeout=5)
+        self.assertEqual(ctx.exception.code, "media_failed")
+
+    def test_comfyui_history_timeout_raises_clean_error(self):
+        opener = FakeOpener({
+            "/prompt": {"prompt_id": "p2"},
+            "/history/p2": {},
+        })
+        with self.assertRaises(HearthError) as ctx:
+            mp.generate_comfyui_image({"id": "r2", "title": "Soup"}, checkpoint="m.ckpt", opener=opener, sleep=lambda _: None, poll_interval=0.001, poll_timeout=0.02)
+        self.assertEqual(ctx.exception.code, "media_timeout")
+
+    def test_comfyui_cancel_event_interrupts_polling(self):
+        import threading as _threading
+
+        stop = _threading.Event()
+
+        def history(_request):
+            stop.set()
+            return {}
+
+        opener = FakeOpener({"/prompt": {"prompt_id": "p3"}, "/history/p3": history})
+        with self.assertRaises(mp._Cancelled):
+            mp.generate_comfyui_image({"id": "r3", "title": "Soup"}, checkpoint="m.ckpt", opener=opener, sleep=lambda _: None, poll_timeout=5, cancel_event=stop)
+
+    def test_http_get_rejects_oversized_and_error_responses(self):
+        class BigResponse:
+            status = 200
+            headers = {}
+
+            def read(self, size=-1):
+                if size is None or size < 0:
+                    return b"x" * 100
+                return b"x" * size
+
+        with self.assertRaises(HearthError) as ctx:
+            mp.http_get("http://example.invalid/big", opener=lambda _r, _t: BigResponse(), max_bytes=1024)
+        self.assertEqual(ctx.exception.code, "media_too_large")
+
+        class ErrorResponse(FakeResponse):
+            status = 500
+
+        with self.assertRaises(HearthError) as ctx:
+            mp.http_get("http://example.invalid/err", opener=lambda _r, _t: ErrorResponse(b"oops"))
+        self.assertEqual(ctx.exception.code, "media_http")
+
+        class DeclaredBig:
+            status = 200
+            headers = {"Content-Length": "999999999"}
+
+            def read(self, size=-1):
+                return b""
+
+        with self.assertRaises(HearthError) as ctx:
+            mp.http_get("http://example.invalid/big", opener=lambda _r, _t: DeclaredBig(), max_bytes=1024)
+        self.assertEqual(ctx.exception.code, "media_too_large")
+
+    def test_open_fetcher_rejects_html_svg_and_tiny_candidates(self):
+        good = make_image(1000, 800)
+        wikimedia = {
+            "query": {"pages": {
+                "1": {"title": "File:One.jpg", "imageinfo": [{"mime": "image/jpeg", "url": "https://upload.wikimedia.org/page.html"}]},
+                "2": {"title": "File:Two.jpg", "imageinfo": [{"mime": "image/jpeg", "url": "https://upload.wikimedia.org/icon.svg"}]},
+                "3": {"title": "File:Three.jpg", "imageinfo": [{"mime": "image/jpeg", "url": "https://upload.wikimedia.org/tiny.jpg"}]},
+            }}
+        }
+        mealdb = {"meals": [{"strMeal": "Chana Masala", "strMealThumb": "https://www.themealdb.com/good.jpg", "strSource": ""}]}
+        opener = FakeOpener({
+            "commons.wikimedia.org/w/api.php": wikimedia,
+            "api.openverse.org": {"results": []},
+            "themealdb.com/api": mealdb,
+            "upload.wikimedia.org/page.html": b"<html>not an image</html>",
+            "upload.wikimedia.org/icon.svg": b"<svg xmlns='http://www.w3.org/2000/svg'></svg>",
+            "upload.wikimedia.org/tiny.jpg": make_image(300, 200),
+            "themealdb.com/good.jpg": good,
+        })
+        data, attribution = mp.fetch_open_image({"id": "r1", "title": "Chana Masala"}, opener=opener, sleep=lambda _: None, rate_delay=0)
+        self.assertEqual(data, good)
+        self.assertEqual(attribution["provider"], "mealdb")
+
+    def test_open_fetcher_retries_transient_download_error(self):
+        good = make_image(1000, 800)
+        state = {"downloads": 0}
+
+        def wikimedia(_request):
+            return {
+                "query": {"pages": {"1": {"title": "File:Food.jpg", "imageinfo": [{
+                    "mime": "image/jpeg", "url": "https://upload.wikimedia.org/flaky.jpg",
+                    "extmetadata": {"Artist": {"value": "Chef"}, "LicenseShortName": {"value": "CC0"}},
+                }]}}}
+            }
+
+        def download(_request):
+            state["downloads"] += 1
+            if state["downloads"] == 1:
+                raise OSError("temporary reset")
+            return good
+
+        opener = FakeOpener({
+            "commons.wikimedia.org/w/api.php": wikimedia,
+            "upload.wikimedia.org/flaky.jpg": download,
+        })
+        sleeps = []
+        data, _attr = mp.fetch_open_image({"id": "r1", "title": "Food"}, opener=opener, sleep=sleeps.append, rate_delay=0.2)
+        self.assertEqual(data, good)
+        self.assertEqual(state["downloads"], 2)
+        self.assertGreaterEqual(len(sleeps), 1)
+
+    def test_process_image_handles_modes_and_exif_rotation(self):
+        source = Image.new("RGB", (800, 400), (0, 0, 0))
+        left = Image.new("RGB", (400, 400), (220, 20, 20))
+        source.paste(left, (0, 0))
+        right = Image.new("RGB", (400, 400), (20, 20, 220))
+        source.paste(right, (400, 0))
+        exif = source.getexif()
+        exif[0x0112] = 6  # rotate 90 CW
+        exif[0x010F] = "RotateMake"
+        buf = io.BytesIO()
+        source.save(buf, format="JPEG", exif=exif.tobytes())
+        full, thumb = mp.process_image(buf.getvalue())
+        for blob in (full, thumb):
+            with Image.open(io.BytesIO(blob)) as image:
+                self.assertEqual(image.size, (1200, 900) if blob is full else (600, 450))
+                self.assertEqual(len(image.getexif()), 0)
+        with Image.open(io.BytesIO(full)) as image:
+            rgb = image.convert("RGB")
+            top = rgb.getpixel((600, 20))
+            bottom = rgb.getpixel((600, 880))
+            self.assertGreater(top[0], top[2])
+            self.assertGreater(bottom[2], bottom[0])
+        self.assertNotIn(b"RotateMake", full)
+
+        for mode, color in (("P", 1), ("RGBA", (120, 90, 60, 200)), ("LA", (120, 200)), ("CMYK", (0, 50, 100, 0))):
+            img = Image.new("RGB", (900, 700), (180, 90, 60)).convert(mode)
+            blob = io.BytesIO()
+            img.save(blob, format="PNG" if mode != "CMYK" else "JPEG")
+            full, thumb = mp.process_image(blob.getvalue())
+            self.assertTrue(mp._candidate_valid(full))
+            with Image.open(io.BytesIO(full)) as out:
+                self.assertEqual(out.size, (1200, 900))
+                self.assertEqual(out.mode, "RGB")
+
+    def test_broken_decoder_is_rejected(self):
+        broken = b"\x89PNG\r\n\x1a\n" + b"garbage" * 20
+        self.assertFalse(mp._candidate_valid(broken))
+        with self.assertRaises(HearthError):
+            mp.process_image(broken)
+
+
 class CliTests(unittest.TestCase):
     def test_help_and_dry_run(self):
         import subprocess
