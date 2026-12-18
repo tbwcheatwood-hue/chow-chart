@@ -138,28 +138,55 @@ class EventBus:
         with self._lock:
             return sum(1 for sub in self._subscribers.values() if sub.alive)
 
-    def stream(self, heartbeat_seconds: float = 15.0, maxsize: int | None = None):
+    def stream(
+        self,
+        heartbeat_seconds: float = 15.0,
+        maxsize: int | None = None,
+        *,
+        stop_event: threading.Event | None = None,
+        is_disconnected=None,
+    ):
         """Generator of SSE text chunks for one HTTP response.
 
-        Yields keepalive comments while idle. Cleans up on close or GeneratorExit.
+        Yields keepalive comments while idle. Cleans up on close, GeneratorExit,
+        a set ``stop_event`` (server shutdown), or ``is_disconnected()`` returning
+        true (client socket closed). The subscriber is always removed in finally.
         """
         sub = self.subscribe(maxsize=maxsize)
+        interval = max(0.05, float(heartbeat_seconds))
         try:
             yield ": connected\n\n"
+            last_keepalive = time.monotonic()
             while sub.alive:
-                timeout = max(0.05, float(heartbeat_seconds))
-                item = sub.next_event(timeout=timeout)
+                if stop_event is not None and stop_event.is_set():
+                    break
+                if is_disconnected is not None:
+                    try:
+                        if is_disconnected():
+                            break
+                    except Exception:  # noqa: BLE001 — a probe error means the socket is unusable
+                        break
+                # Wake regularly so a closed client or shutdown is noticed promptly
+                # even when the keepalive interval is long.
+                slice_timeout = min(interval, 0.5)
+                item = sub.next_event(timeout=slice_timeout)
                 if item is False:
                     break
                 if item is None:
                     if not sub.alive:
                         break
-                    yield KEEPALIVE
+                    if stop_event is not None and stop_event.is_set():
+                        break
+                    now = time.monotonic()
+                    if now - last_keepalive >= interval:
+                        yield KEEPALIVE
+                        last_keepalive = now
                     continue
                 event_type, payload = item
                 if event_type is None:
                     break
                 yield format_sse(event_type, payload)
+                last_keepalive = time.monotonic()
         finally:
             self.unsubscribe(sub)
 

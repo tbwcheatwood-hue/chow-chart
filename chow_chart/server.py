@@ -7,6 +7,8 @@ import json
 import math
 import mimetypes
 import re
+import select
+import socket
 import sys
 from email import policy
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -144,10 +146,12 @@ class HearthHandler(BaseHTTPRequestHandler):
                     raise HearthError("bad_method", "That method is not allowed.")
                 self._static(path)
         except HearthError as exc:
-            self.hearth.conn.rollback()
+            with self.hearth.lock:
+                self.hearth.conn.rollback()
             self._send(_status_for(exc.code), {"error": {"code": exc.code, "message": exc.message}})
         except Exception:  # noqa: BLE001 — never leak a traceback through the API
-            self.hearth.conn.rollback()
+            with self.hearth.lock:
+                self.hearth.conn.rollback()
             self._send(500, {"error": {"code": "server", "message": "The server could not complete that request."}})
 
     def _require_token(self, value: str) -> str:
@@ -238,22 +242,45 @@ class HearthHandler(BaseHTTPRequestHandler):
             return
         self._send(200, data, mime, cache_control=cache, etag=etag)
 
+    def _sse_client_gone(self) -> bool:
+        """True when the SSE client has closed its socket."""
+        sock = getattr(self, "connection", None)
+        if sock is None:
+            return False
+        try:
+            readable, _, _ = select.select([sock], [], [], 0)
+            if not readable:
+                return False
+            return sock.recv(1, socket.MSG_PEEK) == b""
+        except (OSError, ValueError):
+            return True
+
     def _serve_events(self) -> None:
         from .events import BUS
 
-        self.send_response(200)
-        self.send_header("Content-Type", "text/event-stream; charset=utf-8")
-        self.send_header("Cache-Control", "no-cache, no-transform")
-        self.send_header("X-Accel-Buffering", "no")
-        self.send_header("Connection", "close")
-        self.end_headers()
+        stop_event = getattr(self.server, "_chow_stop", None)
         try:
-            for chunk in BUS.stream(heartbeat_seconds=15.0):
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+            self.send_header("Cache-Control", "no-cache, no-transform")
+            self.send_header("X-Accel-Buffering", "no")
+            self.send_header("Connection", "close")
+            self.end_headers()
+        except (BrokenPipeError, ConnectionResetError, OSError):
+            self.close_connection = True
+            return
+        try:
+            for chunk in BUS.stream(
+                heartbeat_seconds=15.0,
+                stop_event=stop_event,
+                is_disconnected=self._sse_client_gone,
+            ):
                 self.wfile.write(chunk.encode("utf-8"))
                 self.wfile.flush()
         except (BrokenPipeError, ConnectionResetError, OSError):
             pass
-        self.close_connection = True
+        finally:
+            self.close_connection = True
 
     def _publish(self, path: str) -> None:
         from .events import emit
@@ -650,11 +677,21 @@ def _multipart_image(body: bytes, content_type: str) -> bytes:
 class ChowHTTPServer(ThreadingHTTPServer):
     daemon_threads = True
 
+    def shutdown(self) -> None:
+        stop = getattr(self, "_chow_stop", None)
+        if stop is not None:
+            stop.set()
+        super().shutdown()
+
     def server_close(self) -> None:
+        stop = getattr(self, "_chow_stop", None)
+        if stop is not None:
+            stop.set()
         super().server_close()
         hearth = getattr(self, "hearth", None)
         if hearth is not None:
-            hearth.close()
+            with hearth.lock:
+                hearth.close()
 
 
 def make_server(home: Path, host: str = "127.0.0.1", port: int = 8766) -> ThreadingHTTPServer:
@@ -667,4 +704,5 @@ def make_server(home: Path, host: str = "127.0.0.1", port: int = 8766) -> Thread
     server._chow_lock = threading.Lock()  # type: ignore[attr-defined]
     server._chow_sessions = {}  # type: ignore[attr-defined]
     server._chow_failures = {}  # type: ignore[attr-defined]
+    server._chow_stop = threading.Event()  # type: ignore[attr-defined]
     return server
