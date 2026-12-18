@@ -11,12 +11,20 @@ from . import __version__
 from .db import connect
 from .engine import meal_key, project, rank_today
 from .seed import ATMOSPHERE, seed
-from .services.common import AISLE_ORDER, HearthError, _amount_label, _on_hand_note, sunday_on_or_before
+from .services.common import (
+    AISLE_ORDER,
+    LOCATIONS,
+    HearthError,
+    _amount_label,
+    _now,
+    _on_hand_note,
+    sunday_on_or_before,
+)
 from .services.pantry import PantryMixin
 from .services.planner import PlannerMixin
 from .services.recipes import RecipeMixin
 from .services.shopping import ShoppingMixin
-from .units import fmt_qty, tidy
+from .units import KNOWN_UNITS, fmt_qty, tidy
 
 __all__ = ["Hearth", "HearthError"]
 
@@ -449,6 +457,150 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                 "meals": self._meals(),
                 "manual_shopping": self._rows("SELECT * FROM shop_items WHERE origin = 'manual'"),
             }
+
+    def import_document(self, document: dict) -> dict:
+        """Merge recipes and pantry lots by id. Meals already on the week stay."""
+        if not isinstance(document, dict):
+            raise HearthError("bad_json", "The request must be a JSON object.")
+        recipes = document.get("recipes") or []
+        pantry = document.get("pantry") or []
+        if not isinstance(recipes, list) or not isinstance(pantry, list):
+            raise HearthError("bad_import", "Recipes and pantry lots must be lists.")
+        with self.lock:
+            with self.conn:
+                for recipe in recipes:
+                    self._import_recipe(recipe)
+                for lot in pantry:
+                    self._import_lot(lot)
+            return {
+                "imported_recipes": len(recipes),
+                "imported_lots": len(pantry),
+                "state": self._state(),
+            }
+
+    def _import_recipe(self, recipe: dict) -> None:
+        if not isinstance(recipe, dict) or not recipe.get("id") or not str(recipe.get("title") or "").strip():
+            raise HearthError("bad_import", "Each recipe needs an id and a title.")
+        recipe_id = str(recipe["id"])
+        steps = recipe.get("steps_json")
+        if steps is None and "steps" in recipe:
+            steps = recipe.get("steps")
+        if not isinstance(steps, str):
+            steps = json.dumps(steps or [])
+        existing = self.conn.execute("SELECT created_at FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
+        now = _now()
+        fields = (
+            recipe_id,
+            str(recipe["title"]).strip(),
+            str(recipe.get("spoken") or recipe["title"]).strip(),
+            str(recipe.get("summary") or ""),
+            str(recipe.get("source_name") or "Imported"),
+            str(recipe.get("source_note") or "Imported from a C.H.O.W. Chart export."),
+            int(recipe.get("servings") or 1),
+            int(recipe.get("minutes") or 0),
+            steps,
+            recipe.get("photo"),
+            recipe.get("photo_credit"),
+            recipe.get("photo_alt"),
+            str(recipe.get("tags") or ""),
+            str(recipe.get("created_by") or "user"),
+            existing["created_at"] if existing else str(recipe.get("created_at") or now),
+        )
+        if existing:
+            self.conn.execute(
+                """UPDATE recipes SET
+                    title = ?, spoken = ?, summary = ?, source_name = ?, source_note = ?,
+                    servings = ?, minutes = ?, steps_json = ?, photo = ?, photo_credit = ?,
+                    photo_alt = ?, tags = ?, created_by = ?
+                WHERE id = ?""",
+                (*fields[1:14], recipe_id),
+            )
+        else:
+            self.conn.execute(
+                """INSERT INTO recipes (
+                    id, title, spoken, summary, source_name, source_note, servings, minutes,
+                    steps_json, photo, photo_credit, photo_alt, tags, created_by, created_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                fields,
+            )
+        self.conn.execute("DELETE FROM recipe_ingredients WHERE recipe_id = ?", (recipe_id,))
+        for index, line in enumerate(recipe.get("lines") or []):
+            if not isinstance(line, dict):
+                raise HearthError("bad_import", "A recipe line was not an object.")
+            status = line.get("match_status") or "unmatched"
+            if status not in {"confirmed", "unmatched"}:
+                status = "unmatched"
+            self.conn.execute(
+                """INSERT INTO recipe_ingredients (
+                    id, recipe_id, ingredient_id, raw_text, quantity, unit, match_status, optional, sort_index
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    str(line.get("id") or f"{recipe_id}-l{index}"),
+                    recipe_id,
+                    line.get("ingredient_id"),
+                    str(line.get("raw_text") or line.get("raw") or "unspecified"),
+                    line.get("quantity"),
+                    line.get("unit"),
+                    status,
+                    1 if line.get("optional") else 0,
+                    int(line.get("sort_index") if line.get("sort_index") is not None else index),
+                ),
+            )
+
+    def _import_lot(self, lot: dict) -> None:
+        if not isinstance(lot, dict) or not lot.get("id") or not lot.get("ingredient_id"):
+            raise HearthError("bad_import", "Each pantry lot needs an id and an ingredient.")
+        location = str(lot.get("location") or "")
+        unit = str(lot.get("unit") or "")
+        certainty = str(lot.get("certainty") or "known")
+        if location not in LOCATIONS:
+            raise HearthError("bad_location", "Location is fridge, freezer, or cupboard.")
+        if unit.lower() not in KNOWN_UNITS:
+            raise HearthError("bad_unit", f"Unknown unit “{unit}”.")
+        if certainty not in {"known", "estimate", "unknown"}:
+            raise HearthError("bad_import", "A pantry amount must be known, an estimate, or unknown.")
+        ingredient_id = str(lot["ingredient_id"])
+        if not self.conn.execute("SELECT 1 FROM ingredients WHERE id = ?", (ingredient_id,)).fetchone():
+            name = str(lot.get("ingredient") or lot.get("name") or ingredient_id).strip().lower()
+            self.conn.execute(
+                "INSERT INTO ingredients (id, name, aisle, created_by) VALUES (?, ?, 'Other', 'import')",
+                (ingredient_id, name or ingredient_id),
+            )
+        quantity = None if certainty == "unknown" else lot.get("quantity")
+        now = _now()
+        existing = self.conn.execute("SELECT created_at FROM lots WHERE id = ?", (lot["id"],)).fetchone()
+        values = (
+            ingredient_id,
+            location,
+            quantity,
+            unit.lower(),
+            certainty,
+            1 if lot.get("use_first") else 0,
+            lot.get("label"),
+            lot.get("acquired_on"),
+            lot.get("pack_date"),
+            lot.get("note"),
+            1 if lot.get("sample") else 0,
+            1,
+            now,
+        )
+        if existing:
+            self.conn.execute(
+                """UPDATE lots SET
+                    ingredient_id = ?, location = ?, quantity = ?, unit = ?, certainty = ?,
+                    use_first = ?, label = ?, acquired_on = ?, pack_date = ?, note = ?,
+                    sample = ?, active = ?, updated_at = ?
+                WHERE id = ?""",
+                (*values, lot["id"]),
+            )
+        else:
+            self.conn.execute(
+                """INSERT INTO lots (
+                    id, ingredient_id, location, quantity, unit, certainty, use_first,
+                    label, acquired_on, pack_date, note, sample, active, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (lot["id"], *values[:11], values[11], now, now),
+            )
 
     def backup_to(self, dest: Path) -> Path:
         import sqlite3

@@ -1,5 +1,15 @@
 import { $, $$, api, esc, photoPicture } from "./api.js";
-import { ctx, showError } from "./store.js";
+import { ctx, showError, takeState } from "./store.js";
+
+let importPreview = null;
+
+function recipePhoto(recipe, kind) {
+  const src = recipe.photo || "";
+  if (src.startsWith("/api/")) {
+    return `<img src="${esc(src)}" alt="${esc(recipe.photo_alt || "")}" loading="lazy">`;
+  }
+  return photoPicture(src, recipe.photo_alt || "", kind);
+}
 
 export function renderRecipes() {
   const query = ($("#recipe-search").value || "").trim().toLowerCase();
@@ -9,7 +19,7 @@ export function renderRecipes() {
   });
   $("#recipe-list").innerHTML = recipes.map((recipe) => `
     <button type="button" class="recipe" data-open-recipe="${esc(recipe.id)}">
-      ${photoPicture(recipe.photo, recipe.photo_alt || "", "thumb")}
+      ${recipePhoto(recipe, "thumb")}
       <span>
         <span class="status ${recipe.availability === "can_cook_now" ? "status-ok" : recipe.availability === "planned" ? "status-plan" : "status-short"}">${esc(recipe.availability === "can_cook_now" ? "Can cook now" : recipe.availability === "planned" ? "Already planned" : "Missing ingredients")}</span>
         <h3>${esc(recipe.title)}</h3>
@@ -53,6 +63,7 @@ export async function openRecipe(id, servings) {
   const detail = $("#recipe-detail");
   detail.hidden = false;
   detail.innerHTML = `
+    ${recipePhoto(recipe, "detail")}
     <p class="kicker">${esc(recipe.source_name)}</p>
     <h2>${esc(recipe.title)}</h2>
     <p>${esc(recipe.summary)}</p>
@@ -66,6 +77,9 @@ export async function openRecipe(id, servings) {
     <div class="hero-actions">
       <label>Day <select id="plan-day">${ctx.state.week.days.map((day) => `<option value="${esc(day.date)}">${esc(day.label)}</option>`).join("")}</select></label>
       <button type="button" class="primary" data-plan-recipe="${esc(recipe.id)}">Add to that day</button>
+      <label class="button file-button">Photo
+        <input id="recipe-photo" type="file" accept="image/jpeg,image/png,image/webp" data-recipe="${esc(recipe.id)}">
+      </label>
     </div>`;
   detail.scrollIntoView({ block: "nearest" });
 }
@@ -111,6 +125,125 @@ export async function renderCook() {
       </div>
     </form>`;
 }
+
+function importLines(lines) {
+  return (lines || []).map((line) => {
+    const item = {
+      name: line.name,
+      raw: line.raw,
+      quantity: line.quantity,
+      unit: line.unit,
+    };
+    if (line.match_status === "unmatched") item.match_status = "unmatched";
+    return item;
+  });
+}
+
+function renderImportPreview(preview) {
+  importPreview = preview;
+  const host = $("#import-preview");
+  host.hidden = false;
+  const lines = (preview.lines || []).map((line) => {
+    const parsed = line.quantity != null && line.unit
+      ? `${esc(line.quantity)} ${esc(line.unit)}`
+      : "Kept as written";
+    return `<li>${esc(line.raw)} <span class="note">${parsed}${line.match_status === "unmatched" ? " · not matched" : ""}</span></li>`;
+  }).join("");
+  host.innerHTML = `
+    <p class="kicker">${esc(preview.source_name)}</p>
+    <h2>Preview</h2>
+    <p class="note">${esc(preview.source_note)}</p>
+    <form id="import-save" class="quick">
+      <label>Title <input id="import-title" name="title" value="${esc(preview.title)}" required></label>
+      <label>Servings <input id="import-servings" name="servings" type="number" min="1" step="1" value="${esc(preview.servings)}"></label>
+      <label>Minutes <input id="import-minutes" name="minutes" type="number" min="0" step="1" value="${esc(preview.minutes)}"></label>
+      <ul>${lines}</ul>
+      <div class="mast-actions">
+        <button type="submit" class="primary">Save recipe</button>
+      </div>
+    </form>`;
+}
+
+const recipeImport = $("#recipe-import");
+if (recipeImport) {
+  recipeImport.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const note = $("#import-note");
+    note.textContent = "";
+    try {
+      const result = await api("/api/recipes/import", {
+        source: $("#import-source").value,
+        body: $("#import-body").value,
+      });
+      renderImportPreview(result.preview);
+    } catch (error) {
+      note.textContent = error.message || "That recipe could not be read.";
+      showError(error);
+    }
+  });
+}
+
+document.addEventListener("submit", async (event) => {
+  if (event.target.id !== "import-save") return;
+  event.preventDefault();
+  if (!importPreview) return;
+  const note = $("#import-note");
+  try {
+    const saved = await api("/api/recipes", {
+      title: $("#import-title").value.trim(),
+      servings: Number($("#import-servings").value) || 1,
+      minutes: Number($("#import-minutes").value) || 20,
+      lines: importLines(importPreview.lines),
+      steps: importPreview.steps,
+      source_name: importPreview.source_name,
+      source_note: importPreview.source_note,
+      summary: importPreview.summary,
+    });
+    takeState(saved);
+    if (note) note.textContent = "Saved.";
+    openRecipe(saved.recipe_id);
+  } catch (error) {
+    if (note) note.textContent = error.message || "That recipe was not saved.";
+    showError(error);
+  }
+});
+
+document.addEventListener("change", async (event) => {
+  if (event.target.id === "recipe-photo") {
+    const file = event.target.files && event.target.files[0];
+    const recipeId = event.target.dataset.recipe;
+    if (!file || !recipeId) return;
+    try {
+      const body = await file.arrayBuffer();
+      const response = await fetch(`/api/recipes/${recipeId}/photo`, {
+        method: "POST",
+        headers: { "Content-Type": file.type || "application/octet-stream" },
+        body,
+      });
+      const data = await response.json();
+      if (!response.ok) throw data.error || { message: "That photo was not stored." };
+      takeState(data);
+      openRecipe(recipeId);
+    } catch (error) {
+      showError(error);
+    }
+    return;
+  }
+  if (event.target.id !== "import-kitchen") return;
+  const file = event.target.files && event.target.files[0];
+  event.target.value = "";
+  if (!file) return;
+  const note = $("#import-note");
+  try {
+    const parsed = JSON.parse(await file.text());
+    takeState(await api("/api/import", parsed));
+    if (note) note.textContent = "Imported.";
+  } catch (error) {
+    const message = error.message || "That file could not be imported.";
+    if (note) note.textContent = message;
+    showError(error instanceof SyntaxError ? { message: "That file is not JSON." } : error);
+  }
+});
 
 export function cookLines(form) {
   return $$(".cook-line input", form).map((input) => ({
