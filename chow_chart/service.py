@@ -9,7 +9,9 @@ from pathlib import Path
 
 from . import __version__
 from .db import connect
-from .engine import meal_key, project, rank_today
+from .engine import classify_recipe, meal_key, project, rank_today
+from .services.search import recipe_facets as _recipe_facets
+from .services.search import search_recipes as _search_recipes
 from .seed import ATMOSPHERE, seed
 from .services.common import (
     AISLE_ORDER,
@@ -85,10 +87,30 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             sql += " WHERE active = 1"
         return self._rows(sql + " ORDER BY acquired_on, id")
 
+    def _has_column(self, table: str, column: str) -> bool:
+        return any(row[1] == column for row in self.conn.execute(f"PRAGMA table_info({table})"))
+
     def _recipes(self) -> list[dict]:
+        # Weekly suggestions and the household library stay off the catalog table scan.
+        if self._has_column("recipes", "source_type"):
+            return self._rows(
+                """SELECT * FROM recipes
+                   WHERE COALESCE(LOWER(source_type), '') NOT IN ('catalog', 'imported')
+                      OR id IN (SELECT recipe_id FROM meals WHERE recipe_id IS NOT NULL)
+                   ORDER BY title"""
+            )
         return self._rows("SELECT * FROM recipes ORDER BY title")
 
     def _recipe_ingredients(self) -> list[dict]:
+        if self._has_column("recipes", "source_type"):
+            return self._rows(
+                """SELECT recipe_ingredients.*
+                   FROM recipe_ingredients
+                   JOIN recipes ON recipes.id = recipe_ingredients.recipe_id
+                   WHERE COALESCE(LOWER(recipes.source_type), '') NOT IN ('catalog', 'imported')
+                      OR recipes.id IN (SELECT recipe_id FROM meals WHERE recipe_id IS NOT NULL)
+                   ORDER BY recipe_ingredients.recipe_id, recipe_ingredients.sort_index"""
+            )
         return self._rows("SELECT * FROM recipe_ingredients ORDER BY recipe_id, sort_index")
 
     def _meals(self) -> list[dict]:
@@ -168,7 +190,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             for meal in world["meals"]
             if meal.get("recipe_id") and not meal.get("consumes_portion_id") and meal["status"] != "skipped"
         }
-        ranked = rank_today(world, exclusions, planned_ids)
+        ranked = rank_today(world, exclusions, planned_ids, conn=self.conn)
         ingredients = {item["id"]: item for item in world["ingredients"]}
         recipes = {item["id"]: item for item in world["recipes"]}
         undo = self.conn.execute("SELECT label FROM undo_plan WHERE id = 1").fetchone()
@@ -324,7 +346,11 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
 
         recipe_cards = []
         for recipe in world["recipes"]:
-            info = classified[recipe["id"]]
+            info = classified.get(recipe["id"])
+            if info is None:
+                info = classify_recipe(world, recipe, exclusions)
+                info["recipe"] = recipe
+                info["planned"] = recipe["id"] in planned_ids
             try:
                 steps = json.loads(recipe["steps_json"])
             except json.JSONDecodeError:
@@ -432,6 +458,58 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
             },
         }
 
+    def search_recipes(self, **params) -> dict:
+        with self.lock:
+            return _search_recipes(self.conn, **params)
+
+    def recipe_facets(self) -> dict:
+        with self.lock:
+            return _recipe_facets(self.conn)
+
+    def recipe_view(self, recipe_id: str) -> dict | None:
+        """One recipe card, including a catalog row the household library does not load."""
+        with self.lock:
+            row = self.conn.execute("SELECT * FROM recipes WHERE id = ?", (recipe_id,)).fetchone()
+            if row is None:
+                return None
+            recipe = dict(row)
+            lines = self._rows(
+                "SELECT * FROM recipe_ingredients WHERE recipe_id = ? ORDER BY sort_index",
+                (recipe_id,),
+            )
+            world = {
+                "ingredients": self._ingredients(),
+                "lots": self._lots(active_only=True),
+                "recipes": [recipe],
+                "recipe_ingredients": lines,
+                "meals": [],
+                "portions": [],
+            }
+            info = classify_recipe(world, recipe, set(self._exclusions()))
+            try:
+                steps = json.loads(recipe["steps_json"])
+            except json.JSONDecodeError:
+                steps = []
+            return {
+                "id": recipe["id"],
+                "title": recipe["title"],
+                "spoken": recipe["spoken"],
+                "summary": recipe["summary"],
+                "source_name": recipe["source_name"],
+                "source_note": recipe["source_note"],
+                "servings": recipe["servings"],
+                "minutes": recipe["minutes"],
+                "photo": recipe.get("photo"),
+                "photo_credit": recipe.get("photo_credit"),
+                "photo_alt": recipe.get("photo_alt"),
+                "tags": recipe.get("tags") or "",
+                "created_by": recipe["created_by"],
+                "steps": steps,
+                "availability": info["state"],
+                "reason": info["reason"],
+                "lines": info["lines"],
+            }
+
     def export_document(self) -> dict:
         with self.lock:
             return {
@@ -452,7 +530,7 @@ class Hearth(PantryMixin, RecipeMixin, PlannerMixin, ShoppingMixin):
                             (recipe["id"],),
                         ),
                     }
-                    for recipe in self._recipes()
+                    for recipe in self._rows("SELECT * FROM recipes ORDER BY title")
                 ],
                 "meals": self._meals(),
                 "manual_shopping": self._rows("SELECT * FROM shop_items WHERE origin = 'manual'"),

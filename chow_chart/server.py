@@ -226,12 +226,44 @@ class HearthHandler(BaseHTTPRequestHandler):
         if self.command == "GET" and len(tail) == 3 and tail[:2] == ["recipes", "scaled"]:
             # unused
             pass
+        if self.command == "GET" and tail == ["recipes", "facets"]:
+            self._send(200, hearth.recipe_facets())
+            return
+        if self.command == "GET" and tail == ["recipes"]:
+            from urllib.parse import parse_qs
+
+            query = parse_qs(urlparse(self.path).query)
+
+            def _one(name: str) -> str:
+                return (query.get(name) or [""])[0]
+
+            self._send(
+                200,
+                hearth.search_recipes(
+                    q=_one("q"),
+                    meal_type=_one("meal_type"),
+                    cuisine=_one("cuisine"),
+                    diet=_one("diet"),
+                    equipment=_one("equipment"),
+                    max_time=_one("max_time"),
+                    difficulty=_one("difficulty"),
+                    cost_tier=_one("cost_tier"),
+                    protein=_one("protein"),
+                    pantry_match=_one("pantry_match"),
+                    sort=_one("sort"),
+                    page=_one("page") or 1,
+                    limit=_one("limit") or 40,
+                ),
+            )
+            return
         if self.command == "GET" and len(tail) == 2 and tail[0] == "recipes":
             from urllib.parse import parse_qs
 
             query = parse_qs(urlparse(self.path).query)
             servings = float(query.get("servings", ["0"])[0] or 0)
             recipe = next((item for item in hearth.state()["recipes"] if item["id"] == tail[1]), None)
+            if not recipe:
+                recipe = hearth.recipe_view(tail[1])
             if not recipe:
                 raise HearthError("missing_recipe", "That recipe is not in the library.")
             if servings:

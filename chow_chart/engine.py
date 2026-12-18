@@ -11,6 +11,7 @@ Planning mutates a copy of the numbers. Cooking is a different operation.
 
 from __future__ import annotations
 
+import sqlite3
 from copy import deepcopy
 
 from .units import ConversionError, convert, fmt_qty, tidy
@@ -688,15 +689,139 @@ def _shared_ids(classified: list[dict]) -> dict[str, int]:
     return counts
 
 
-def rank_today(world: dict, exclusions: set[str], planned_recipe_ids: set[str]) -> dict:
+_HERO_SKIP_SOURCES = {"catalog", "imported"}
+_PREFILTER_COLUMNS = {"meal_type", "total_minutes", "is_archived"}
+
+
+def _recipe_columns(conn) -> set[str]:
+    try:
+        rows = conn.execute("PRAGMA table_info(recipes)").fetchall()
+    except sqlite3.Error:
+        return set()
+    return {row[1] for row in rows}
+
+
+def candidate_ids(conn, *, slot, max_minutes, exclude_titles, limit: int = 80) -> list[str] | None:
+    """At most `limit` recipe ids for weekly suggestions.
+
+    Filters with meal_type, total_minutes, and is_archived when those columns
+    exist. Household recipes sort ahead of catalog and imported rows so the
+    cap cannot be filled by the catalog alone. Returns None when none of the
+    prefilter columns exist, which tells the caller to rank the loaded kitchen.
+    """
+    try:
+        limit_n = int(limit)
+    except (TypeError, ValueError):
+        limit_n = 80
+    if limit_n < 0:
+        limit_n = 0
+    cols = _recipe_columns(conn)
+    if not (_PREFILTER_COLUMNS & cols):
+        return None
+    where: list[str] = []
+    args: list = []
+    if "is_archived" in cols:
+        where.append("(is_archived IS NULL OR is_archived = 0)")
+    token = str(slot or "").strip().lower()
+    if token and "meal_type" in cols:
+        where.append(
+            "("
+            "meal_type IS NULL OR TRIM(meal_type) = ''"
+            " OR LOWER(meal_type) = ?"
+            " OR INSTR(',' || REPLACE(REPLACE(LOWER(meal_type), ', ', ','), ';', ',') || ',', ',' || ? || ',') > 0"
+            " OR INSTR(LOWER(meal_type), '\"' || ? || '\"') > 0"
+            ")"
+        )
+        args.extend([token, token, token])
+    cap = None
+    if max_minutes is not None and ("total_minutes" in cols or "minutes" in cols):
+        try:
+            cap = int(max_minutes)
+        except (TypeError, ValueError):
+            cap = None
+    if cap is not None:
+        if "total_minutes" in cols:
+            where.append("(COALESCE(total_minutes, minutes) IS NULL OR COALESCE(total_minutes, minutes) <= ?)")
+        else:
+            where.append("(minutes IS NULL OR minutes <= ?)")
+        args.append(cap)
+    titles: list[str] = []
+    seen: set[str] = set()
+    for title in exclude_titles or []:
+        text = str(title or "").strip().lower()
+        if text and text not in seen:
+            seen.add(text)
+            titles.append(text)
+    # Stay under SQLite's bound-variable limit. Recent titles are a short list.
+    titles = titles[:400]
+    if titles:
+        where.append("LOWER(title) NOT IN (" + ",".join("?" * len(titles)) + ")")
+        args.extend(titles)
+    order = "title COLLATE NOCASE, id"
+    if "source_type" in cols:
+        order = (
+            "CASE WHEN source_type IS NULL OR LOWER(source_type) NOT IN ('catalog', 'imported') THEN 0 ELSE 1 END, "
+            + order
+        )
+    sql = "SELECT id FROM recipes"
+    if where:
+        sql += " WHERE " + " AND ".join(where)
+    sql += f" ORDER BY {order} LIMIT ?"
+    args.append(limit_n)
+    try:
+        rows = conn.execute(sql, args).fetchall()
+    except sqlite3.Error:
+        return None
+    return [row[0] for row in rows]
+
+
+def _skip_hero(recipe: dict, planned_recipe_ids: set[str]) -> bool:
+    if recipe["id"] in planned_recipe_ids:
+        return False
+    source = str(recipe.get("source_type") or "").strip().lower()
+    if source in _HERO_SKIP_SOURCES:
+        return True
+    archived = recipe.get("is_archived")
+    return archived in (1, True, "1")
+
+
+def rank_today(
+    world: dict,
+    exclusions: set[str],
+    planned_recipe_ids: set[str],
+    *,
+    conn=None,
+    slot: str = "dinner",
+    max_minutes=None,
+    exclude_titles=None,
+) -> dict:
     """Pick one dinner with rules a person can read. Never a hidden score.
 
     A lot date is only a date. Ranking talks about ingredients flagged to use
     first, never about a package being safe or unsafe.
+
+    Catalog and imported recipes stay out of the hero pool. When the catalog
+    columns exist, only candidate_ids (bounded) plus already planned recipes
+    are scored. Without those columns the whole loaded kitchen is scored.
     """
+    recipes = list(world["recipes"])
+    if conn is not None:
+        bounded = candidate_ids(
+            conn,
+            slot=slot,
+            max_minutes=max_minutes,
+            exclude_titles=exclude_titles,
+            limit=80,
+        )
+        if bounded is not None:
+            chosen = set(bounded)
+            chosen.update(recipe_id for recipe_id in planned_recipe_ids if recipe_id)
+            recipes = [recipe for recipe in recipes if recipe["id"] in chosen]
     names = {item["id"]: item["name"] for item in world["ingredients"]}
     classified = []
-    for recipe in world["recipes"]:
+    for recipe in recipes:
+        if _skip_hero(recipe, planned_recipe_ids):
+            continue
         info = classify_recipe(world, recipe, exclusions)
         info["recipe"] = recipe
         info["planned"] = recipe["id"] in planned_recipe_ids
